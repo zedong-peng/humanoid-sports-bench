@@ -1,0 +1,9 @@
+{
+  "exercise": "deadlift",
+  "steps": 1500,
+  "load_intact_in_interval": true,
+  "supported_steps_in_interval": 0,
+  "correct_grip_steps": 0,
+  "end_qpos_sha256": "c69d317e1ed7f9bd3f9863f5759dbb27c2eaae2b8f38b67377bcd16f6f1fc6e4",
+  "motor_tape_sha256": "d57d8b4bd1a2568646de9c1f45c9da06f4e763fcfac03cb852b66a05fc7ff6c4"
+}

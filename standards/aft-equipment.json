@@ -1,0 +1,80 @@
+{
+  "standard": "ATP 7-22.01, 12 March 2026",
+  "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf",
+  "equipment_extract": "originals/us-army-aft-atp-2026-equipment.pdf",
+  "equipment_extract_original_pdf_pages": [99, 100, 101, 102, 105, 106],
+  "hex_bar": {
+    "source": "E-2–E-3, original PDF p. 99",
+    "nominal_empty_lb": 60,
+    "handle_diameter_in_approx": 1.34,
+    "handle_spacing_in_approx": 25,
+    "per_sleeve_minimum_capacity_45_lb_plates": 4,
+    "notes": "Parallel low handles inside the perimeter, as in Figure E-1. The 0.126 m radial stand-off and the 0.45 m loadable sleeve are simulation dimensions. Actual unloaded weight is verified."
+  },
+  "bumper_plates": {
+    "source": "Table E-1 and E-6, original PDF p. 100",
+    "masses_lb": [10, 15, 25, 35, 45],
+    "widths_in": [1.375, 1.875, 2.25, 3.125, 3.75],
+    "diameter_mm": 450,
+    "bore_mm": 50.4,
+    "weight_tolerance_percent": 1,
+    "notes": "E-5 permits additional 5 lb plates."
+  },
+  "collar_pair": {
+    "source": "E-7–E-8, original PDF pp. 100–101",
+    "mass_lb_approx": 0.5,
+    "sleeve_diameter_mm": 50,
+    "included_in_credited_load": false
+  },
+  "sled": {
+    "source": "2-23, original PDF pp. 33–34 and E-9–E-12, original PDF pp. 101–102",
+    "material": "nylon",
+    "length_in": 22,
+    "width_in": 19.5,
+    "one_piece_strap_length_in": 92,
+    "strap_length_tolerance_in": 2,
+    "handles": "loop at each of the two ends; strap passes freely through the D-ring",
+    "standard_surface": "maintained grass or artificial turf",
+    "standard_plate_payload_lb": 90,
+    "modified_plate_payload_lb": 180,
+    "surface_friction": null,
+    "tare_lb": null
+  },
+  "kettlebells": {
+    "source": "E-13–E-14, original PDF p. 102",
+    "count": 2,
+    "mass_lb_each": 40,
+    "mass_tolerance_lb": 2,
+    "height_in": 11,
+    "height_tolerance_in": 1,
+    "form": "closed single loop, flat base, cast iron or cast steel"
+  },
+  "field": {
+    "source": "2-16–2-19, original PDF pp. 31–32 and Figure E-8, original PDF p. 106",
+    "shuttle_lane_length_m": 25,
+    "shuttle_lane_width_m_range": [2.5, 3.0],
+    "turn_overshoot_m_approx": 4,
+    "staging_and_finish_overshoot_m_approx": 8,
+    "run_miles": 2,
+    "max_uphill_grade_percent": 3,
+    "start_finish_elevation_difference_m": 0,
+    "run_protocol_source": "2-75–2-79, original PDF pp. 48–49",
+    "run_surface": "solid, improved surface",
+    "run_start_finish": "same site as the other events",
+    "walking_and_pausing_allowed": true,
+    "leaving_course_ends_run": true,
+    "physical_assistance_allowed": false
+  },
+  "single_participant_timing": {
+    "source": "2-35–2-43 and 2-75, original PDF pp. 37–38, 48",
+    "administration_clock_starts": "first Bend and Reach of the preparation drill",
+    "administration_clock_ends": "start command of the two-mile run",
+    "max_preparation_to_run_start_s": 7200,
+    "deadlift_specific_warmup_s": 600,
+    "mdl_to_hrp_s": 300,
+    "hrp_to_sdc_s": 300,
+    "sdc_to_plk_s": 300,
+    "plk_to_run_s": 600,
+    "earlier_failed_event_ends_session": false
+  }
+}

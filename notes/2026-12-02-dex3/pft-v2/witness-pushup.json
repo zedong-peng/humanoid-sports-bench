@@ -1,0 +1,141 @@
+{
+  "provenance": {
+    "hand_model": "unitree-g1-edu-29-dex3-1-v1",
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "gymnasium": "1.2.2",
+    "seed": 0,
+    "scene_sha256": "0b8ffa2c6e6df94170299c03066f41e87d4885475dc28b34fd9be302465d39f0",
+    "starts_sha256": "2f131d86928d1ede7880859e522904bfa1317ac18d3aab0353a0c15710af8dca",
+    "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+    "observer_sha256": "27bafbb6ed568bab58e8ed747053504d806ce8df22ecd199e1609d5275c73762",
+    "runner_sha256": "85f16f5c861982f61d51743aae299d79fd5cb7ae9503e3df8d4ac0b0221541a9"
+  },
+  "event": "pushup",
+  "evaluation": "unranked_station_witness",
+  "setup_profile": "g1-edu-dex3-marine-setups-v2",
+  "initial_geometry": {
+    "max_overlap_m": 0.001077080667916886,
+    "tolerance_m": 0.002,
+    "admitted": true,
+    "deepest_pair": [
+      "floor",
+      "c1/left_hand_index_0_link_collision"
+    ]
+  },
+  "period_s": 3.0,
+  "unactuated_root": true,
+  "judge": {
+    "event": "pushup",
+    "raw": 0,
+    "start_s": 0.005,
+    "end_s": 0.9550000000000007,
+    "reason": "first_ten_retest"
+  },
+  "score": {
+    "raw": 0,
+    "points": 0,
+    "met_minimum": false,
+    "threshold": null,
+    "table": "2-2",
+    "pdf_page": 36
+  },
+  "samples": [
+    {
+      "time_s": 0.005,
+      "raw": 0,
+      "elbow_deg": 167.3818,
+      "shoulder_above_elbow_m": 0.19466,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00013319611992064495,
+        -0.00013320630695952407
+      ]
+    },
+    {
+      "time_s": 0.20500000000000015,
+      "raw": 0,
+      "elbow_deg": 155.8733,
+      "shoulder_above_elbow_m": 0.19131,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00024414452392342023,
+        -0.00024398706101345924
+      ]
+    },
+    {
+      "time_s": 0.4050000000000003,
+      "raw": 0,
+      "elbow_deg": 151.829,
+      "shoulder_above_elbow_m": 0.18976,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.0002540692444547854,
+        -0.0002543819827642707
+      ]
+    },
+    {
+      "time_s": 0.6050000000000004,
+      "raw": 0,
+      "elbow_deg": 153.615,
+      "shoulder_above_elbow_m": 0.19074,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00026120752326233565,
+        -0.0002619217760878728
+      ]
+    },
+    {
+      "time_s": 0.8050000000000006,
+      "raw": 0,
+      "elbow_deg": 153.6543,
+      "shoulder_above_elbow_m": 0.19028,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00019777970070389284,
+        -0.00020212615394532563
+      ]
+    },
+    {
+      "time_s": 0.9550000000000007,
+      "raw": 0,
+      "elbow_deg": 165.2625,
+      "shoulder_above_elbow_m": 0.19204,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00033089793291259106,
+        -0.0003318757652193416
+      ]
+    }
+  ]
+}

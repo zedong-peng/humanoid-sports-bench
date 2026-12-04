@@ -1,0 +1,93 @@
+{
+  "policy": "lucky",
+  "upstream_revision": "0e9d1f9b61772905c9f7997b527f221dc7800fc9",
+  "weights_sha256": {
+    "g1.xml": "f2fed7e512b12f9817b37e95885b14ee182788bcf1eb4491e12aef382dcc5eab",
+    "model_config.json": "32f6ab3da720f5d906a556c2317d442ef0df4de54d1424400fbcc1d2374ce9bf",
+    "walker.onnx": "bdcbe1a754502d1a31f3d4cdcddfc95f9fe7ab3586f3ad08f154f3a2ce502fa8",
+    "walker.onnx.data": "490486facd6b5429ba57b98e7ef586749019080fa94840303884046bd51b8271",
+    "right_reacher.onnx": "f7f5db4de51ee26336ad33fa05578e1ca78a65c2301a273290ccba311a62e83e",
+    "right_reacher.onnx.data": "e6205079f8526f0b56d6582ba44877686f9a765133267132717da8670313872b"
+  },
+  "inputs": "privileged ground-truth navigation, base velocity and scripted target, grip and release",
+  "platform": [
+    "Linux",
+    "x86_64"
+  ],
+  "python": "3.11.18",
+  "versions": {
+    "mujoco": "3.10.0",
+    "gymnasium": "1.2.2",
+    "numpy": "2.4.6",
+    "onnxruntime": "1.19.2"
+  },
+  "entry_point": "sports_bench:EmbodiedGym-PickupReturn-v0",
+  "control_hz": 50,
+  "motor_targets": "published joint-angle targets",
+  "scene_sha256": "0b8ffa2c6e6df94170299c03066f41e87d4885475dc28b34fd9be302465d39f0",
+  "referee_sha256": "f8a005361377df5f51205ba85c63e9f4b2c0d44653b2e8c786aa33620d375c7d",
+  "adapter_sha256": "d80e7b68450b5187b99ee79f7a8bacb8c8c4ac0b0d097bf53a28a59d6863a009",
+  "runner_sha256": "f4fc846b758bbccfe5f14d3ff08cefcd2ed2a8beb0124988f51a7153524b5790",
+  "episodes": [
+    {
+      "target": "dumbbell_2p5kg_left",
+      "seed": 0,
+      "outcome": "fall",
+      "reward": 0.0,
+      "phases": [
+        "approach"
+      ],
+      "terminated": true,
+      "truncated": false,
+      "control_steps": 71,
+      "simulation_s": 1.42,
+      "start_pelvis_target_xy_m": 7.260569950079677,
+      "closest_pelvis_target_xy_m": 7.195691734769714,
+      "closest_at_simulation_s": 0.34,
+      "final_pelvis_target_xy_m": 7.382927066211718,
+      "pelvis_xy_path_length_m": 0.6379157511279353,
+      "final_pelvis_displacement_xy_m": [
+        0.3208165520483815,
+        0.34798580489256103
+      ],
+      "target_jaw_contact": false,
+      "peak_target_lift_m": 0.0,
+      "held_s": 0.0,
+      "settled_s": 0.0,
+      "clipped_motor_targets": 31,
+      "median_controller_cpu_wall_ms": 0.3922805190086365,
+      "waypoints_reached": 0,
+      "right_reacher_steps": 0
+    },
+    {
+      "target": "dumbbell_2p5kg_right",
+      "seed": 0,
+      "outcome": "fall",
+      "reward": 0.0,
+      "phases": [
+        "approach"
+      ],
+      "terminated": true,
+      "truncated": false,
+      "control_steps": 71,
+      "simulation_s": 1.42,
+      "start_pelvis_target_xy_m": 7.417029324466771,
+      "closest_pelvis_target_xy_m": 7.351491642652957,
+      "closest_at_simulation_s": 0.34,
+      "final_pelvis_target_xy_m": 7.522612631871066,
+      "pelvis_xy_path_length_m": 0.6379157511279353,
+      "final_pelvis_displacement_xy_m": [
+        0.3208165520483815,
+        0.34798580489256103
+      ],
+      "target_jaw_contact": false,
+      "peak_target_lift_m": 0.0,
+      "held_s": 0.0,
+      "settled_s": 0.0,
+      "clipped_motor_targets": 31,
+      "median_controller_cpu_wall_ms": 0.3969632089138031,
+      "waypoints_reached": 0,
+      "right_reacher_steps": 0
+    }
+  ]
+}

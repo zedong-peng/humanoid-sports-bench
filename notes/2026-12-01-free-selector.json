@@ -1,0 +1,294 @@
+{
+  "mujoco": "3.10.0",
+  "seed": 0,
+  "entry_point": "EmbodiedGym-v0",
+  "selector_guidance": "free",
+  "scene_sha256": "c40ac6d72956da89d4e0f1e5893c01064a1a29a8dd37974acc9aa600bab0c982",
+  "fixture_sha256": "045c86182a9d2748cbcfa1edd7d01f0947cb66b6cb08e4ee8c5af0729746a9bf",
+  "motion_script_sha256": "0e91628e85b204e3307c4c1c61ef27bf99b2b54ec780f0bfafb0ce4942a096ab",
+  "trials": [
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.9488831672359588,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        -0.12032043262349967,
+        0.7262187362573336,
+        -0.5992984384575184
+      ],
+      "opposite_kg": 30,
+      "pull": {
+        "selected_kg": 40,
+        "handle_force_N": 193.33646804586036,
+        "tendon_tension_N": 196.776117662259,
+        "handle_travel_m": 0.3777587344728087,
+        "head_rise_m": 0.18893495710364952,
+        "selected_row_rise_m": 0.1871669901456571,
+        "travel_ratio": 1.9994115449242709,
+        "max_other_stack_motion_m": 3.0253285469276794e-10,
+        "max_other_handle_motion_m": 0.0,
+        "handle_force_range_N": [
+          193.32559636680867,
+          193.34706477359876
+        ],
+        "max_unselected_motion_m": 7.733135182779505e-06,
+        "max_return_error_m": 6.426190065862045e-08
+      }
+    },
+    {
+      "command_height_mm": -0.5,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.8140749273217729,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        0.224962659849115,
+        0.7273667294915853,
+        -0.5990143896879019
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.5,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.8137267322121389,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        -0.1000183020363754,
+        0.7083768967848236,
+        -0.59901531085782
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": -1.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.88449545762347,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        -0.18822770453685855,
+        -108.84857665863956,
+        -344.13560591130243
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 1.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.88463580389674,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        -0.46101039272178346,
+        -91.32896831562887,
+        -328.99552360479066
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": -2.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.92849243482982,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        0.024565033759249566,
+        -108.87275743037206,
+        -344.6483707118324
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 2.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.92851953123318,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        -0.028668775602647134,
+        -92.33391220245935,
+        -330.7001402226571
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": -0.5,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.8139427852902337,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        0.01179978351284472,
+        0.7109140742511677,
+        -0.600000699742087
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.5,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.8139825427684322,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        0.0613114117191671,
+        0.7107690863596972,
+        -0.6000065325215687
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": -1.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.88440036401536,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        0.9029872927752702,
+        -91.94663296171868,
+        -331.6986324367266
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 1.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.88454209017151,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        -0.8959232426174468,
+        -92.10827355800477,
+        -331.78098440724557
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": -2.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.92850667768738,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        -0.5094141443593991,
+        -93.21752247974979,
+        -333.40738664018323
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 2.0,
+      "command_pitch_deg": 0.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.92850837444612,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        0.504766797573164,
+        -93.20688053680115,
+        -333.3158985873594
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": -0.25,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.9488746358865541,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        -0.1002915131850246,
+        0.6886822489358124,
+        -0.5990436499274665
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 0.25,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": -0.94887463718063,
+      "seated_after_release": true,
+      "residual_xyz_mm": [
+        -0.12163940192266853,
+        0.7363249254717097,
+        -0.5989394909078349
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": -1.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.75385363347678,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        0.013978503227429773,
+        -108.79909287379164,
+        -345.5615734997508
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 1.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.75387294297256,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        0.010487261147162918,
+        -91.68610814468758,
+        -329.6493680902328
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": -3.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.70129878154378,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        0.02657166813213596,
+        -109.20760050579847,
+        -345.4367171697598
+      ],
+      "opposite_kg": 30
+    },
+    {
+      "command_height_mm": 0.0,
+      "command_lateral_mm": 0.0,
+      "command_pitch_deg": 3.0,
+      "withdrawal_mm": 130.00017777760985,
+      "insertion_end_depth_shortfall_mm": 109.70129406814655,
+      "seated_after_release": false,
+      "residual_xyz_mm": [
+        -0.07276967400920986,
+        -92.06729552246573,
+        -329.5609723567
+      ],
+      "opposite_kg": 30
+    }
+  ]
+}

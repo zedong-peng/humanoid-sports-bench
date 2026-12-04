@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "humanoid-sports-bench"
+version = "1.0.1"
+description = "MuJoCo human fitness benchmarks (NFL Combine, Army AFT, NBA Combine) and strength gym for humanoid robots"
+requires-python = ">=3.11,<3.14"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*"]
+readme = "README.md"
+dependencies = ["mujoco==3.10.0", "numpy>=1.26,<3", "gymnasium==1.2.2", "pettingzoo==1.25.0"]
+
+[dependency-groups]
+# Installed by `uv sync`; needed by the test suite and a few analysis tools, not by the benchmark package.
+dev = ["pillow>=10.4", "scipy>=1.13"]
+# README demo rendering: `uv run --frozen --group demo python -m tools.render_demo ...`
+demo = ["pillow>=10.4", "imageio-ffmpeg>=0.5"]
+
+[project.scripts]
+sports-bench = "sports_bench.runner:main"
+embodied-gym = "sports_bench.gym.view:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sports_bench"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"licenses" = "sports_bench/licenses"
+"standards/tables/usmc_pft.csv" = "sports_bench/data/usmc_pft.csv"
+"standards/tables/nfl_combine.csv" = "sports_bench/data/nfl_combine.csv"
+"standards/tables/aft_scores.csv" = "sports_bench/data/aft_scores.csv"
+"standards/tables/nba_combine.csv" = "sports_bench/data/nba_combine.csv"

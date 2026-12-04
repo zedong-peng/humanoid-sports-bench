@@ -1,0 +1,177 @@
+{
+  "scope": "Six encoded clauses over labelled measurements and movement primitives",
+  "cases": 24,
+  "correct": 18,
+  "accepted": false,
+  "holdout_sha256": "748b0fdf0b3729ed1e7492d45e159abcddad49d067dfd4b65dc8f94ebfbd4f1b",
+  "results": [
+    {
+      "id": "mdl-1",
+      "field": "mdl",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "id": "mdl-2",
+      "field": "mdl",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "id": "mdl-3",
+      "field": "mdl",
+      "actual": 160,
+      "expected": 0,
+      "match": false
+    },
+    {
+      "id": "mdl-4",
+      "field": "mdl",
+      "actual": 150,
+      "expected": 150,
+      "match": true
+    },
+    {
+      "id": "hrp-1",
+      "field": "hrp",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "hrp-2",
+      "field": "hrp",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "hrp-3",
+      "field": "hrp",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "hrp-4",
+      "field": "hrp",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "sdc-1",
+      "field": "sdc",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "sdc-2",
+      "field": "sdc",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "sdc-3",
+      "field": "sdc",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "sdc-4",
+      "field": "sdc",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "plk-1",
+      "field": "plk",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "plk-2",
+      "field": "plk",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "plk-3",
+      "field": "plk",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "plk-4",
+      "field": "plk",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "run-1",
+      "field": "run",
+      "actual": false,
+      "expected": true,
+      "match": false
+    },
+    {
+      "id": "run-2",
+      "field": "run",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "run-3",
+      "field": "run",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "run-4",
+      "field": "run",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "clock-1",
+      "field": "clock",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "clock-2",
+      "field": "clock",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "clock-3",
+      "field": "clock",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "clock-4",
+      "field": "clock",
+      "actual": true,
+      "expected": false,
+      "match": false
+    }
+  ]
+}

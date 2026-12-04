@@ -1,0 +1,62 @@
+{
+  "scene_sha256": "6894af326357d2101bd78973f42fd2c73cf9204f76a7b25e1413cce2ffa79e59",
+  "mujoco": "3.10.0",
+  "approach_route_lengths_m": {
+    "bench_press": 10.72,
+    "deadlift": 7.44,
+    "dual_pulley": 8.0,
+    "dumbbells": 13.94,
+    "incline_bench": 8.78,
+    "plate_tree_east": 10.84,
+    "plate_tree_west": 13.74,
+    "power_rack": 6.68,
+    "smith": 11.44
+  },
+  "dumbbell_5kg": {
+    "mass_kg": 5.0,
+    "jaw_motor_limit_N": 28.0,
+    "lift_m": 0.2015057967843854,
+    "outward_m": 0.30975534710363917,
+    "jaw_support_N": 49.042712046933985,
+    "shelf_support_at_top_N": 0.0,
+    "return_error_m": 0.0003368924235441364,
+    "shelf_support_after_release_N": 49.050000017435,
+    "jaw_support_after_release_N": 0.0
+  },
+  "bench_two_10kg_plates": {
+    "empty_support_N": 196.0900733322422,
+    "loaded_support_N": 392.40319195988445,
+    "loaded_plate_offsets_m": [
+      0.7754163669293348,
+      0.7754240832795585
+    ],
+    "unloaded_support_N": 196.19985639511626,
+    "unloaded_plate_offsets_m": [
+      1.1900953787053314,
+      1.1900942914306563
+    ]
+  },
+  "cable_left": {
+    "selected_kg": 20,
+    "handle_travel_m": 0.388155033557123,
+    "stack_rise_m": 0.19415380336657398,
+    "unselected_motion_m": -9.901720382343686e-06,
+    "other_stack_motion_m": -9.148100736607826e-06,
+    "tension_N": 98.19297483073795
+  },
+  "cable_right": {
+    "selected_kg": 40,
+    "handle_travel_m": 0.3759009243620658,
+    "stack_rise_m": 0.18797971816897946,
+    "unselected_motion_m": -9.901720382343686e-06,
+    "other_stack_motion_m": -9.148100736607826e-06,
+    "tension_N": 196.17587404763285
+  },
+  "smith": {
+    "free_travel_m": 0.2394610771857988,
+    "guide_angle_deg": 6.9999999744552825,
+    "rerack_spacing_m": 0.14732545703117594,
+    "rest_on_stops_height_m": 0.7584962930311396,
+    "stop_support_N": 133.41597705902248
+  }
+}

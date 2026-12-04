@@ -1,0 +1,513 @@
+{
+  "policy": "groot17",
+  "probe_limit_s": 20.0,
+  "target_distance_m": 50.0,
+  "sim_s": 20.00000000000146,
+  "wall_s": 396.2249490879476,
+  "input_file_sha256": {
+    "worker": {
+      "model": "nvidia/G1-Factory-GR00T-1.7",
+      "checkpoint_revision": "e0f5a056257fc89b386b7584cd5978285c6a02de",
+      "isaac_groot_revision": "9c7e746b2cd37a810070a98ef41d290a07e806c2",
+      "qwen_config_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+      "verified_state_tensors": 1031,
+      "checkpoint_sha256": {
+        "config.json": "66980ca9049fc0823a724c0d1e01175c05d1cdb2eed995b3019db7023d329560",
+        "embodiment_id.json": "5e8611697dc90b7b7a92cf2a8da926275c16f5966c5eb109e0216c3c51af15a1",
+        "model-00001-of-00002.safetensors": "752feb9296920b47fe4dc30fa268679683382c359fadc41a19b7c142309e2d77",
+        "model-00002-of-00002.safetensors": "5637ad4c6dc408d592570d76283a4090c441754f8d735a306cc154186ab8372a",
+        "model.safetensors.index.json": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+        "processor_config.json": "802f5fc6c2bf752c2217fea5fc59eeab80f13f40c65b1650291021e83bbf1699",
+        "statistics.json": "13d61d80e58be464378c9cd41c2ba5f3ebb174f8f3b24e660048e5fd9b66210e"
+      },
+      "qwen_config_git_blobs": {
+        "config.json": "0cd8c646eb55794594b14fefcd1d3acea5cc000f",
+        "chat_template.json": "e49e75bdda104c8de941eb20e0b3765184fb27bc",
+        "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+        "preprocessor_config.json": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+        "tokenizer.json": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+        "tokenizer_config.json": "d3d3763207692c78780f4bf42d4dadf49a5c8012",
+        "video_preprocessor_config.json": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+        "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+      },
+      "device": "cpu",
+      "dtype": "torch.bfloat16",
+      "torch_threads": 6,
+      "worker_python": "3.12.16",
+      "accelerator": "CPU",
+      "cuda_runtime": null,
+      "backbone_attention": "sdpa",
+      "language_key": "annotation.human.task_description",
+      "versions": {
+        "torch": "2.9.0+cpu",
+        "torchvision": "0.24.0+cpu",
+        "transformers": "4.57.3",
+        "diffusers": "0.35.1",
+        "numpy": "1.26.4",
+        "pillow": "13.0.0",
+        "albumentations": "1.4.18",
+        "safetensors": "0.8.0"
+      },
+      "worker_sha256": "2faf46e846f4cfb1237e20c6a023849ce41793ebe60017e448ffa7ec544de5be"
+    },
+    "homie_sha256": {
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+    },
+    "instructions": [
+      {
+        "control_step": 0,
+        "phase": "run3mi",
+        "text": "Run the level course from the start line along positive world X, pass the far turn line, turn around and return to the starting line to finish three miles."
+      }
+    ],
+    "chunks": [
+      {
+        "step": 0,
+        "image_sha256": "9abc3df3670a9e05b9e451ec551bce453e1256490b9359a6726c642174a242f7",
+        "action_sha256": "e729787313584f127817e3e74818dda994f5763afcfb02528e5f0971555c9418",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.01453082263469696,
+          0.005556941498070955,
+          -0.007881849072873592
+        ],
+        "first_height_m": 0.7127949595451355,
+        "inference_wall_s": 15.188764281570911
+      },
+      {
+        "step": 40,
+        "image_sha256": "c89b23af0f50a0a908611d4c38d10e4666a09dbc8e2ce7f97873f476231ffed7",
+        "action_sha256": "00e3e740118b32c7f44bf0fedc87cd3fe516a9fb8b421bb68d65257e927e7712",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.02721644937992096,
+          0.006466729566454887,
+          0.015627313405275345
+        ],
+        "first_height_m": 0.7166504263877869,
+        "inference_wall_s": 14.84334833547473
+      },
+      {
+        "step": 80,
+        "image_sha256": "69d2252ec0ac3d0f609b20e137bf71d8834e96f5f7ac20e19efe1b63d09ed0a6",
+        "action_sha256": "e5707e9d874b6bb7a8b6a3e3dde8db92273060ff8f108d87065b9205e3c02a7e",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.05795469880104065,
+          0.009650989435613155,
+          0.06922820210456848
+        ],
+        "first_height_m": 0.7095820307731628,
+        "inference_wall_s": 14.058059953153133
+      },
+      {
+        "step": 120,
+        "image_sha256": "abb2a7330763415c059375cc24967246d6849685bb519958e530eadbc146c2b2",
+        "action_sha256": "1c3f0e4607bdb90c1454730b091f39e3393bd1ad4587b166356ac8117e387eeb",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.0035528764128684998,
+          -0.006725201848894358,
+          0.023620428517460823
+        ],
+        "first_height_m": 0.7108672261238098,
+        "inference_wall_s": 14.202788334339857
+      },
+      {
+        "step": 160,
+        "image_sha256": "0653781bac62274cee9d07d38bc44da1d217ef796db236a775439e346ab8ede3",
+        "action_sha256": "27e4c82fcaa94570378848342f66ed6ca94877f5536e6f0d057ddd943b7388dc",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.03453508019447327,
+          0.004192258697003126,
+          0.01844841241836548
+        ],
+        "first_height_m": 0.7095820307731628,
+        "inference_wall_s": 14.198732640594244
+      },
+      {
+        "step": 200,
+        "image_sha256": "ce307e2a3ed94c6eaa627687799a56f68216b5ac691f3dc5cea8d73950e99862",
+        "action_sha256": "dad0e8d68565a47b70ec4f4ff9fe844d49aedc771973f8b6f329d403a0024f06",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.02550876885652542,
+          -0.00012923608301207423,
+          0.023620428517460823
+        ],
+        "first_height_m": 0.7166504263877869,
+        "inference_wall_s": 14.537657916545868
+      },
+      {
+        "step": 240,
+        "image_sha256": "5f5d244653fdc96c1b6bcd9caba44e9bb94558cc9b3cf7fbf6b33f38c5c53bb7",
+        "action_sha256": "a0063214d0f26fb9081042797d0ebf119576fc105fd0cc40353289664d9d3193",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.03355926275253296,
+          -0.004678178112953901,
+          0.009044747799634933
+        ],
+        "first_height_m": 0.7070117592811584,
+        "inference_wall_s": 14.498067058622837
+      },
+      {
+        "step": 280,
+        "image_sha256": "5ea12ea08bde0ce3d6a977b3569f3eb1e2b4ba5b02f2cf410402e55d6c1dd7a6",
+        "action_sha256": "04440bb6223ecb34b2a60b338e641f4e0d1ac7c8c32ec3a134b2b06518ecef99",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.06283378601074219,
+          -0.02674054726958275,
+          0.019976507872343063
+        ],
+        "first_height_m": 0.712152361869812,
+        "inference_wall_s": 14.394039385020733
+      },
+      {
+        "step": 320,
+        "image_sha256": "b4ea06803adef91dc79a3adc91b3e0e03b8507ef2b450314f26809049076c451",
+        "action_sha256": "ef316156dac628560c8ced9f065770a83c2aa5579b8eea046284428ae2c0d936",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.017946183681488037,
+          0.01829397864639759,
+          0.04195757582783699
+        ],
+        "first_height_m": 0.7160078287124634,
+        "inference_wall_s": 13.86897012218833
+      },
+      {
+        "step": 360,
+        "image_sha256": "adf2fb7cab6b1f3b5c4a8cded75276f585e0b4df5c061736a9b756db3c341804",
+        "action_sha256": "d36e12afdcec79a29b659a6a926f43901defd56478e01334e342eb630bfaad58",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.012457210570573807,
+          -0.005815413314849138,
+          0.03725574165582657
+        ],
+        "first_height_m": 0.7140800952911377,
+        "inference_wall_s": 14.253483422100544
+      },
+      {
+        "step": 400,
+        "image_sha256": "73db75fcd3a14277fd38542aae40f733fb4b6a88e90e5514d6173a729356b04b",
+        "action_sha256": "b35628a497e7344233fb3db4b4d7c7c36a7859092f3121be58365d0cf201bf6b",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.0320955365896225,
+          -0.004905625246465206,
+          0.018683504313230515
+        ],
+        "first_height_m": 0.7076542973518372,
+        "inference_wall_s": 14.035843595862389
+      },
+      {
+        "step": 440,
+        "image_sha256": "3f76ff6e1f9eaec31fc14482f14d8b6c734503af99d2335254aefab8aeb5f0c3",
+        "action_sha256": "c1ea17a7adcb04cae67776f44361bb6856102c4902d31083e8fb60bde14a0edd",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.04770861566066742,
+          -0.01536819152534008,
+          -0.011643314734101295
+        ],
+        "first_height_m": 0.7140800952911377,
+        "inference_wall_s": 14.63040217757225
+      },
+      {
+        "step": 480,
+        "image_sha256": "9f86631359d63cf659651ed224b0a1335ce0f135d165fe9de5205c72208000b1",
+        "action_sha256": "437cd40dbf76ab926025f2bee8e99ad0bcce80bd89848795bb68139219eae567",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.01916595548391342,
+          0.013745036907494068,
+          0.042897939682006836
+        ],
+        "first_height_m": 0.7102246284484863,
+        "inference_wall_s": 14.025770161300898
+      },
+      {
+        "step": 520,
+        "image_sha256": "86a5819803ba002159b2aedff0ef7f8f7e748125901084f3b61c7578cc5e8c14",
+        "action_sha256": "a01d8e24c03fdef71827bdd1ed605571e15ee360bcfe28fd2bcd2f35fa77d962",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.024288997054100037,
+          -0.026285652071237564,
+          0.0015218158951029181
+        ],
+        "first_height_m": 0.7089394927024841,
+        "inference_wall_s": 13.864769384264946
+      },
+      {
+        "step": 560,
+        "image_sha256": "ffe6220332d61ae222d0d3059e7ed2cd4c9eb8bcb112f5b0aa5b9bcc917956c2",
+        "action_sha256": "b3b22b52c745c5cff40965dc8950e23d6a191ff602caea5251b7df2af66a3d23",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.02965599298477173,
+          -0.007180096115916967,
+          0.056298162788152695
+        ],
+        "first_height_m": 0.7153652310371399,
+        "inference_wall_s": 14.087420407682657
+      },
+      {
+        "step": 600,
+        "image_sha256": "ff97b80f22a810a811ef573a2374e6f2b72c5e98519e8b2c91715c75ca6ff837",
+        "action_sha256": "af2355ed94fed3f76f95f4311272bc242305caccd8c437f74d0a5093127273ee",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.01453082263469696,
+          0.01738419011235237,
+          0.07769150286912918
+        ],
+        "first_height_m": 0.7185781598091125,
+        "inference_wall_s": 13.886537481099367
+      },
+      {
+        "step": 640,
+        "image_sha256": "9d7a463754f09ce4cba23f6be78b4ffa1eed5eaff7b5abdb61e6c5b5cd0b2775",
+        "action_sha256": "177324f428e9ee790776c04904c3268a91500186d1e47b119ea20eb4d5ffd559",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.13602009415626526,
+          -0.1327308863401413,
+          0.034434642642736435
+        ],
+        "first_height_m": 0.7185781598091125,
+        "inference_wall_s": 13.975050684064627
+      },
+      {
+        "step": 680,
+        "image_sha256": "7cb60d0cb4a8142c6f101a3f3127bd7fc53d9c96576ece980263875bc1c224e4",
+        "action_sha256": "0cd9dabdc1ae721b94eea748ae9d25e7e87fdc0424fe21bd9195861b6c5de2e3",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.24921491742134094,
+          -0.09724915027618408,
+          0.024090610444545746
+        ],
+        "first_height_m": 0.719220757484436,
+        "inference_wall_s": 13.668469358235598
+      },
+      {
+        "step": 720,
+        "image_sha256": "1a333af63562b6ab14b3377c9e63c05f8f076b2ece4ab69801aec6e1bb57ece5",
+        "action_sha256": "5ac8802c226a26b692108676f57afccfad154762d3bfc3f397bc53fd79efdf9a",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.42974114418029785,
+          -0.10088829696178436,
+          0.044778674840927124
+        ],
+        "first_height_m": 0.7211484909057617,
+        "inference_wall_s": 13.892261490225792
+      },
+      {
+        "step": 760,
+        "image_sha256": "634b260069dfde4768226774ce65f74844249539b0927f6a0049b77b399674f0",
+        "action_sha256": "a8f5a776b4843fcc2bd9a2fe88ea476cefd1287c9b07a553e7e40612e15db7d4",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.12431028485298157,
+          -0.08724147081375122,
+          0.08333370089530945
+        ],
+        "first_height_m": 0.7237187623977661,
+        "inference_wall_s": 13.948279120028019
+      },
+      {
+        "step": 800,
+        "image_sha256": "81a400cd480381b93d538cc1a746fb00874277200ba8eee6579ca8a9c08ce1af",
+        "action_sha256": "60dab1c79260daa510537b5a98a252a47d442b32bc2a6df17b997e141c4273c7",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.2931267023086548,
+          -0.051304832100868225,
+          0.11718688905239105
+        ],
+        "first_height_m": 0.7205058932304382,
+        "inference_wall_s": 14.092436503618956
+      },
+      {
+        "step": 840,
+        "image_sha256": "e201a43556ae3bb2280726465329ddba2797bbccae87315c08043a660d20edd6",
+        "action_sha256": "96bd606ce2e03d35a831e5c66e20543e804031050e7a65713237e099281cc219",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.2443358302116394,
+          -0.09724915027618408,
+          -0.012583681382238865
+        ],
+        "first_height_m": 0.7185781598091125,
+        "inference_wall_s": 13.824678122997284
+      },
+      {
+        "step": 880,
+        "image_sha256": "046a9882d304daba440ecb79f8aa39d0cc3aba10f88a556210126800fa99fbc0",
+        "action_sha256": "b7de4c2c4d1f947036c434901de84e4e572d232b0bf1df68db7ceebad4f3e8a8",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.3067881464958191,
+          -0.13000153005123138,
+          0.0015218158951029181
+        ],
+        "first_height_m": 0.7185781598091125,
+        "inference_wall_s": 14.248070184141397
+      },
+      {
+        "step": 920,
+        "image_sha256": "bb88e1983ad340ca4c0d0611923e1aa203a823b00a8aa31d7474bd2a0cdc3a10",
+        "action_sha256": "8ab219f3f3ed667cbef5debf7773b57cfac22b0ae4fe8fee603fb614be4300ab",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.07405568659305573,
+          -0.07404953986406326,
+          0.05841398611664772
+        ],
+        "first_height_m": 0.719220757484436,
+        "inference_wall_s": 13.585715617984533
+      },
+      {
+        "step": 960,
+        "image_sha256": "82f06d7d115bdc26426c08ef9ddebcea80dca0acdb35fe1dd15181c1a909b99e",
+        "action_sha256": "47a55dc838d199d0de03af814f6ed81d158274e0a5367776ededea868014de44",
+        "first_navigation_m_s_m_s_rad_s": [
+          0.33801430463790894,
+          -0.16093432903289795,
+          0.022209879010915756
+        ],
+        "first_height_m": 0.7224336266517639,
+        "inference_wall_s": 14.359856624156237
+      }
+    ],
+    "input": "head RGB 640x480, language, upper-body state and HOMIE proprioception",
+    "calls": 1000,
+    "homie_walk_steps": 484,
+    "action_stream_sha256": "0500c0c501d2f82e01214372e80268b7a9eee1122f8ba9a8abd529fe9df02d66"
+  },
+  "start_signal_s": 0.0,
+  "crossed_start_s": null,
+  "fall_s": null,
+  "final_forward_displacement_m": 0.17770673664375938,
+  "best_course_progress_m": 0.0,
+  "max_forward_mps_1s": 0.14125730389017546,
+  "max_forward_mps_5s": 0.03746004551917244,
+  "qualified_short_finish_s": null,
+  "mean_mps_from_signal": null,
+  "passing_speed_mps": 2.8738285714285716,
+  "three_mile_status": "incomplete",
+  "measured_full_course_s": null,
+  "pelvis_xyz_every_second": [
+    [
+      0.0,
+      -0.18,
+      -7.0,
+      0.78371785
+    ],
+    [
+      1.0000000000000007,
+      -0.22614336541763239,
+      -7.000958557687876,
+      0.7496871177991951
+    ],
+    [
+      1.9999999999998905,
+      -0.23204539196173518,
+      -7.002164082646322,
+      0.749659378947604
+    ],
+    [
+      2.9999999999997806,
+      -0.22845881278335314,
+      -7.002975379309714,
+      0.7503122116709322
+    ],
+    [
+      3.9999999999996705,
+      -0.22752424863311985,
+      -7.00069211673045,
+      0.7493955159936757
+    ],
+    [
+      5.000000000000004,
+      -0.22846178133924214,
+      -7.001284804667811,
+      0.749511394405107
+    ],
+    [
+      6.000000000000338,
+      -0.25154264572702634,
+      -7.003691592541281,
+      0.7494201865582295
+    ],
+    [
+      7.000000000000672,
+      -0.24186541121253322,
+      -7.00646368597398,
+      0.7522097539412623
+    ],
+    [
+      8.000000000001005,
+      -0.24335107764806943,
+      -7.006101084832635,
+      0.7507595164698705
+    ],
+    [
+      9.000000000000451,
+      -0.2344749014786181,
+      -7.011684222107083,
+      0.7514720246819325
+    ],
+    [
+      9.999999999999897,
+      -0.2428501867085798,
+      -7.00628507384846,
+      0.7506814535740547
+    ],
+    [
+      10.999999999999343,
+      -0.2394547581119963,
+      -7.005795654724202,
+      0.7496013690938881
+    ],
+    [
+      11.999999999998789,
+      -0.27274251370053576,
+      -7.003960999713989,
+      0.7529185175934713
+    ],
+    [
+      12.999999999998234,
+      -0.22266472241580945,
+      -6.992585389807807,
+      0.7817203666582605
+    ],
+    [
+      13.99999999999768,
+      -0.237581998220241,
+      -7.239121445188318,
+      0.7702534723589749
+    ],
+    [
+      14.999999999997126,
+      -0.1286088027453285,
+      -7.3125845084422805,
+      0.7712473177423828
+    ],
+    [
+      15.999999999996572,
+      -0.14535545543548792,
+      -7.176108204009015,
+      0.7678683972968656
+    ],
+    [
+      16.999999999997794,
+      -0.13411804960798832,
+      -7.328251258653548,
+      0.7658003911929823
+    ],
+    [
+      17.999999999999016,
+      -0.11489419777962259,
+      -7.352644623165763,
+      0.7629148782781464
+    ],
+    [
+      19.000000000000238,
+      -0.13671470069043046,
+      -7.544561688007961,
+      0.7704879397437077
+    ],
+    [
+      20.00000000000146,
+      -0.0022932633562406162,
+      -7.491107930927447,
+      0.7777869232502342
+    ]
+  ],
+  "mujoco": "3.10.0",
+  "numpy": "2.4.6"
+}

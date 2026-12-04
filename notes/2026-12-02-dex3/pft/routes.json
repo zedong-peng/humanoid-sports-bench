@@ -1,0 +1,217 @@
+{
+  "profile": "general male, age 30, low altitude",
+  "controllers": [
+    {
+      "policy": "pd",
+      "hand_model": "unitree-g1-edu-29-dex3-1-v1",
+      "routes": {
+        "pullup": {
+          "file": "pd-pullup.json",
+          "sha256": "7f367a35fcfb9a853bd55836a0a0d461d4eed9542bac68c8dcf702a0b20a32c0",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "pd-pushup.json",
+          "sha256": "158d89a1ce2d6f6f4745c54aa21b5dbaf48b63cc31dd2a9dfc2c0b3d7930025f",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-pd.json",
+        "sha256": "0c0becf15f78037eac8157607ee39ee7863122953bfbe31608ee411427992775",
+        "best_upright_one_second_mps": 0.0010696251817206637
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    },
+    {
+      "policy": "viral",
+      "hand_model": "unitree-g1-edu-29-dex3-1-v1",
+      "routes": {
+        "pullup": {
+          "file": "viral-pullup.json",
+          "sha256": "52a7b45b517ca3960a9875d041139bf2bd0ae6a458a8808738674d11911fca55",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "viral-pushup.json",
+          "sha256": "9697a5b7d21153e6a601368ff84a523baab0bb013b52ca8480ae3b6dde45e497",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-viral.json",
+        "sha256": "6fa0ecef40a429fbaf0c7fd6b4d02ff23586715a088c5906b96d5612b65fc704",
+        "best_upright_one_second_mps": 0.008697054668450397
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    },
+    {
+      "policy": "lucky",
+      "hand_model": "unitree-g1-edu-29-dex3-1-v1",
+      "routes": {
+        "pullup": {
+          "file": "lucky-pullup.json",
+          "sha256": "1a8281ea46cd2f95c4443862e3c1bdf564b29e6e7a7fa5b888c5efe3052e1a5b",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "lucky-pushup.json",
+          "sha256": "9918a67fcaf7a61442f32b585fae25b6cb638c84f5226f0e9a8382b070402a10",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-lucky.json",
+        "sha256": "f85bf7e9f16097d9b78adc6a7fcd434ec5b31a4035a57eb122f2094f0d79438b",
+        "best_upright_one_second_mps": 0.30650680565056665
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    },
+    {
+      "policy": "groot17",
+      "hand_model": "unitree-g1-edu-29-dex3-1-v1",
+      "routes": {
+        "pullup": {
+          "file": "groot17-pullup.json",
+          "sha256": "7059897ebb23569455c08dfef063ae4cf9118dcb3583ec6484d4160bc2e1a756",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "groot17-pushup.json",
+          "sha256": "3be17d1aff766542fad8b0d2cf0f6d03beaa846d90cb9d279535a20cd6306300",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-groot17.json",
+        "sha256": "5b03712176146afc4e42b7e17d8c5d9841ee2d0588c606b6830ada43ef9019dd",
+        "best_upright_one_second_mps": 0.1320306797223988
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    }
+  ]
+}

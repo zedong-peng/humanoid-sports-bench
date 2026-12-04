@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-01",
+  "code_commit": "01dd3f99bf6ac46b820e941d7e682fad53b20c34",
+  "installation": "Clean Git clone, lockfile, non-editable wheel install. Launched outside the source trees.",
+  "checks": {
+    "unittests_passed": 13,
+    "pettingzoo_parallel_api": "passed",
+    "native_g1_meshes": 35,
+    "observations": "Both independent head cameras yielded nonconstant 120 x 160 RGB frames.",
+    "external_policy": "my_controller:command was loaded from a separate module outside the benchmark source.",
+    "clock": "A test made athlete 1 sleep 20 wall seconds. In a 0.16 s simulation slice, athlete 2 acted and physics advanced while athlete 1 issued zero actions."
+  },
+  "trials": [
+    {
+      "benchmark_version": "0.1.0",
+      "scene_sha256": "09b68a873135bc91fde2bc03fed0bd2a5ed9665dd45840fc7a8e3896e4fa7ee8",
+      "mujoco": "3.10.0",
+      "task": "table_tennis",
+      "seed": 0,
+      "policies": {
+        "athlete_1": "my_controller:command",
+        "athlete_2": "sports_bench.policies:hold"
+      },
+      "policy_ids": {
+        "athlete_1": "external-grip-v1",
+        "athlete_2": "builtin-hold-v1"
+      },
+      "clock": "realtime",
+      "observation": "rgb_proprio",
+      "physics_hz": 1000,
+      "control_hz": 50,
+      "step_limit": 12,
+      "policy_source_sha256": {
+        "athlete_1": "77e3d86cea4ccf60c6225a89f90e8fd50ea3632b42f5c671ee3c3042a735aac8",
+        "athlete_2": "a516073baf44db36720a09bad12b60949ed58e0f26f87fe095c6831f5bf780f2"
+      },
+      "sim_seconds": 0.24,
+      "entrance": true,
+      "picked_up": [
+        false,
+        false
+      ],
+      "returned": [
+        false,
+        false
+      ],
+      "rally": {
+        "ball": "pingpong_ball_0",
+        "state": "waiting",
+        "last_hit": null,
+        "shots": 0,
+        "returns": 0,
+        "best": 0,
+        "goal": 20,
+        "reason": "",
+        "returners": [],
+        "courtside_start": true,
+        "ball_picked_up_by": null,
+        "server": null,
+        "legal_serve": false
+      },
+      "physical_complete": false,
+      "wall_seconds": 1.5725,
+      "max_clock_lag_s": 1.3325,
+      "actions_applied": {
+        "athlete_1": 11,
+        "athlete_2": 11
+      },
+      "status": "diagnostic"
+    },
+    {
+      "benchmark_version": "0.1.0",
+      "scene_sha256": "09b68a873135bc91fde2bc03fed0bd2a5ed9665dd45840fc7a8e3896e4fa7ee8",
+      "mujoco": "3.10.0",
+      "task": "racket_check",
+      "seed": 0,
+      "policies": {
+        "athlete_1": "sports_bench.policies:hold",
+        "athlete_2": "sports_bench.policies:open_grip"
+      },
+      "policy_ids": {
+        "athlete_1": null,
+        "athlete_2": null
+      },
+      "clock": "stepped",
+      "observation": "proprio",
+      "physics_hz": 1000,
+      "control_hz": 50,
+      "step_limit": 10,
+      "policy_source_sha256": {
+        "athlete_1": "a516073baf44db36720a09bad12b60949ed58e0f26f87fe095c6831f5bf780f2",
+        "athlete_2": "a516073baf44db36720a09bad12b60949ed58e0f26f87fe095c6831f5bf780f2"
+      },
+      "sim_seconds": 0.2,
+      "entrance": true,
+      "picked_up": [
+        false,
+        false
+      ],
+      "returned": [
+        false,
+        false
+      ],
+      "physical_complete": false,
+      "wall_seconds": 0.6702,
+      "max_clock_lag_s": null,
+      "actions_applied": {
+        "athlete_1": 10,
+        "athlete_2": 10
+      },
+      "status": "diagnostic"
+    },
+    {
+      "benchmark_version": "0.1.0",
+      "scene_sha256": "09b68a873135bc91fde2bc03fed0bd2a5ed9665dd45840fc7a8e3896e4fa7ee8",
+      "mujoco": "3.10.0",
+      "task": "sprint_100m",
+      "seed": 0,
+      "policies": {
+        "athlete_1": "sports_bench.policies:hold",
+        "athlete_2": "sports_bench.policies:hold"
+      },
+      "policy_ids": {
+        "athlete_1": null,
+        "athlete_2": null
+      },
+      "clock": "stepped",
+      "observation": "proprio",
+      "physics_hz": 1000,
+      "control_hz": 50,
+      "step_limit": 10,
+      "policy_source_sha256": {
+        "athlete_1": "a516073baf44db36720a09bad12b60949ed58e0f26f87fe095c6831f5bf780f2",
+        "athlete_2": "a516073baf44db36720a09bad12b60949ed58e0f26f87fe095c6831f5bf780f2"
+      },
+      "sim_seconds": 0.2,
+      "entrance": true,
+      "phase": "approach",
+      "distance_m": 0.0,
+      "time_s": null,
+      "signal_sim_s": null,
+      "physical_complete": false,
+      "wall_seconds": 0.7261,
+      "max_clock_lag_s": null,
+      "actions_applied": {
+        "athlete_1": 10,
+        "athlete_2": 10
+      },
+      "status": "diagnostic"
+    }
+  ],
+  "completed_human_standard_trials": 0,
+  "scope": "Short installation diagnostics with open-grip and hold policies. The full upstream Harbor run, a completed G1 self-served rally and a hardware trial have not been run here."
+}

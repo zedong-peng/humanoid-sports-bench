@@ -1,0 +1,4467 @@
+{
+  "provenance": {
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "gymnasium": "1.2.2",
+    "seed": 0,
+    "scene_sha256": "ed092e70a62893426e3d709534b0f9a2004f504d5b18f2ef9fa01de3b2ea9f46",
+    "starts_sha256": "17c3326d3940ac12aa7fe43d76931cb5fe1afb20955233af0186e85834171d7e",
+    "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+    "observer_sha256": "a8e05d0af96d15d1ca5fe9443d4884a060c068757ac010db54eb780002b2fe3c",
+    "runner_sha256": "5d850758172e1807ee75f7ac36a0af8401dc0ea256371527768dce57cc5bb8b4"
+  },
+  "evaluation": "independent_unranked_station_witness",
+  "station": "plank",
+  "bar": "rack",
+  "applied_forces": "native position actuators only",
+  "bar_diameter_m": 0.032,
+  "robot_mass_kg": 33.417142,
+  "sim_limit_s": 226.0,
+  "initial_pelvis_z_m": 0.21153592949847827,
+  "score": {
+    "raw": 225.0,
+    "points": 100,
+    "met_minimum": true,
+    "threshold": 225,
+    "table": "2-4",
+    "pdf_page": 39
+  },
+  "judge": {
+    "event": "plank",
+    "raw": 225.0,
+    "start_s": 0.0,
+    "end_s": 225.0000000007103,
+    "reason": "maximum"
+  },
+  "max_loaded_four_jaw_streak_s": 0.0,
+  "wall_s": 287.3809886574745,
+  "samples": [
+    {
+      "t": 0.0,
+      "raw": 0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.812,
+      "straight_line_error_m": 0.00604,
+      "toe_clearance_m": -0.0,
+      "chin_minus_bar_m": -1.95588,
+      "z_m": 0.21154
+    },
+    {
+      "t": 0.01,
+      "raw": 0.01,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.812,
+      "straight_line_error_m": 0.00583,
+      "toe_clearance_m": -5e-05,
+      "chin_minus_bar_m": -1.95569,
+      "z_m": 0.21125
+    },
+    {
+      "t": 0.02,
+      "raw": 0.02,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.805,
+      "straight_line_error_m": 0.00523,
+      "toe_clearance_m": -0.00012,
+      "chin_minus_bar_m": -1.95529,
+      "z_m": 0.21033
+    },
+    {
+      "t": 0.04,
+      "raw": 0.04,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.713,
+      "straight_line_error_m": 0.00476,
+      "toe_clearance_m": -0.00022,
+      "chin_minus_bar_m": -1.95418,
+      "z_m": 0.20698
+    },
+    {
+      "t": 0.08,
+      "raw": 0.08,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.107,
+      "straight_line_error_m": 0.01259,
+      "toe_clearance_m": -0.00033,
+      "chin_minus_bar_m": -1.95188,
+      "z_m": 0.19907
+    },
+    {
+      "t": 0.16,
+      "raw": 0.16,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 94.366,
+      "straight_line_error_m": 0.0139,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95173,
+      "z_m": 0.19767
+    },
+    {
+      "t": 0.32,
+      "raw": 0.32,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.129,
+      "straight_line_error_m": 0.00893,
+      "toe_clearance_m": -0.00027,
+      "chin_minus_bar_m": -1.95304,
+      "z_m": 0.20273
+    },
+    {
+      "t": 0.64,
+      "raw": 0.64,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 94.919,
+      "straight_line_error_m": 0.01161,
+      "toe_clearance_m": -0.0003,
+      "chin_minus_bar_m": -1.95229,
+      "z_m": 0.20001
+    },
+    {
+      "t": 1.0,
+      "raw": 1.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.226,
+      "straight_line_error_m": 0.00941,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95291,
+      "z_m": 0.2022
+    },
+    {
+      "t": 2.0,
+      "raw": 2.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.284,
+      "straight_line_error_m": 0.00995,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95279,
+      "z_m": 0.20164
+    },
+    {
+      "t": 3.0,
+      "raw": 3.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.393,
+      "straight_line_error_m": 0.01002,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95279,
+      "z_m": 0.20155
+    },
+    {
+      "t": 4.0,
+      "raw": 4.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.494,
+      "straight_line_error_m": 0.01008,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9528,
+      "z_m": 0.20147
+    },
+    {
+      "t": 5.0,
+      "raw": 5.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.588,
+      "straight_line_error_m": 0.01014,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9528,
+      "z_m": 0.20139
+    },
+    {
+      "t": 6.0,
+      "raw": 6.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.674,
+      "straight_line_error_m": 0.0102,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95281,
+      "z_m": 0.20131
+    },
+    {
+      "t": 7.0,
+      "raw": 7.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.755,
+      "straight_line_error_m": 0.01025,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95282,
+      "z_m": 0.20124
+    },
+    {
+      "t": 8.0,
+      "raw": 8.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.829,
+      "straight_line_error_m": 0.0103,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95283,
+      "z_m": 0.20117
+    },
+    {
+      "t": 9.0,
+      "raw": 9.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.898,
+      "straight_line_error_m": 0.01035,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95285,
+      "z_m": 0.20111
+    },
+    {
+      "t": 10.0,
+      "raw": 10.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 95.961,
+      "straight_line_error_m": 0.01039,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95286,
+      "z_m": 0.20105
+    },
+    {
+      "t": 11.0,
+      "raw": 11.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.02,
+      "straight_line_error_m": 0.01043,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95287,
+      "z_m": 0.20099
+    },
+    {
+      "t": 12.0,
+      "raw": 12.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.074,
+      "straight_line_error_m": 0.01046,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95289,
+      "z_m": 0.20093
+    },
+    {
+      "t": 13.0,
+      "raw": 13.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.125,
+      "straight_line_error_m": 0.0105,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95291,
+      "z_m": 0.20088
+    },
+    {
+      "t": 14.0,
+      "raw": 14.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.171,
+      "straight_line_error_m": 0.01053,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95292,
+      "z_m": 0.20083
+    },
+    {
+      "t": 15.0,
+      "raw": 15.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.214,
+      "straight_line_error_m": 0.01055,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95294,
+      "z_m": 0.20079
+    },
+    {
+      "t": 16.0,
+      "raw": 16.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.254,
+      "straight_line_error_m": 0.01058,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95296,
+      "z_m": 0.20075
+    },
+    {
+      "t": 17.0,
+      "raw": 17.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.291,
+      "straight_line_error_m": 0.0106,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95298,
+      "z_m": 0.2007
+    },
+    {
+      "t": 18.0,
+      "raw": 18.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.325,
+      "straight_line_error_m": 0.01062,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.953,
+      "z_m": 0.20066
+    },
+    {
+      "t": 19.0,
+      "raw": 19.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.357,
+      "straight_line_error_m": 0.01064,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95302,
+      "z_m": 0.20063
+    },
+    {
+      "t": 20.0,
+      "raw": 20.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.386,
+      "straight_line_error_m": 0.01066,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95304,
+      "z_m": 0.20059
+    },
+    {
+      "t": 21.0,
+      "raw": 21.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.413,
+      "straight_line_error_m": 0.01068,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95306,
+      "z_m": 0.20056
+    },
+    {
+      "t": 22.0,
+      "raw": 22.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.438,
+      "straight_line_error_m": 0.01069,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95308,
+      "z_m": 0.20052
+    },
+    {
+      "t": 23.0,
+      "raw": 23.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.462,
+      "straight_line_error_m": 0.01071,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9531,
+      "z_m": 0.20049
+    },
+    {
+      "t": 24.0,
+      "raw": 24.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.483,
+      "straight_line_error_m": 0.01072,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95312,
+      "z_m": 0.20046
+    },
+    {
+      "t": 25.0,
+      "raw": 25.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.504,
+      "straight_line_error_m": 0.01073,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95314,
+      "z_m": 0.20044
+    },
+    {
+      "t": 26.0,
+      "raw": 26.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.522,
+      "straight_line_error_m": 0.01074,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95316,
+      "z_m": 0.20041
+    },
+    {
+      "t": 27.0,
+      "raw": 27.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.54,
+      "straight_line_error_m": 0.01075,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95318,
+      "z_m": 0.20038
+    },
+    {
+      "t": 28.0,
+      "raw": 28.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.556,
+      "straight_line_error_m": 0.01076,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9532,
+      "z_m": 0.20036
+    },
+    {
+      "t": 29.0,
+      "raw": 29.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.571,
+      "straight_line_error_m": 0.01077,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95322,
+      "z_m": 0.20033
+    },
+    {
+      "t": 30.0,
+      "raw": 30.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.585,
+      "straight_line_error_m": 0.01078,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95324,
+      "z_m": 0.20031
+    },
+    {
+      "t": 31.0,
+      "raw": 31.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.598,
+      "straight_line_error_m": 0.01078,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95326,
+      "z_m": 0.20029
+    },
+    {
+      "t": 32.0,
+      "raw": 32.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.61,
+      "straight_line_error_m": 0.01079,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95328,
+      "z_m": 0.20027
+    },
+    {
+      "t": 33.0,
+      "raw": 33.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.622,
+      "straight_line_error_m": 0.0108,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9533,
+      "z_m": 0.20025
+    },
+    {
+      "t": 34.0,
+      "raw": 34.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.632,
+      "straight_line_error_m": 0.0108,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95332,
+      "z_m": 0.20022
+    },
+    {
+      "t": 35.0,
+      "raw": 35.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.642,
+      "straight_line_error_m": 0.01081,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95334,
+      "z_m": 0.20021
+    },
+    {
+      "t": 36.0,
+      "raw": 36.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.651,
+      "straight_line_error_m": 0.01081,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95336,
+      "z_m": 0.20019
+    },
+    {
+      "t": 37.0,
+      "raw": 37.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.66,
+      "straight_line_error_m": 0.01082,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95338,
+      "z_m": 0.20017
+    },
+    {
+      "t": 38.0,
+      "raw": 38.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.668,
+      "straight_line_error_m": 0.01082,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9534,
+      "z_m": 0.20015
+    },
+    {
+      "t": 39.0,
+      "raw": 39.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.676,
+      "straight_line_error_m": 0.01082,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95342,
+      "z_m": 0.20013
+    },
+    {
+      "t": 40.0,
+      "raw": 40.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.683,
+      "straight_line_error_m": 0.01083,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95344,
+      "z_m": 0.20012
+    },
+    {
+      "t": 41.0,
+      "raw": 41.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.69,
+      "straight_line_error_m": 0.01083,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95346,
+      "z_m": 0.2001
+    },
+    {
+      "t": 42.0,
+      "raw": 42.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.696,
+      "straight_line_error_m": 0.01083,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95348,
+      "z_m": 0.20008
+    },
+    {
+      "t": 43.0,
+      "raw": 43.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.702,
+      "straight_line_error_m": 0.01083,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9535,
+      "z_m": 0.20007
+    },
+    {
+      "t": 44.0,
+      "raw": 44.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.708,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95352,
+      "z_m": 0.20005
+    },
+    {
+      "t": 45.0,
+      "raw": 45.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.713,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95354,
+      "z_m": 0.20004
+    },
+    {
+      "t": 46.0,
+      "raw": 46.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.718,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95355,
+      "z_m": 0.20002
+    },
+    {
+      "t": 47.0,
+      "raw": 47.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.723,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95357,
+      "z_m": 0.20001
+    },
+    {
+      "t": 48.0,
+      "raw": 48.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.728,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95359,
+      "z_m": 0.19999
+    },
+    {
+      "t": 49.0,
+      "raw": 49.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.732,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95361,
+      "z_m": 0.19998
+    },
+    {
+      "t": 50.0,
+      "raw": 50.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.736,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95363,
+      "z_m": 0.19997
+    },
+    {
+      "t": 51.0,
+      "raw": 51.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.74,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95364,
+      "z_m": 0.19995
+    },
+    {
+      "t": 52.0,
+      "raw": 52.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.744,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95366,
+      "z_m": 0.19994
+    },
+    {
+      "t": 53.0,
+      "raw": 53.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.748,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95368,
+      "z_m": 0.19993
+    },
+    {
+      "t": 54.0,
+      "raw": 54.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.751,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9537,
+      "z_m": 0.19992
+    },
+    {
+      "t": 55.0,
+      "raw": 55.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.754,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95371,
+      "z_m": 0.1999
+    },
+    {
+      "t": 56.0,
+      "raw": 56.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.758,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95373,
+      "z_m": 0.19989
+    },
+    {
+      "t": 57.0,
+      "raw": 57.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.761,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95375,
+      "z_m": 0.19988
+    },
+    {
+      "t": 58.0,
+      "raw": 58.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.764,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95377,
+      "z_m": 0.19987
+    },
+    {
+      "t": 59.0,
+      "raw": 59.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.766,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95378,
+      "z_m": 0.19986
+    },
+    {
+      "t": 60.0,
+      "raw": 60.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.769,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9538,
+      "z_m": 0.19984
+    },
+    {
+      "t": 61.0,
+      "raw": 61.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.772,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95382,
+      "z_m": 0.19983
+    },
+    {
+      "t": 62.0,
+      "raw": 62.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.774,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95383,
+      "z_m": 0.19982
+    },
+    {
+      "t": 63.0,
+      "raw": 63.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.777,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95385,
+      "z_m": 0.19981
+    },
+    {
+      "t": 64.0,
+      "raw": 64.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.779,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95386,
+      "z_m": 0.1998
+    },
+    {
+      "t": 65.0,
+      "raw": 65.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.782,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95388,
+      "z_m": 0.19979
+    },
+    {
+      "t": 66.0,
+      "raw": 66.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.784,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95389,
+      "z_m": 0.19978
+    },
+    {
+      "t": 67.0,
+      "raw": 67.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.786,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95391,
+      "z_m": 0.19977
+    },
+    {
+      "t": 68.0,
+      "raw": 68.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.788,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95393,
+      "z_m": 0.19976
+    },
+    {
+      "t": 69.0,
+      "raw": 69.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.791,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95394,
+      "z_m": 0.19975
+    },
+    {
+      "t": 70.0,
+      "raw": 70.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.793,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95396,
+      "z_m": 0.19974
+    },
+    {
+      "t": 71.0,
+      "raw": 71.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.795,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95397,
+      "z_m": 0.19973
+    },
+    {
+      "t": 72.0,
+      "raw": 72.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.797,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95398,
+      "z_m": 0.19972
+    },
+    {
+      "t": 73.0,
+      "raw": 73.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.799,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.954,
+      "z_m": 0.19971
+    },
+    {
+      "t": 74.0,
+      "raw": 74.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.801,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95401,
+      "z_m": 0.1997
+    },
+    {
+      "t": 75.0,
+      "raw": 75.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.802,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95403,
+      "z_m": 0.19969
+    },
+    {
+      "t": 76.0,
+      "raw": 76.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.804,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95404,
+      "z_m": 0.19968
+    },
+    {
+      "t": 77.0,
+      "raw": 77.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.806,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95406,
+      "z_m": 0.19967
+    },
+    {
+      "t": 78.0,
+      "raw": 78.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.808,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95407,
+      "z_m": 0.19966
+    },
+    {
+      "t": 79.0,
+      "raw": 79.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.81,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95408,
+      "z_m": 0.19965
+    },
+    {
+      "t": 80.0,
+      "raw": 80.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.811,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9541,
+      "z_m": 0.19964
+    },
+    {
+      "t": 81.0,
+      "raw": 81.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.813,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95411,
+      "z_m": 0.19964
+    },
+    {
+      "t": 82.0,
+      "raw": 82.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.815,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95412,
+      "z_m": 0.19963
+    },
+    {
+      "t": 83.0,
+      "raw": 83.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.816,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95414,
+      "z_m": 0.19962
+    },
+    {
+      "t": 84.0,
+      "raw": 84.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.818,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95415,
+      "z_m": 0.19961
+    },
+    {
+      "t": 85.0,
+      "raw": 85.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.82,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95416,
+      "z_m": 0.1996
+    },
+    {
+      "t": 86.0,
+      "raw": 86.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.821,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95418,
+      "z_m": 0.19959
+    },
+    {
+      "t": 87.0,
+      "raw": 87.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.823,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95419,
+      "z_m": 0.19959
+    },
+    {
+      "t": 88.0,
+      "raw": 88.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.824,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9542,
+      "z_m": 0.19958
+    },
+    {
+      "t": 89.0,
+      "raw": 89.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.826,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95421,
+      "z_m": 0.19957
+    },
+    {
+      "t": 90.0,
+      "raw": 90.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.828,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95423,
+      "z_m": 0.19956
+    },
+    {
+      "t": 91.0,
+      "raw": 91.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.829,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95424,
+      "z_m": 0.19955
+    },
+    {
+      "t": 92.0,
+      "raw": 92.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.831,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95425,
+      "z_m": 0.19955
+    },
+    {
+      "t": 93.0,
+      "raw": 93.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.832,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95426,
+      "z_m": 0.19954
+    },
+    {
+      "t": 94.0,
+      "raw": 94.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.833,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95427,
+      "z_m": 0.19953
+    },
+    {
+      "t": 95.0,
+      "raw": 95.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.835,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95429,
+      "z_m": 0.19952
+    },
+    {
+      "t": 96.0,
+      "raw": 96.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.836,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9543,
+      "z_m": 0.19951
+    },
+    {
+      "t": 97.0,
+      "raw": 97.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.838,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95431,
+      "z_m": 0.19951
+    },
+    {
+      "t": 98.0,
+      "raw": 98.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.839,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95432,
+      "z_m": 0.1995
+    },
+    {
+      "t": 99.0,
+      "raw": 99.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.841,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95433,
+      "z_m": 0.19949
+    },
+    {
+      "t": 100.0,
+      "raw": 100.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.842,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95434,
+      "z_m": 0.19949
+    },
+    {
+      "t": 101.0,
+      "raw": 101.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.843,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95435,
+      "z_m": 0.19948
+    },
+    {
+      "t": 102.0,
+      "raw": 102.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.845,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95437,
+      "z_m": 0.19947
+    },
+    {
+      "t": 103.0,
+      "raw": 103.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.846,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95438,
+      "z_m": 0.19946
+    },
+    {
+      "t": 104.0,
+      "raw": 104.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.847,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95439,
+      "z_m": 0.19946
+    },
+    {
+      "t": 105.0,
+      "raw": 105.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.849,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9544,
+      "z_m": 0.19945
+    },
+    {
+      "t": 106.0,
+      "raw": 106.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.85,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95441,
+      "z_m": 0.19944
+    },
+    {
+      "t": 107.0,
+      "raw": 107.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.851,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95442,
+      "z_m": 0.19944
+    },
+    {
+      "t": 108.0,
+      "raw": 108.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.853,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95443,
+      "z_m": 0.19943
+    },
+    {
+      "t": 109.0,
+      "raw": 109.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.854,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95444,
+      "z_m": 0.19942
+    },
+    {
+      "t": 110.0,
+      "raw": 110.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.855,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95445,
+      "z_m": 0.19942
+    },
+    {
+      "t": 111.0,
+      "raw": 111.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.856,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95446,
+      "z_m": 0.19941
+    },
+    {
+      "t": 112.0,
+      "raw": 112.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.858,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95447,
+      "z_m": 0.1994
+    },
+    {
+      "t": 113.0,
+      "raw": 113.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.859,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95448,
+      "z_m": 0.1994
+    },
+    {
+      "t": 114.0,
+      "raw": 114.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.86,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95449,
+      "z_m": 0.19939
+    },
+    {
+      "t": 115.0,
+      "raw": 115.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.861,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9545,
+      "z_m": 0.19938
+    },
+    {
+      "t": 116.0,
+      "raw": 116.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.862,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95451,
+      "z_m": 0.19938
+    },
+    {
+      "t": 117.0,
+      "raw": 117.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.864,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95452,
+      "z_m": 0.19937
+    },
+    {
+      "t": 118.0,
+      "raw": 118.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.865,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95453,
+      "z_m": 0.19937
+    },
+    {
+      "t": 119.0,
+      "raw": 119.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.866,
+      "straight_line_error_m": 0.01085,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95454,
+      "z_m": 0.19936
+    },
+    {
+      "t": 120.0,
+      "raw": 120.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.867,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95455,
+      "z_m": 0.19935
+    },
+    {
+      "t": 121.0,
+      "raw": 121.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.868,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95455,
+      "z_m": 0.19935
+    },
+    {
+      "t": 122.0,
+      "raw": 122.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.869,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95456,
+      "z_m": 0.19934
+    },
+    {
+      "t": 123.0,
+      "raw": 123.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.871,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95457,
+      "z_m": 0.19934
+    },
+    {
+      "t": 124.0,
+      "raw": 124.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.872,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95458,
+      "z_m": 0.19933
+    },
+    {
+      "t": 125.0,
+      "raw": 125.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.873,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95459,
+      "z_m": 0.19933
+    },
+    {
+      "t": 126.0,
+      "raw": 126.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.874,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9546,
+      "z_m": 0.19932
+    },
+    {
+      "t": 127.0,
+      "raw": 127.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.875,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95461,
+      "z_m": 0.19931
+    },
+    {
+      "t": 128.0,
+      "raw": 128.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.876,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95462,
+      "z_m": 0.19931
+    },
+    {
+      "t": 129.0,
+      "raw": 129.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.877,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95462,
+      "z_m": 0.1993
+    },
+    {
+      "t": 130.0,
+      "raw": 130.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.878,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95463,
+      "z_m": 0.1993
+    },
+    {
+      "t": 131.0,
+      "raw": 131.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.879,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95464,
+      "z_m": 0.19929
+    },
+    {
+      "t": 132.0,
+      "raw": 132.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.88,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95465,
+      "z_m": 0.19929
+    },
+    {
+      "t": 133.0,
+      "raw": 133.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.881,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95466,
+      "z_m": 0.19928
+    },
+    {
+      "t": 134.0,
+      "raw": 134.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.882,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95467,
+      "z_m": 0.19928
+    },
+    {
+      "t": 135.0,
+      "raw": 135.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.883,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95467,
+      "z_m": 0.19927
+    },
+    {
+      "t": 136.0,
+      "raw": 136.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.884,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95468,
+      "z_m": 0.19927
+    },
+    {
+      "t": 137.0,
+      "raw": 137.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.885,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95469,
+      "z_m": 0.19926
+    },
+    {
+      "t": 138.0,
+      "raw": 138.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.886,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9547,
+      "z_m": 0.19926
+    },
+    {
+      "t": 139.0,
+      "raw": 139.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.887,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9547,
+      "z_m": 0.19925
+    },
+    {
+      "t": 140.0,
+      "raw": 140.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.888,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95471,
+      "z_m": 0.19925
+    },
+    {
+      "t": 141.0,
+      "raw": 141.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.889,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95472,
+      "z_m": 0.19924
+    },
+    {
+      "t": 142.0,
+      "raw": 142.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.89,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95473,
+      "z_m": 0.19924
+    },
+    {
+      "t": 143.0,
+      "raw": 143.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.891,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95473,
+      "z_m": 0.19923
+    },
+    {
+      "t": 144.0,
+      "raw": 144.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.892,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95474,
+      "z_m": 0.19923
+    },
+    {
+      "t": 145.0,
+      "raw": 145.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.893,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95475,
+      "z_m": 0.19922
+    },
+    {
+      "t": 146.0,
+      "raw": 146.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.894,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95476,
+      "z_m": 0.19922
+    },
+    {
+      "t": 147.0,
+      "raw": 147.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.895,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95476,
+      "z_m": 0.19921
+    },
+    {
+      "t": 148.0,
+      "raw": 148.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.896,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95477,
+      "z_m": 0.19921
+    },
+    {
+      "t": 149.0,
+      "raw": 149.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.897,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95478,
+      "z_m": 0.19921
+    },
+    {
+      "t": 150.0,
+      "raw": 150.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.898,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95478,
+      "z_m": 0.1992
+    },
+    {
+      "t": 151.0,
+      "raw": 151.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.899,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95479,
+      "z_m": 0.1992
+    },
+    {
+      "t": 152.0,
+      "raw": 152.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.899,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9548,
+      "z_m": 0.19919
+    },
+    {
+      "t": 153.0,
+      "raw": 153.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.9,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9548,
+      "z_m": 0.19919
+    },
+    {
+      "t": 154.0,
+      "raw": 154.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.901,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95481,
+      "z_m": 0.19918
+    },
+    {
+      "t": 155.0,
+      "raw": 155.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.902,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95482,
+      "z_m": 0.19918
+    },
+    {
+      "t": 156.0,
+      "raw": 156.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.903,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95482,
+      "z_m": 0.19918
+    },
+    {
+      "t": 157.0,
+      "raw": 157.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.904,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95483,
+      "z_m": 0.19917
+    },
+    {
+      "t": 158.0,
+      "raw": 158.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.905,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95484,
+      "z_m": 0.19917
+    },
+    {
+      "t": 159.0,
+      "raw": 159.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.905,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95484,
+      "z_m": 0.19916
+    },
+    {
+      "t": 160.0,
+      "raw": 160.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.906,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95485,
+      "z_m": 0.19916
+    },
+    {
+      "t": 161.0,
+      "raw": 161.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.907,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95485,
+      "z_m": 0.19915
+    },
+    {
+      "t": 162.0,
+      "raw": 162.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.908,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95486,
+      "z_m": 0.19915
+    },
+    {
+      "t": 163.0,
+      "raw": 163.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.909,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95487,
+      "z_m": 0.19915
+    },
+    {
+      "t": 164.0,
+      "raw": 164.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.909,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95487,
+      "z_m": 0.19914
+    },
+    {
+      "t": 165.0,
+      "raw": 165.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.91,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95488,
+      "z_m": 0.19914
+    },
+    {
+      "t": 166.0,
+      "raw": 166.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.911,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95488,
+      "z_m": 0.19914
+    },
+    {
+      "t": 167.0,
+      "raw": 167.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.912,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95489,
+      "z_m": 0.19913
+    },
+    {
+      "t": 168.0,
+      "raw": 168.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.913,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9549,
+      "z_m": 0.19913
+    },
+    {
+      "t": 169.0,
+      "raw": 169.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.913,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9549,
+      "z_m": 0.19912
+    },
+    {
+      "t": 170.0,
+      "raw": 170.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.914,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95491,
+      "z_m": 0.19912
+    },
+    {
+      "t": 171.0,
+      "raw": 171.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.915,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95491,
+      "z_m": 0.19912
+    },
+    {
+      "t": 172.0,
+      "raw": 172.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.916,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95492,
+      "z_m": 0.19911
+    },
+    {
+      "t": 173.0,
+      "raw": 173.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.916,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95492,
+      "z_m": 0.19911
+    },
+    {
+      "t": 174.0,
+      "raw": 174.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.917,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95493,
+      "z_m": 0.19911
+    },
+    {
+      "t": 175.0,
+      "raw": 175.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.918,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95493,
+      "z_m": 0.1991
+    },
+    {
+      "t": 176.0,
+      "raw": 176.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.918,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95494,
+      "z_m": 0.1991
+    },
+    {
+      "t": 177.0,
+      "raw": 177.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.919,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95494,
+      "z_m": 0.1991
+    },
+    {
+      "t": 178.0,
+      "raw": 178.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.92,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95495,
+      "z_m": 0.19909
+    },
+    {
+      "t": 179.0,
+      "raw": 179.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.92,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95495,
+      "z_m": 0.19909
+    },
+    {
+      "t": 180.0,
+      "raw": 180.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.921,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95496,
+      "z_m": 0.19909
+    },
+    {
+      "t": 181.0,
+      "raw": 181.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.922,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95496,
+      "z_m": 0.19908
+    },
+    {
+      "t": 182.0,
+      "raw": 182.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.923,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95497,
+      "z_m": 0.19908
+    },
+    {
+      "t": 183.0,
+      "raw": 183.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.923,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95497,
+      "z_m": 0.19908
+    },
+    {
+      "t": 184.0,
+      "raw": 184.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.924,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95498,
+      "z_m": 0.19907
+    },
+    {
+      "t": 185.0,
+      "raw": 185.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.925,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95498,
+      "z_m": 0.19907
+    },
+    {
+      "t": 186.0,
+      "raw": 186.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.925,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95499,
+      "z_m": 0.19907
+    },
+    {
+      "t": 187.0,
+      "raw": 187.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.926,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95499,
+      "z_m": 0.19906
+    },
+    {
+      "t": 188.0,
+      "raw": 188.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.926,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.955,
+      "z_m": 0.19906
+    },
+    {
+      "t": 189.0,
+      "raw": 189.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.927,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.955,
+      "z_m": 0.19906
+    },
+    {
+      "t": 190.0,
+      "raw": 190.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.928,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95501,
+      "z_m": 0.19905
+    },
+    {
+      "t": 191.0,
+      "raw": 191.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.928,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95501,
+      "z_m": 0.19905
+    },
+    {
+      "t": 192.0,
+      "raw": 192.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.929,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95502,
+      "z_m": 0.19905
+    },
+    {
+      "t": 193.0,
+      "raw": 193.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.93,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95502,
+      "z_m": 0.19905
+    },
+    {
+      "t": 194.0,
+      "raw": 194.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.93,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95503,
+      "z_m": 0.19904
+    },
+    {
+      "t": 195.0,
+      "raw": 195.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.931,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95503,
+      "z_m": 0.19904
+    },
+    {
+      "t": 196.0,
+      "raw": 196.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.931,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95503,
+      "z_m": 0.19904
+    },
+    {
+      "t": 197.0,
+      "raw": 197.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.932,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95504,
+      "z_m": 0.19903
+    },
+    {
+      "t": 198.0,
+      "raw": 198.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.932,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95504,
+      "z_m": 0.19903
+    },
+    {
+      "t": 199.0,
+      "raw": 199.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.933,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95505,
+      "z_m": 0.19903
+    },
+    {
+      "t": 200.0,
+      "raw": 200.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.934,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95505,
+      "z_m": 0.19903
+    },
+    {
+      "t": 201.0,
+      "raw": 201.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.934,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95506,
+      "z_m": 0.19902
+    },
+    {
+      "t": 202.0,
+      "raw": 202.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.935,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95506,
+      "z_m": 0.19902
+    },
+    {
+      "t": 203.0,
+      "raw": 203.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.935,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95506,
+      "z_m": 0.19902
+    },
+    {
+      "t": 204.0,
+      "raw": 204.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.936,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95507,
+      "z_m": 0.19902
+    },
+    {
+      "t": 205.0,
+      "raw": 205.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.936,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95507,
+      "z_m": 0.19901
+    },
+    {
+      "t": 206.0,
+      "raw": 206.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.937,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95508,
+      "z_m": 0.19901
+    },
+    {
+      "t": 207.0,
+      "raw": 207.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.937,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95508,
+      "z_m": 0.19901
+    },
+    {
+      "t": 208.0,
+      "raw": 208.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.938,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95508,
+      "z_m": 0.19901
+    },
+    {
+      "t": 209.0,
+      "raw": 209.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.939,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95509,
+      "z_m": 0.199
+    },
+    {
+      "t": 210.0,
+      "raw": 210.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.939,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95509,
+      "z_m": 0.199
+    },
+    {
+      "t": 211.0,
+      "raw": 211.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.94,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95509,
+      "z_m": 0.199
+    },
+    {
+      "t": 212.0,
+      "raw": 212.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.94,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9551,
+      "z_m": 0.199
+    },
+    {
+      "t": 213.0,
+      "raw": 213.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.941,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.9551,
+      "z_m": 0.19899
+    },
+    {
+      "t": 214.0,
+      "raw": 214.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.941,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95511,
+      "z_m": 0.19899
+    },
+    {
+      "t": 215.0,
+      "raw": 215.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.942,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95511,
+      "z_m": 0.19899
+    },
+    {
+      "t": 216.0,
+      "raw": 216.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.942,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95511,
+      "z_m": 0.19899
+    },
+    {
+      "t": 217.0,
+      "raw": 217.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.943,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95512,
+      "z_m": 0.19898
+    },
+    {
+      "t": 218.0,
+      "raw": 218.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.943,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95512,
+      "z_m": 0.19898
+    },
+    {
+      "t": 219.0,
+      "raw": 219.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.944,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95512,
+      "z_m": 0.19898
+    },
+    {
+      "t": 220.0,
+      "raw": 220.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.944,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95513,
+      "z_m": 0.19898
+    },
+    {
+      "t": 221.0,
+      "raw": 221.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.944,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95513,
+      "z_m": 0.19898
+    },
+    {
+      "t": 222.0,
+      "raw": 222.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.945,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95513,
+      "z_m": 0.19897
+    },
+    {
+      "t": 223.0,
+      "raw": 223.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.945,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95514,
+      "z_m": 0.19897
+    },
+    {
+      "t": 224.0,
+      "raw": 224.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.946,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95514,
+      "z_m": 0.19897
+    },
+    {
+      "t": 225.0,
+      "raw": 225.0,
+      "floor": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "both_grips": false,
+      "other_support": false,
+      "elbow_deg": 96.946,
+      "straight_line_error_m": 0.01084,
+      "toe_clearance_m": -0.00029,
+      "chin_minus_bar_m": -1.95514,
+      "z_m": 0.19897
+    }
+  ]
+}

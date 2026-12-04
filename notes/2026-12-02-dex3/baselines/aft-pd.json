@@ -1,0 +1,421 @@
+{
+  "scorecard": {
+    "edition": "2025-06-01",
+    "age": 30,
+    "sex": "M",
+    "standard": "general",
+    "events": {
+      "mdl": {
+        "event": "mdl",
+        "raw": null,
+        "unit": "lb",
+        "age_column": 27,
+        "scale_column": "M|C",
+        "standard": "general",
+        "points": null,
+        "meets_minimum": null,
+        "threshold": null,
+        "pdf_page": null,
+        "status": "unreached",
+        "attempts": [],
+        "safety_stops": []
+      },
+      "hrp": {
+        "event": "hrp",
+        "raw": null,
+        "unit": "reps",
+        "age_column": 27,
+        "scale_column": "M|C",
+        "standard": "general",
+        "points": null,
+        "meets_minimum": null,
+        "threshold": null,
+        "pdf_page": null,
+        "status": "unreached"
+      },
+      "sdc": {
+        "event": "sdc",
+        "raw": null,
+        "unit": "s",
+        "age_column": 27,
+        "scale_column": "M|C",
+        "standard": "general",
+        "points": null,
+        "meets_minimum": null,
+        "threshold": null,
+        "pdf_page": null,
+        "status": "unreached",
+        "legs": []
+      },
+      "plk": {
+        "event": "plk",
+        "raw": null,
+        "unit": "s",
+        "age_column": 27,
+        "scale_column": "M|C",
+        "standard": "general",
+        "points": null,
+        "meets_minimum": null,
+        "threshold": null,
+        "pdf_page": null,
+        "status": "unreached",
+        "warning_s": null
+      },
+      "run": {
+        "event": "run",
+        "raw": null,
+        "unit": "s",
+        "age_column": 27,
+        "scale_column": "M|C",
+        "standard": "general",
+        "points": null,
+        "meets_minimum": null,
+        "threshold": null,
+        "pdf_page": null,
+        "status": "unreached",
+        "progress_m": 0.0
+      }
+    },
+    "minimum_event_points": 60,
+    "minimum_total": 300,
+    "total": null,
+    "pass": null,
+    "points_out_of": 500,
+    "normalized": null,
+    "evaluation": "instruction",
+    "rules_revision": "aft-2026.6-dex3-1",
+    "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+    "returned": false,
+    "complete": false,
+    "equipment_returned": null,
+    "current_stage": "preparation",
+    "stage_state": "bend_reach",
+    "ended": "adapter_withdrew_before_first_station",
+    "elapsed_s": 30.00000000001368,
+    "arrivals_s": {},
+    "event_starts_s": {},
+    "transition_log": [],
+    "prep_started_s": null,
+    "prep_completed": [],
+    "deadlift_warmup_started_s": null,
+    "run_signal_s": null,
+    "administration_on_time": null,
+    "closest_to_current_station_m": 2.9126587103203483,
+    "max_displacement_from_entrance_m": 0.0873413967430563,
+    "robot": "unitree-g1-edu-29-dex3-1-v1",
+    "controller": "pd"
+  },
+  "instruction": "Complete the individual Army Fitness Test. Walk from the entrance to the yellow preparation area. Do the Army preparation drill in order: Bend and Reach, Rear Lunge, High Jumper, Rower, Squat Bender, Windmill, Forward Lunge, Prone Row, Bent-Leg Body Twist, Push-Up. Do five four-count repetitions each. Warm up at the marked hex bars for ten minutes. Choose your weight in pounds and deadlift three continuous repetitions. You may make a second attempt. On the blue area do as many hand-release T push-ups as you can in two minutes. On the white 25-meter lines complete the sprint, backward sled drag, lateral, two-kettlebell carry and sprint. Plank in the orange area. Rest five minutes after each of the first three events and ten minutes after the plank. At the road start, run out to the one-mile turn and back. Leave the equipment in place and return to the entrance.",
+  "seed": 0,
+  "reset_count": 1,
+  "gymnasium_id": "EmbodiedGym-ArmyAFT-v0",
+  "record_type": "finished_evaluation",
+  "observation_limit_s": null,
+  "controller": {
+    "streams_actually_read": [
+      "joint_pos at reset"
+    ],
+    "weights": "none"
+  },
+  "motor_action_sha256": "8b7c6e7dfcdd1436139842d8ce6aae6d30d7b885a46f825505c407c046f08a2b",
+  "sampled_trajectory": [
+    {
+      "t": 0.02,
+      "pelvis_xyz": [
+        2.8790362924774846e-06,
+        -4.000067030640503,
+        0.7822068426151886
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 1.0,
+      "pelvis_xyz": [
+        3.92136070132916e-05,
+        -3.9375679597517292,
+        0.7801197563701946
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 2.0,
+      "pelvis_xyz": [
+        -6.230976568956837e-05,
+        -3.918697692780068,
+        0.7784862679908873
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 3.0,
+      "pelvis_xyz": [
+        9.360449803464081e-05,
+        -3.964750228974283,
+        0.7816037630233929
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 4.0,
+      "pelvis_xyz": [
+        9.043921354306434e-05,
+        -3.958363938338461,
+        0.7813462794824655
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 5.0,
+      "pelvis_xyz": [
+        4.8918455631714244e-05,
+        -3.9310809908240603,
+        0.7796135495547333
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 6.0,
+      "pelvis_xyz": [
+        6.500129943625769e-05,
+        -3.946808911439472,
+        0.7807399026771368
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 7.0,
+      "pelvis_xyz": [
+        7.748659539070047e-05,
+        -3.9577936446570567,
+        0.7813209173551738
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 8.0,
+      "pelvis_xyz": [
+        6.134616478394309e-05,
+        -3.9428855225602337,
+        0.780490480306323
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 9.0,
+      "pelvis_xyz": [
+        6.103846340242385e-05,
+        -3.9420893652769595,
+        0.78043793269958
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 10.0,
+      "pelvis_xyz": [
+        7.302903077386364e-05,
+        -3.9521027353918,
+        0.7810406164826121
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 11.0,
+      "pelvis_xyz": [
+        6.912774593481236e-05,
+        -3.9483486632219704,
+        0.7808306949608599
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 12.0,
+      "pelvis_xyz": [
+        6.386846329316836e-05,
+        -3.943442671244709,
+        0.7805273096630575
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 13.0,
+      "pelvis_xyz": [
+        6.957913452957248e-05,
+        -3.9479681463116822,
+        0.7808086047424555
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 14.0,
+      "pelvis_xyz": [
+        7.141870597893755e-05,
+        -3.9492241615813293,
+        0.7808814230902426
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 15.0,
+      "pelvis_xyz": [
+        6.783763726202776e-05,
+        -3.945750391755235,
+        0.7806741824611432
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 16.0,
+      "pelvis_xyz": [
+        6.904714045012773e-05,
+        -3.946413631939816,
+        0.7807151431534699
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 17.0,
+      "pelvis_xyz": [
+        7.173836676033758e-05,
+        -3.9483862601725557,
+        0.7808330056014283
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 18.0,
+      "pelvis_xyz": [
+        7.068562781564929e-05,
+        -3.9471153091084044,
+        0.7807575959021607
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 19.0,
+      "pelvis_xyz": [
+        7.025321559212853e-05,
+        -3.9463756237325875,
+        0.7807127468677814
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 20.0,
+      "pelvis_xyz": [
+        7.198895067849589e-05,
+        -3.9475157934956546,
+        0.7807816254899332
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 21.0,
+      "pelvis_xyz": [
+        7.238877658954666e-05,
+        -3.9475103926548867,
+        0.7807812583597906
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 22.0,
+      "pelvis_xyz": [
+        7.194593901825549e-05,
+        -3.946772393108165,
+        0.780736877802319
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 23.0,
+      "pelvis_xyz": [
+        7.272340126690576e-05,
+        -3.9470901906352727,
+        0.7807560939822112
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 24.0,
+      "pelvis_xyz": [
+        7.352216619287721e-05,
+        -3.9474340056836383,
+        0.7807766894716422
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 25.0,
+      "pelvis_xyz": [
+        7.351401708906024e-05,
+        -3.9470812514676132,
+        0.7807555179018395
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 26.0,
+      "pelvis_xyz": [
+        7.382926007738075e-05,
+        -3.947008261666448,
+        0.7807511228391136
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 27.0,
+      "pelvis_xyz": [
+        7.452505685736773e-05,
+        -3.947268396491282,
+        0.7807667587806275
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 28.0,
+      "pelvis_xyz": [
+        7.484255130317507e-05,
+        -3.947205013853498,
+        0.780762939847649
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 29.0,
+      "pelvis_xyz": [
+        7.506798543915044e-05,
+        -3.9470631254602577,
+        0.7807544014031748
+      ],
+      "stage": "preparation"
+    },
+    {
+      "t": 30.0,
+      "pelvis_xyz": [
+        7.557225899947978e-05,
+        -3.947164724153094,
+        0.780760510533862
+      ],
+      "stage": "preparation"
+    }
+  ],
+  "wall_s": 22.42252540960908,
+  "physics": "MuJoCo 3.10.0",
+  "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+  "file_sha256": {
+    "sports_bench/gym/factory_sensors.py": "c5f654fd72626f4a7629d53947f9eed48a18845caf485369495678fa324b237e",
+    "sports_bench/gym/field_session.py": "28bf74a609e71a6d450f2d1ecaaa3f7a1b78d2fa423d37f4364b1cb3829edee6",
+    "sports_bench/gym/field.py": "04751ca9ca787aac253f461880df823f0bb896b09459586da11f196e3405733b",
+    "sports_bench/gym/dex3.py": "49dfc7e585e6e910f96b0675641ddfd3d7270fa958f5f2dff0eb19c06473817d",
+    "tools/evaluate_groot.py": "5619e901e643cc3e811febd96840779bd3e1c69fdc57f4c0684177832a5de1b3",
+    "tools/evaluate_nfl.py": "1d9c2c5567b277a2632bc0e889a24f780ab3993ed3a667576292b08d2f4cdd7f",
+    "sports_bench/gym/aft.py": "dbdf6b580d4036a8b4f5f1d90e0893de4ea06fe00729fe91e36a0740aaf80b4f",
+    "sports_bench/gym/aft_observer.py": "124978d8bbce910c6af34f1278c469012d8e0b1907dc73a9639d6ab3d12b9ca1",
+    "sports_bench/gym/aft_venue.py": "c7090dbd64370a04633f8e6dba9f342427490e21c393302ef98c9a6761ef1e14",
+    "sports_bench/referees/aft.py": "571c22604cf620f9f9792c0c8aa97037afcc1ec5ee1556fcfff9dfcad860ec4e",
+    "sports_bench/referees/aft_events.py": "975a95b679c7c1a35072aa0ca07b85c68a8b6b7d141e09b27032fde63031e5c2",
+    "sports_bench/referees/run_course.py": "a19437d76a615f3c7cac1034426c1eeaac64eebc067e585b216904a83e6a4814",
+    "standards/tables/aft_scores.csv": "828b25d7fc0647b1b076213a892bd43186eda5db2cdd6779dcf7bc078577ca18"
+  },
+  "cold_start_withdrawal_s": 30.0
+}

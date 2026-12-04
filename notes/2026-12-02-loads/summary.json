@@ -1,0 +1,104 @@
+{
+  "events": {
+    "bench": {
+      "weight_N": [
+        1001.1917586824999
+      ],
+      "scene_sha256": "c1e45a2a09721ea9aed1f138a72000b87939241d0f9889a92eb9f45836e71824",
+      "archives": {
+        "load-audit-bench.json.gz": "c60048232d9123c0269411e01da1c62a12790161de10e8a4d698dcdd2315c8b0",
+        "refined-audit-bench.json.gz": "b29ab6ef43a85c4cb9bad3e86d3f7e50f7ee3af563cd7ed7671a6350183d7fb7"
+      },
+      "configurations": 160,
+      "geometry_admitted": 28,
+      "outer_solved": 28,
+      "outer_unknown": 0,
+      "outer_infeasible": 0,
+      "load_supported_inner": 0,
+      "full_load_survives_outer": 1,
+      "maximum_outer": {
+        "source": "refined-bench",
+        "index": 2,
+        "phase": "rack",
+        "t": null,
+        "fraction": 1.0
+      },
+      "maximum_inner": {
+        "source": "refined-bench",
+        "index": 2,
+        "phase": "rack",
+        "fraction": 0.918634765250232
+      },
+      "measured_grasp_snapshots": 10
+    },
+    "mdl": {
+      "weight_N": [
+        669.6860440206601
+      ],
+      "scene_sha256": "def387d0dec44315220caac6fee784103f52020c7d8ae3be2caa673d78124b1d",
+      "archives": {
+        "v5-load-audit-mdl.json.gz": "9c6eb17c57549a5eac62416802d1174304efa5357c9348ad99ce97539aaeb3af",
+        "refined-audit-mdl.json.gz": "0187565a8ed589db0d11691dd3d24ed33c31220d51b488ce187384213030ed3a"
+      },
+      "configurations": 781,
+      "geometry_admitted": 666,
+      "outer_solved": 666,
+      "outer_unknown": 0,
+      "outer_infeasible": 0,
+      "load_supported_inner": 0,
+      "full_load_survives_outer": 0,
+      "maximum_outer": {
+        "source": "v5-mdl-square",
+        "index": 4,
+        "phase": "lift_3",
+        "t": null,
+        "fraction": 0.17561928536476554
+      },
+      "maximum_inner": {
+        "source": "v5-mdl-square",
+        "index": 4,
+        "phase": "lift_3",
+        "fraction": 0.17553284725529134
+      },
+      "measured_grasp_snapshots": 663
+    },
+    "sdc": {
+      "weight_N": [
+        177.98964598800004,
+        177.98964598800004
+      ],
+      "scene_sha256": "def387d0dec44315220caac6fee784103f52020c7d8ae3be2caa673d78124b1d",
+      "archives": {
+        "v5-load-audit-sdc.json.gz": "fb37232d03a2cad6d89d38b42aa01ec832b04ad9beef9d1b95a8bb273e27b305",
+        "refined-audit-sdc.json.gz": "37b20debec48a5d863143a2717980e29a383f8885b8e204f956fe464f49e86dc"
+      },
+      "configurations": 132,
+      "geometry_admitted": 38,
+      "outer_solved": 37,
+      "outer_unknown": 1,
+      "outer_infeasible": 0,
+      "load_supported_inner": 0,
+      "full_load_survives_outer": 0,
+      "maximum_outer": {
+        "source": "v5-sdc-square",
+        "index": 2,
+        "phase": "raise_1",
+        "t": null,
+        "fraction": 0.33027220817758907
+      },
+      "maximum_inner": {
+        "source": "v5-sdc-square",
+        "index": 2,
+        "phase": "raise_1",
+        "fraction": 0.3295948244950954
+      },
+      "measured_grasp_snapshots": 14
+    }
+  },
+  "side_pinch": {
+    "each_pad_normal_limit_N": 28.18639,
+    "one_hand_arbitrary_orientation_bound_N": 59.191419,
+    "two_hand_bound_N": 118.382838,
+    "valid_for": "Only opposing flat inner faces, no slide end stop, palm or edge bearing."
+  }
+}

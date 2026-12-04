@@ -1,0 +1,9 @@
+{
+  "exercise": "curl_left",
+  "steps": 1500,
+  "load_intact_in_interval": true,
+  "supported_steps_in_interval": 0,
+  "correct_grip_steps": 0,
+  "end_qpos_sha256": "59c5f889ba793923c321236165e0e9614a57e77e7d2d4eac4847cbe2122a3690",
+  "motor_tape_sha256": "541d56752d86b2f0b21f581befa449724f9e643e9020f233ab72220dc847f6c3"
+}

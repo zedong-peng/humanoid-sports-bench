@@ -1,0 +1,71 @@
+{
+  "evaluation": "unranked_station_witnesses",
+  "robot": "unitree-g1-edu-29-dex3-1-v1",
+  "suite": "nba",
+  "cohort_year": 2026,
+  "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+  "demonstrated": 5,
+  "total": 5,
+  "stations": [
+    {
+      "event": "standing_vertical_leap",
+      "raw": 7.5,
+      "unit": "in",
+      "percentile": 0.0,
+      "player_count": 71,
+      "player_min": 24.0,
+      "player_max": 40.0,
+      "record": "nba/standing-verified.json",
+      "record_sha256": "b18211e3a83c02ccf0afe8e9e01ce76bff94701f06db1713f67dc1d1b9e8fbf4",
+      "referee_revision": "nba-2026.4-dex3-1"
+    },
+    {
+      "event": "max_vertical_leap",
+      "raw": 2.0,
+      "unit": "in",
+      "percentile": 0.0,
+      "player_count": 71,
+      "player_min": 28.0,
+      "player_max": 45.5,
+      "record": "nba/approach-verified.json",
+      "record_sha256": "785838e09704a97de36ed1cc168d92fd047aeeac7fab07aef8b99d572734d956",
+      "referee_revision": "nba-2026.4-dex3-1"
+    },
+    {
+      "event": "lane_agility_time",
+      "raw": 72.15871904588433,
+      "unit": "s",
+      "percentile": 0.0,
+      "player_count": 71,
+      "player_min": 10.23,
+      "player_max": 11.91,
+      "record": "nba/lane-centered.json",
+      "record_sha256": "4e224ec5c144b653bf9322f17d11e035408b3a2f62252f677546c5312be800ef",
+      "referee_revision": "nba-2026.4-dex3-1"
+    },
+    {
+      "event": "three_quarter_sprint",
+      "raw": 14.431252814731728,
+      "unit": "s",
+      "percentile": 0.0,
+      "player_count": 71,
+      "player_min": 3.06,
+      "player_max": 3.61,
+      "record": "nba/sprint-amp.json",
+      "record_sha256": "803984b69efa1a90c0d25c356019985a930bf2e11a02433ed0804a6617a276b4",
+      "referee_revision": "nba-2026.4-dex3-1"
+    },
+    {
+      "event": "modified_lane_agility_time",
+      "raw": 20.45749177994221,
+      "unit": "s",
+      "percentile": 0.0,
+      "player_count": 71,
+      "player_min": 2.48,
+      "player_max": 3.39,
+      "record": "nba/shuttle-three.json",
+      "record_sha256": "f101fb5a77772ada647fbb5c2320742641db2c5ec75813129177afa6bcdb8d42",
+      "referee_revision": "nba-2026.4-dex3-1"
+    }
+  ]
+}

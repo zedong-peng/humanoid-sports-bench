@@ -1,0 +1,544 @@
+{
+  "scorecard": {
+    "evaluation": "instruction",
+    "rules_revision": "nba-2026.4-dex3-1",
+    "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+    "cohort_year": 2026,
+    "returned": false,
+    "equipment_returned": null,
+    "complete": false,
+    "normalized": null,
+    "elapsed_s": 30.00000000001368,
+    "ended": "adapter_withdrew_before_first_station",
+    "arrivals_s": {},
+    "current_stage": "warmup",
+    "stage_state": "warmup",
+    "standing_reach_m": null,
+    "warmup_started_s": null,
+    "warmup_residence_s": 0.0,
+    "warmup_observed_motion_s": 0.0,
+    "closest_to_current_station_m": 3.0,
+    "max_displacement_from_entrance_m": 0.0489202701364401,
+    "events": {
+      "standing_vertical_leap": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "in",
+        "attempts": []
+      },
+      "max_vertical_leap": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "in",
+        "attempts": []
+      },
+      "lane_agility_time": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "s",
+        "attempts": []
+      },
+      "three_quarter_sprint": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "s",
+        "attempts": []
+      },
+      "modified_lane_agility_time": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "s",
+        "attempts": []
+      }
+    },
+    "robot": "unitree-g1-edu-29-dex3-1-v1",
+    "controller": "pi05"
+  },
+  "instruction": "Complete the NBA Draft Combine. From the court entrance walk to the yellow warm-up area and warm up dynamically for ten minutes. At the yellow vane rack on the adjacent practice key measure your flat-footed standing reach with both arms up. Do a standing vertical jump without stepping, then a maximum jump with an approach inside the marked fifteen-foot arc. At the left free-throw corner run the lane agility drill around all four cones and reverse, facing the near baseline throughout. Sprint from the baseline to the far free-throw line. At the opposite key straddle the center gate, wait for a red light, touch the lit sideline with a foot, then the other side and run through the middle. Do three shuttle trials. Recover for two minutes between different drills, leave the fixtures in place and return to the entrance.",
+  "seed": 0,
+  "reset_count": 1,
+  "gymnasium_id": "EmbodiedGym-NBADraftCombine-v0",
+  "record_type": "finished_evaluation",
+  "observation_limit_s": 30.0,
+  "controller": {
+    "worker": {
+      "model": "pi05_base",
+      "config": "pi05_aloha",
+      "source": "215abfb217dbac7d5f1273282331b9b1866c0479",
+      "jax": "0.5.3",
+      "backend": "cpu",
+      "weights_manifest_sha256": "5f79cd7222cffe9aa0d84eea8f3b85796ff0ea3e7d18de0b699a09c632ec6fba"
+    },
+    "worker_source_sha256": "956a8beb693c54a5dfd51beaf01c82d678d3702684b5664cd1b04f98dca2f446",
+    "homie": {
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+    },
+    "streams_actually_read": [
+      "instruction",
+      "head RGB",
+      "joint positions and speeds",
+      "pelvis gyroscope",
+      "pelvis accelerometer via gravity filter"
+    ],
+    "chunks": [
+      {
+        "rgb_sha256": "056f1d4188cae63fd79468d6faed0e6b28232b5d444fb1b1df272b6919352827",
+        "capture_s": 0.0,
+        "action_chunk_sha256": "342308ff38b4fc46c13e9f6ca49794ba2c5e9303beee5d313187384488967aff"
+      },
+      {
+        "rgb_sha256": "229ea63c1b1d1ca0dfc1d97758e4b66009640f68ccf16702f0dca904797ba34a",
+        "capture_s": 1.0000000000000007,
+        "action_chunk_sha256": "1a0d0d339862b3c009ad51874f585c7d750ea9d7fd385b5c70bbeab29e5fd9ca"
+      },
+      {
+        "rgb_sha256": "8967f1c678f575ef0ae2ca8403aed8adc8fd101dd8702a3d4f7f42381db69c8a",
+        "capture_s": 1.9999999999998905,
+        "action_chunk_sha256": "b8c0dfcc68a06102f1d2c77fe822bb4220b5767aa96c96bb0907d48894db4bc2"
+      },
+      {
+        "rgb_sha256": "efe0c6479292c12687a4a343a53f26098c60a87ea0255bb6cfb7fd9d9675f530",
+        "capture_s": 2.9999999999997806,
+        "action_chunk_sha256": "118bacd4c9c6293b72130fcbaf82f62a5b91cb46eb11ea3c0094131b25645cb6"
+      },
+      {
+        "rgb_sha256": "32be6b9b6540f984c2ad6a3a34f958a09ec0c65a51350cc13372dab52bad9131",
+        "capture_s": 3.9999999999996705,
+        "action_chunk_sha256": "5e7de1422ab150ba31d5b20e0c9df2fc9fa8ac55ce98d71d99308853185c7242"
+      },
+      {
+        "rgb_sha256": "0e705042b7228dbd189896eb64f61ec86009e132bbd2536d3d14a4d26743f4e3",
+        "capture_s": 5.000000000000004,
+        "action_chunk_sha256": "35cdc075249ca342aa6bdcd0cc01d6f535534c7faf0f9310d4603a9e1f27668f"
+      },
+      {
+        "rgb_sha256": "e6c4e974efc0f71a5782a5441e0068fdb0f0dc0057e55ab2eace58fe115d48b7",
+        "capture_s": 6.000000000000338,
+        "action_chunk_sha256": "d1f7073ea709bec81a5504246908191570394e647850f9051d5c59d8c9f8d579"
+      },
+      {
+        "rgb_sha256": "9628afb808f18c3d821b9491a226cdc45a13d65d483763a40e703c0b70c8c6a7",
+        "capture_s": 7.000000000000672,
+        "action_chunk_sha256": "c98757455445ab5353dd3e9e1cbbc8de46b1fac5d6f484316227351ca2127b6a"
+      },
+      {
+        "rgb_sha256": "1e3d39e780c139beda0f5e908a66a8871786df47745090945295fa48cffbec18",
+        "capture_s": 8.000000000001005,
+        "action_chunk_sha256": "a9c2515b06baaea0520d4b236a0e27f495e6688643d4b736b0814a36d0ed5275"
+      },
+      {
+        "rgb_sha256": "9064f0bfd658aa54c32e4b0489bc187ae1ad5425eaa9d406126795db62bef89d",
+        "capture_s": 9.000000000000451,
+        "action_chunk_sha256": "b1279d226dd702b189ca6fb38b74815173fe21e8cf5f2b3284b909897d3130c3"
+      },
+      {
+        "rgb_sha256": "6d5e13347c86f6b7c0432196610a6d95ddd3a2f7f45ae0a976e280b157bed1aa",
+        "capture_s": 9.999999999999897,
+        "action_chunk_sha256": "175f1d9a5ae72c6d784948f76534a5e92f71b194981b41aedb7bf3b7a97c822d"
+      },
+      {
+        "rgb_sha256": "6d25be1929d78c0993c6fba653d081a0cb0b3a23e9298416616f1293bd166ff6",
+        "capture_s": 10.999999999999343,
+        "action_chunk_sha256": "eb82a1c528a03839946b54646b7094981c240cb477371f48dbae5a27c7c7d835"
+      },
+      {
+        "rgb_sha256": "c4fdf5487b5f228c3afdb2b751311b89113bf44e032599b411afd46acceb6bc7",
+        "capture_s": 11.999999999998789,
+        "action_chunk_sha256": "de6a21450a656e7251cf1bf6aad282f6a03948e5d7b156a80cdb3dc5ea79a69c"
+      },
+      {
+        "rgb_sha256": "a16f326bd72424ab52b735c9664d922b10908c5d893841943a836e5193f630b2",
+        "capture_s": 12.999999999998234,
+        "action_chunk_sha256": "f1cb667135f7c6938febffa21eb691ceeba745faa5d72353acda8387c42b542b"
+      },
+      {
+        "rgb_sha256": "a547ff6c850dc194ca7f200278bd56d07d9f8efd5c9bbab4688138bd877d8544",
+        "capture_s": 13.99999999999768,
+        "action_chunk_sha256": "a06d44495509bbbaa163ccf2035d1a0b33a648d2431857c3f9e42be566046b02"
+      },
+      {
+        "rgb_sha256": "d6c3b821739a4b4d91366f3660483b89829f3d2267d5d2dd60be64930d51b7d2",
+        "capture_s": 14.999999999997126,
+        "action_chunk_sha256": "d424d8032313f1f845527abb2222669bd12855bbc1f82f6dfe338224df2b77b0"
+      },
+      {
+        "rgb_sha256": "abf590bcd61993d5e0339d0c361c3f313236828e9dea0c15411e8d70eb399f28",
+        "capture_s": 15.999999999996572,
+        "action_chunk_sha256": "5df2d444463e8734e27a02289e3fd5a89db940aa1f1450a18ad179ed39adfb65"
+      },
+      {
+        "rgb_sha256": "044a7f5750942004447c70592b6ee68563279ec502903b491381b6601eb911bc",
+        "capture_s": 16.999999999997794,
+        "action_chunk_sha256": "1b8678011c3223b202b51983d6d0a90db808cb803009c71f2c9e0252e94629e4"
+      },
+      {
+        "rgb_sha256": "389e38c22901c65503e6791ef3716c8f4f0de686e7997f8b3300bdd723cf34ce",
+        "capture_s": 17.999999999999016,
+        "action_chunk_sha256": "1cf6544c8e3b6468e94efd52897d057718e6333456dc79e787a449c0d6eb9f15"
+      },
+      {
+        "rgb_sha256": "7868b787a52d287329d3a0ab7f9820066e5cfd62c886289ec788592b21fcda41",
+        "capture_s": 19.000000000000238,
+        "action_chunk_sha256": "b7cea76001feda416edb1565ffb449b60c769b47f566887756570d8c594a5d24"
+      },
+      {
+        "rgb_sha256": "f2c9b87990e8614a61df528289b040c6479d58a2501d79722e7def08248ce1de",
+        "capture_s": 20.00000000000146,
+        "action_chunk_sha256": "0beae0d05528b6ee9f169f07d7cb33cbf8ec89dc70834b0f7b7c7f0282288d6e"
+      },
+      {
+        "rgb_sha256": "3d7b28637291f457d88b0ed235555f54e76b81a98862ec87682568cb78268c24",
+        "capture_s": 21.000000000002682,
+        "action_chunk_sha256": "3668ffc9119504f1f2b924792f6030ecfcd735339115ab1212b03b4fecc22123"
+      },
+      {
+        "rgb_sha256": "0689267f50ffe1bd0d6c2c09c5897a8f0c2f9bfe46447d83f41e420d9bf0e2a8",
+        "capture_s": 22.000000000003904,
+        "action_chunk_sha256": "724a1bce003c0f06afb5ecb27dc913b842fc69fad1feded4bf70eed982ecb0c5"
+      },
+      {
+        "rgb_sha256": "15524bb502b168c6b0b95c97dc80098ec73f78e6fc528ae5116944ee056ea778",
+        "capture_s": 23.000000000005127,
+        "action_chunk_sha256": "c35e8a3f5ff80c6be873995a85e31f3e26bb50bf24351b029ae60c93228e29fb"
+      },
+      {
+        "rgb_sha256": "579951268c62b804f25e4be5329d0a0237e86f75f3be52b503be3904c08e10bf",
+        "capture_s": 24.00000000000635,
+        "action_chunk_sha256": "7c6d9162a5a82d3fb5e22d372321157b645a44391564b21450529b216746c3d0"
+      },
+      {
+        "rgb_sha256": "086b4502968bd8950dff921098faf8a434018bb909bbf711a60361f7acbd1245",
+        "capture_s": 25.00000000000757,
+        "action_chunk_sha256": "03e1590a506c8f7856a0094d568c15d682413bbd88f26efd79ffa9ba799cac3e"
+      },
+      {
+        "rgb_sha256": "3b4553ed8affd8a772001c2890dad31c0f3e67ea0c553cc49c8508fd7fcbde8e",
+        "capture_s": 26.000000000008793,
+        "action_chunk_sha256": "07569583cd52157aef187e13bab41e32421d19602dfd14c7c01321a2f35ce574"
+      },
+      {
+        "rgb_sha256": "273352e0146298f2effb5b511090a2c740a9d77c8871457471c97930bb2f3dba",
+        "capture_s": 27.000000000010015,
+        "action_chunk_sha256": "83e187a876b562bed5fa9281fa5563d2132385db589152c10a29476c5b114718"
+      },
+      {
+        "rgb_sha256": "1c5e3b6dd8b398770745da1af6ceed1ea7c15906d76704c88f9858e2c297862d",
+        "capture_s": 28.000000000011237,
+        "action_chunk_sha256": "22413b6dd07015ce80792edd899a74d57781d671fa6dcaeefcb4621cd6c2c8e0"
+      },
+      {
+        "rgb_sha256": "1addf4a22c1418bcb7ce3ed4b21320c91434dfdcf88a5994ebbdc409bbb17a14",
+        "capture_s": 29.00000000001246,
+        "action_chunk_sha256": "1776e36d9b781b9b3979ed56fcfa5277929ad7b84afa8eeb8fe9491c1f5b3792"
+      }
+    ]
+  },
+  "motor_action_sha256": "cd22a8e5992afc5b8adef5fdd6e2607968ff846aa01695203ae4d83c5bbe23d2",
+  "sampled_trajectory": [
+    {
+      "t": 0.02,
+      "pelvis_xyz": [
+        1.400045260051157,
+        -8.420603713894975,
+        0.7814251654575425
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 1.0,
+      "pelvis_xyz": [
+        1.4013231699668145,
+        -8.450259205491783,
+        0.7598251533930567
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 2.0,
+      "pelvis_xyz": [
+        1.4019053703051074,
+        -8.4490375966982,
+        0.7585026467758634
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 3.0,
+      "pelvis_xyz": [
+        1.4032056280441798,
+        -8.453006945240409,
+        0.7581272227155809
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 4.0,
+      "pelvis_xyz": [
+        1.403414311602937,
+        -8.455556023898325,
+        0.7580730259004809
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 5.0,
+      "pelvis_xyz": [
+        1.4033945391929565,
+        -8.45637119739978,
+        0.7581093637544767
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 6.0,
+      "pelvis_xyz": [
+        1.4029933443543483,
+        -8.456176676385601,
+        0.758196930939133
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 7.0,
+      "pelvis_xyz": [
+        1.4031469488991783,
+        -8.457472213522367,
+        0.7580949053354263
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 8.0,
+      "pelvis_xyz": [
+        1.403185556311414,
+        -8.457594487481698,
+        0.7581142099285617
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 9.0,
+      "pelvis_xyz": [
+        1.4034061993686904,
+        -8.458341222847114,
+        0.7580646863244381
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 10.0,
+      "pelvis_xyz": [
+        1.4030865228292704,
+        -8.4582816278645,
+        0.7580827182672212
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 11.0,
+      "pelvis_xyz": [
+        1.4028717096856385,
+        -8.458223275308258,
+        0.7581098660539896
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 12.0,
+      "pelvis_xyz": [
+        1.4031353856622477,
+        -8.458578885960623,
+        0.7580713113946389
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 13.0,
+      "pelvis_xyz": [
+        1.402192903804224,
+        -8.458064730487806,
+        0.7581007193091253
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 14.0,
+      "pelvis_xyz": [
+        1.402732447826852,
+        -8.458328926719457,
+        0.758092856493133
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 15.0,
+      "pelvis_xyz": [
+        1.4027833988818301,
+        -8.45821601456674,
+        0.7580989430923177
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 16.0,
+      "pelvis_xyz": [
+        1.4028872399621617,
+        -8.458467375192832,
+        0.7580893128053411
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 17.0,
+      "pelvis_xyz": [
+        1.4028403600132913,
+        -8.458532710851504,
+        0.7580813644978416
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 18.0,
+      "pelvis_xyz": [
+        1.402874204200988,
+        -8.458467395652253,
+        0.7580868428617386
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 19.0,
+      "pelvis_xyz": [
+        1.402835292819905,
+        -8.458351133257844,
+        0.7580969252931142
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 20.0,
+      "pelvis_xyz": [
+        1.402810004995826,
+        -8.45848041210438,
+        0.7580490894839338
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 21.0,
+      "pelvis_xyz": [
+        1.4026759516366,
+        -8.4585433401815,
+        0.7580554512791395
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 22.0,
+      "pelvis_xyz": [
+        1.4030816510908712,
+        -8.458379740153491,
+        0.758083715058838
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 23.0,
+      "pelvis_xyz": [
+        1.4034357489058116,
+        -8.458631076382366,
+        0.7580744363121225
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 24.0,
+      "pelvis_xyz": [
+        1.4033493924735418,
+        -8.458581996585828,
+        0.7581313772658623
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 25.0,
+      "pelvis_xyz": [
+        1.4040647824188337,
+        -8.459685867509359,
+        0.7580000237836986
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 26.0,
+      "pelvis_xyz": [
+        1.4037339574351562,
+        -8.459005667549034,
+        0.7580616722215023
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 27.0,
+      "pelvis_xyz": [
+        1.4034153171430825,
+        -8.458762330600123,
+        0.7580748169853835
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 28.0,
+      "pelvis_xyz": [
+        1.4033959251213126,
+        -8.458465830781302,
+        0.7580838491379966
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 29.0,
+      "pelvis_xyz": [
+        1.4034028788806063,
+        -8.458170247150619,
+        0.7580997274545938
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 30.0,
+      "pelvis_xyz": [
+        1.402126432749831,
+        -8.456951260401922,
+        0.7581818670275206
+      ],
+      "stage": "warmup"
+    }
+  ],
+  "wall_s": 3271.204397942871,
+  "physics": "MuJoCo 3.10.0",
+  "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+  "file_sha256": {
+    "sports_bench/gym/factory_sensors.py": "c5f654fd72626f4a7629d53947f9eed48a18845caf485369495678fa324b237e",
+    "sports_bench/gym/field_session.py": "28bf74a609e71a6d450f2d1ecaaa3f7a1b78d2fa423d37f4364b1cb3829edee6",
+    "sports_bench/gym/field.py": "04751ca9ca787aac253f461880df823f0bb896b09459586da11f196e3405733b",
+    "sports_bench/gym/dex3.py": "1d17b1717b4e57670d578612fb28282fa00e2ee82f812ed0b9bb6ae1166f9413",
+    "tools/evaluate_groot.py": "b6228ae1b1eeffd440ae75e282007a25afde0b0f4a1e8601626ed08051355890",
+    "tools/evaluate_nfl.py": "1d9c2c5567b277a2632bc0e889a24f780ab3993ed3a667576292b08d2f4cdd7f",
+    "sports_bench/gym/nba.py": "8093d4cf0922780dc0120d033edd06415949c9d659711b4d14bb1cc52f3f73f6",
+    "sports_bench/gym/nba_venue.py": "d3a5604c821542ea60d819995af303e1f951bd7ead8b48c437767865b765c95e",
+    "sports_bench/referees/nba.py": "063cb7e6c221583dcebbe90078697ccf2b74f4cd2594ff8b7d04e993dfa9f581",
+    "sports_bench/gym/nfl.py": "1381349b667f886a7e9c61a49b981cb26e3d778309a0022feae71983c268ea16",
+    "sports_bench/gym/nfl_venue.py": "c6432912e2603b1a608cdc95750b75c00a94217f0cf1c6332e732617c4d6de5f",
+    "sports_bench/referees/nfl.py": "5a12df9db7bdae606c24a73d9bdfadde62ad95c2d7fe339c5cc8b02f64003b0a",
+    "sports_bench/referees/fitness.py": "01d3409ab7bd907323b6baa5a87041877366ebc88b672848790570c890ff6638",
+    "standards/tables/nba_combine.csv": "7e4dd1cf694f22c76e182ca5e0194425090469a2811ce549097e179c1fda670e"
+  },
+  "cold_start_withdrawal_s": 30.0
+}

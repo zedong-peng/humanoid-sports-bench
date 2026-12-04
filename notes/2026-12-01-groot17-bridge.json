@@ -1,0 +1,35 @@
+{
+  "arena_revision": "c5826c87aa181442328c2c74c49f9e551b5c3d8c",
+  "wbc_sha256": {
+    "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+    "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+  },
+  "adapter_sha256": "9d0aead9dca4f1ee7b60c347bf684ab460e4cc9b66541abc62d94d28009465b5",
+  "check_sha256": "f1222dbc9b875f1c7a1c28623a7ecb3855098399703c64c06740ee946992a34a",
+  "controls": [
+    {
+      "navigation_x_m_s": 0.0,
+      "control_steps": 150,
+      "outcome": "running",
+      "pelvis_displacement_m": [
+        0.0020094922970377836,
+        -0.03414546417672337,
+        -0.02504171821097012
+      ],
+      "min_pelvis_z_m": 0.7576979937605799,
+      "max_lower_body_target_error_rad": 0.0
+    },
+    {
+      "navigation_x_m_s": 0.35,
+      "control_steps": 150,
+      "outcome": "running",
+      "pelvis_displacement_m": [
+        0.007005588667566745,
+        0.15096710145868197,
+        -0.0032040018948172877
+      ],
+      "min_pelvis_z_m": 0.763071857226814,
+      "max_lower_body_target_error_rad": 0.0
+    }
+  ]
+}

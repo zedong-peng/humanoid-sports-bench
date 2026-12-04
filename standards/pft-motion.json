@@ -1,0 +1,56 @@
+{
+  "marine_hybrid": {
+    "video_id": 503997,
+    "events": [
+      "pullup",
+      "pushup"
+    ],
+    "source": "https://www.dvidshub.net/video/503997/execute-pull-up-push-up-hybrid",
+    "file_sha256": "894fb1b8e0cdebc6f7b6793943bbd7baa1182fa93e011e309c7ed3dc17e337af"
+  },
+  "marine_plank": {
+    "video_id": 871026,
+    "events": [
+      "plank"
+    ],
+    "source": "https://www.dvidshub.net/video/871026/plank-instructional-video",
+    "file_sha256": "5b3576c32db0a84899df5b9166a25583dcf6a08b9ff614e20c6051ff14a68ee3"
+  },
+  "marine_ocs": {
+    "video_id": 988408,
+    "events": [
+      "pullup",
+      "run3mi"
+    ],
+    "source": "https://www.dvidshub.net/video/988408/marine-officer-candidate-school-pft-instructional-video",
+    "file_sha256": "d2cbcb29ac04d63ceef474a77f51e2c0010c816db3129fa40a5fe19c6027374c"
+  },
+  "mmfit": {
+    "events": [
+      "pushup"
+    ],
+    "source": "https://mmfit.github.io/",
+    "recordings": {
+      "w00": {
+        "pose_member_sha256": "37b83d5320798496bfeff1264b6512f767042295590ca49384accff32408532a",
+        "labels_sha256": "7a5622d8895d154ad4e9c1b3f4116f581470bb484e5ea8bd38cd6e796be4133a"
+      },
+      "w01": {
+        "pose_member_sha256": "c4e97b86815b1e65c36896e8aa64eb7474c1e29b69775793974050d6fbcc85bd",
+        "labels_sha256": "51ecfdbcb6df623aa36178f72436f16c0556c39198a21c297969ff95d27690c5"
+      }
+    }
+  },
+  "cmu": {
+    "event": "run3mi",
+    "recording": "CMU_009_01",
+    "dt_s": 0.03,
+    "frames": 38,
+    "body_positions_shape": [
+      93,
+      38
+    ],
+    "hdf5_sha256": "dfe3e9e0b08d32960bdafbf89e541339ca8908a9a5e7f4a2c986362890d72863",
+    "source": "https://mocap.cs.cmu.edu/search.php?subjectnumber=9"
+  }
+}

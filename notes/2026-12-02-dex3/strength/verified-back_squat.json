@@ -1,0 +1,9 @@
+{
+  "exercise": "back_squat",
+  "steps": 1500,
+  "load_intact_in_interval": true,
+  "supported_steps_in_interval": 0,
+  "correct_grip_steps": 0,
+  "end_qpos_sha256": "7c8bec9f124660e0ce8d196f07543f679cbfcc02101eed0fab150f6e041cd019",
+  "motor_tape_sha256": "8f7b41905913a2d2fcd0371d5983b7c3fccab73fdad71eff42fa8ee04e020b79"
+}

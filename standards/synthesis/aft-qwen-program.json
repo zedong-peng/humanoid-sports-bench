@@ -1,0 +1,70 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "torch": "2.9.0+cpu",
+  "device": "cpu",
+  "clauses_sha256": "84f2932cbf7c401abdf31d75c3f3a6d557ece8af3840bbd32f0733fd39742252",
+  "fields": {
+    "mdl": {
+      "operation": "double",
+      "letter": "C",
+      "logits_ABC": [
+        21.89887809753418,
+        21.66526222229004,
+        23.58987808227539
+      ],
+      "prompt_sha256": "a1c11692dcdc3f8fb7056edf19293588d3535e7ab74db587974b045c4d365686"
+    },
+    "hrp": {
+      "operation": "arms",
+      "letter": "C",
+      "logits_ABC": [
+        21.780174255371094,
+        21.05301284790039,
+        22.66161346435547
+      ],
+      "prompt_sha256": "6687b4574d62423b451752e0cb76907570553e46060edb9f56f0b8c086cd53ed"
+    },
+    "sdc": {
+      "operation": "full",
+      "letter": "C",
+      "logits_ABC": [
+        21.952606201171875,
+        20.667068481445312,
+        22.502717971801758
+      ],
+      "prompt_sha256": "b9d2717b15529c565de265e52e775c4fe59ec2638e68b6b7cfaa3e57349730ec"
+    },
+    "plk": {
+      "operation": "legs",
+      "letter": "C",
+      "logits_ABC": [
+        21.52298355102539,
+        21.766035079956055,
+        22.71293067932129
+      ],
+      "prompt_sha256": "555a20131eef1707d430045feb544a7e50f6c432f20735a9696bd104c5482e86"
+    },
+    "run": {
+      "operation": "continuous",
+      "letter": "C",
+      "logits_ABC": [
+        21.9001522064209,
+        22.551504135131836,
+        22.86774444580078
+      ],
+      "prompt_sha256": "0d641997f59ddd5e4099d1f8afd6a61f67fbf1eaec15e68be23a09d0dc113986"
+    },
+    "clock": {
+      "operation": "race",
+      "letter": "C",
+      "logits_ABC": [
+        22.251585006713867,
+        21.92914581298828,
+        23.332487106323242
+      ],
+      "prompt_sha256": "bdb6374170e017f91ead3dbafb910881f48e3c6fc5f76b1186e1f2d08812b3a0"
+    }
+  }
+}

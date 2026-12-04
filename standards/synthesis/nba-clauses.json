@@ -1,0 +1,122 @@
+{
+  "standing": {
+    "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02359/full",
+    "section": "Table 1, no-step vertical",
+    "quote": "difference between the standing reach and the no step vertical reach",
+    "question": "What vertical measurement enters the comparison?",
+    "choices": [
+      [
+        "tap",
+        "Highest touched vane height"
+      ],
+      [
+        "gain",
+        "Touched height minus standing reach"
+      ],
+      [
+        "reach",
+        "Standing reach alone"
+      ]
+    ]
+  },
+  "maximum": {
+    "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02359/full",
+    "section": "Table 1, maximum vertical",
+    "quote": "a 15-foot (4.6 m) arc, and can choose either a one-foot or two-foot takeoff",
+    "question": "Which running jumps are eligible?",
+    "choices": [
+      [
+        "both",
+        "Only two-foot takeoff inside arc"
+      ],
+      [
+        "anywhere",
+        "Either takeoff from anywhere on court"
+      ],
+      [
+        "bounded",
+        "Either takeoff from inside the approach arc"
+      ]
+    ]
+  },
+  "lane": {
+    "source": "https://www.youtube.com/watch?v=CJc7HOJGJvY",
+    "section": "Timing supplier, lane agility",
+    "quote": "This process is reversed from this point until they reach the start/finish line.",
+    "question": "What finishes a legal lane agility trial?",
+    "choices": [
+      [
+        "both",
+        "Legal outward sequence and reversed sequence"
+      ],
+      [
+        "first",
+        "Legal outward loop alone"
+      ],
+      [
+        "any",
+        "Any loop in either direction"
+      ]
+    ]
+  },
+  "sprint": {
+    "source": "https://www.scielo.br/j/rbcdh/a/Dtb3nwNWDVhVRtJ3Zv4RKtc/?lang=en",
+    "section": "Procedures, three-quarter sprint",
+    "quote": "75 feet, 22.86 meters",
+    "question": "Which surveyed finish must be crossed starting at the baseline?",
+    "choices": [
+      [
+        "fraction",
+        "70.5 feet"
+      ],
+      [
+        "fullcourt",
+        "94 feet"
+      ],
+      [
+        "surveyed",
+        "75 feet"
+      ]
+    ]
+  },
+  "light": {
+    "source": "https://www.youtube.com/watch?v=3SdKxi7y9HI",
+    "section": "Timing supplier, reactive shuttle",
+    "quote": "a red light from either one of the gates to the left or right of the player",
+    "question": "Which movement sequence finishes the trial?",
+    "choices": [
+      [
+        "either",
+        "Start to either side, reach the other line and return through center"
+      ],
+      [
+        "ordered",
+        "Start toward the lit side, reach the opposite line and run through center"
+      ],
+      [
+        "first",
+        "Reach the first lit side"
+      ]
+    ]
+  },
+  "trials": {
+    "source": "https://www.scielo.br/j/rbcdh/a/Dtb3nwNWDVhVRtJ3Zv4RKtc/?lang=en",
+    "section": "Procedures, shuttle run",
+    "quote": "The score is the best time of three trials",
+    "question": "Which of three completed shuttle times is reported?",
+    "choices": [
+      [
+        "best",
+        "Fastest valid time"
+      ],
+      [
+        "average",
+        "Mean valid time"
+      ],
+      [
+        "last",
+        "Last trial time"
+      ]
+    ]
+  }
+}

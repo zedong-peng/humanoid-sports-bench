@@ -1,0 +1,250 @@
+{
+  "evaluation": "unranked_station_dynamics",
+  "event": "modified_lane_agility_time",
+  "rules_revision": "nba-2026.4-dex3-1",
+  "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+  "source_sha256": "5b9bb90850f02c4bb5d7eb9c0b84880ad760a221a337e2a651a2986eecb6ebcc",
+  "seed": 0,
+  "reset_count": 1,
+  "initial_root": [
+    25.298399999999997,
+    0.0,
+    0.7827278498533552,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "limit_s": 120.0,
+  "elapsed_s": 67.57199999995859,
+  "opportunities_completed": 3,
+  "valid_trials": 3,
+  "raw_s": 20.45749177994221,
+  "percentile": 0.0,
+  "trials": [
+    {
+      "status": "complete",
+      "reason": "finished",
+      "raw": 20.45749177994221,
+      "percentile": 0.0,
+      "end_s": 21.67600000000351,
+      "start_s": 1.2178293710110966,
+      "gates_s": [
+        6.368000000000461,
+        15.999999999996572
+      ],
+      "cue_direction": 1,
+      "light_on_s": 1.2178293710110966
+    },
+    {
+      "status": "complete",
+      "reason": "finished",
+      "raw": 20.87893490731935,
+      "percentile": 0.0,
+      "end_s": 44.71799999998648,
+      "start_s": 23.83877881915409,
+      "gates_s": [
+        29.046000000012516,
+        38.43600000000112
+      ],
+      "cue_direction": 1,
+      "light_on_s": 23.83877881915409
+    },
+    {
+      "status": "complete",
+      "reason": "finished",
+      "raw": 20.871669911506586,
+      "percentile": 0.0,
+      "end_s": 67.57199999995859,
+      "start_s": 46.698616191345465,
+      "gates_s": [
+        51.911999999969716,
+        62.37599999994533
+      ],
+      "cue_direction": -1,
+      "light_on_s": 46.698616191345465
+    }
+  ],
+  "cue_starts": [
+    {
+      "trial": 1,
+      "time_s": 1.2178293710110966,
+      "side": 1
+    },
+    {
+      "trial": 2,
+      "time_s": 23.83877881915409,
+      "side": 1
+    },
+    {
+      "trial": 3,
+      "time_s": 46.698616191345465,
+      "side": -1
+    }
+  ],
+  "phases": [
+    {
+      "time_s": 0.0,
+      "trial": 1,
+      "state": "setup",
+      "leg": 0,
+      "torso_m": [
+        -0.003963500000001119,
+        0.0
+      ]
+    },
+    {
+      "time_s": 0.20200000000000015,
+      "trial": 1,
+      "state": "set",
+      "leg": 0,
+      "torso_m": [
+        0.011348534472752192,
+        -0.004253283146896896
+      ]
+    },
+    {
+      "time_s": 1.2179999999999767,
+      "trial": 1,
+      "state": "running",
+      "leg": 0,
+      "torso_m": [
+        0.03756607360574549,
+        -0.004527865493738073
+      ]
+    },
+    {
+      "time_s": 6.368000000000461,
+      "trial": 1,
+      "state": "running",
+      "leg": 1,
+      "torso_m": [
+        0.1448732948642082,
+        2.422634849239008
+      ]
+    },
+    {
+      "time_s": 15.999999999996572,
+      "trial": 1,
+      "state": "running",
+      "leg": 2,
+      "torso_m": [
+        0.037028511582644086,
+        -2.325264924293118
+      ]
+    },
+    {
+      "time_s": 21.67600000000351,
+      "trial": 2,
+      "state": "setup",
+      "leg": 0,
+      "torso_m": [
+        0.14438426335118848,
+        0.0003327964146846538
+      ]
+    },
+    {
+      "time_s": 23.006000000005134,
+      "trial": 2,
+      "state": "set",
+      "leg": 0,
+      "torso_m": [
+        0.03509825767741148,
+        0.11378506255255297
+      ]
+    },
+    {
+      "time_s": 23.840000000006153,
+      "trial": 2,
+      "state": "running",
+      "leg": 0,
+      "torso_m": [
+        0.013004873437317599,
+        0.12221471212690208
+      ]
+    },
+    {
+      "time_s": 29.046000000012516,
+      "trial": 2,
+      "state": "running",
+      "leg": 1,
+      "torso_m": [
+        0.1246067378652036,
+        2.319938900312896
+      ]
+    },
+    {
+      "time_s": 38.43600000000112,
+      "trial": 2,
+      "state": "running",
+      "leg": 2,
+      "torso_m": [
+        0.016402669963568428,
+        -2.3907637220544764
+      ]
+    },
+    {
+      "time_s": 44.71799999998648,
+      "trial": 3,
+      "state": "setup",
+      "leg": 0,
+      "torso_m": [
+        0.11129382068432037,
+        0.0001734733479656159
+      ]
+    },
+    {
+      "time_s": 45.24799999998525,
+      "trial": 3,
+      "state": "set",
+      "leg": 0,
+      "torso_m": [
+        0.11549284600100407,
+        0.12269302925819565
+      ]
+    },
+    {
+      "time_s": 46.69999999998186,
+      "trial": 3,
+      "state": "running",
+      "leg": 0,
+      "torso_m": [
+        0.09529725744826223,
+        0.10467777187151747
+      ]
+    },
+    {
+      "time_s": 51.911999999969716,
+      "trial": 3,
+      "state": "running",
+      "leg": 1,
+      "torso_m": [
+        0.019929267618039148,
+        -2.4418846986437686
+      ]
+    },
+    {
+      "time_s": 62.37599999994533,
+      "trial": 3,
+      "state": "running",
+      "leg": 2,
+      "torso_m": [
+        0.14285698019828885,
+        2.286817639810595
+      ]
+    }
+  ],
+  "motor_limits_fraction": 1.0,
+  "max_external_input": 0.0,
+  "motor_sha256": "fa08bc480ca84a7cbeb584cd01a1fc5e642097f8655cd68df43d67f5454204c6",
+  "release_sha256": {
+    "unitree": {
+      "policy.onnx": "610c27e463a8f666aa50a06346678c00b4df3859f10b54bcc1f817c28251406f",
+      "deploy.yaml": "64b04c0596a7010f39f8ac6e9ec46dc750141063cdcf2d42c83ecc444e57bc63"
+    },
+    "homie": {
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+    }
+  }
+}

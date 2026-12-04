@@ -1,0 +1,210 @@
+{
+  "mujoco": "3.10.0",
+  "setups": {
+    "pullup_rack": {
+      "native": {
+        "geometry": {
+          "max_overlap_m": 0.0018919256929432352,
+          "tolerance_m": 0.002,
+          "admitted": true,
+          "deepest_pair": [
+            "pullup_bar",
+            "c1/left_hand_thumb_1_link_collision"
+          ]
+        },
+        "floor": [],
+        "toes": 0,
+        "bilateral_bar_grip": true,
+        "pushup_start": false,
+        "plank_start": false,
+        "min_elbow_degrees": 171.52500579501697,
+        "external_support": false
+      },
+      "legacy_mapping": {
+        "geometry": {
+          "max_overlap_m": 0.0038545514675399043,
+          "tolerance_m": 0.002,
+          "admitted": false,
+          "deepest_pair": [
+            "c1/right_hand_collision",
+            "c1/right_hand_thumb_2_link_collision"
+          ]
+        },
+        "floor": [],
+        "toes": 0,
+        "bilateral_bar_grip": false,
+        "pushup_start": false,
+        "plank_start": false,
+        "min_elbow_degrees": 171.52500579496055,
+        "external_support": false
+      }
+    },
+    "pullup_freestanding": {
+      "native": {
+        "geometry": {
+          "max_overlap_m": 0.0008814458148950737,
+          "tolerance_m": 0.002,
+          "admitted": true,
+          "deepest_pair": [
+            "pft_free_bar",
+            "c1/right_hand_thumb_1_link_collision"
+          ]
+        },
+        "floor": [],
+        "toes": 0,
+        "bilateral_bar_grip": true,
+        "pushup_start": false,
+        "plank_start": false,
+        "min_elbow_degrees": 171.52500579501688,
+        "external_support": false
+      },
+      "legacy_mapping": {
+        "geometry": {
+          "max_overlap_m": 0.003854551467539267,
+          "tolerance_m": 0.002,
+          "admitted": false,
+          "deepest_pair": [
+            "c1/right_hand_collision",
+            "c1/right_hand_thumb_2_link_collision"
+          ]
+        },
+        "floor": [],
+        "toes": 0,
+        "bilateral_bar_grip": false,
+        "pushup_start": false,
+        "plank_start": false,
+        "min_elbow_degrees": 171.5250057949603,
+        "external_support": false
+      }
+    },
+    "pushup": {
+      "native": {
+        "geometry": {
+          "max_overlap_m": 0.001077080667916886,
+          "tolerance_m": 0.002,
+          "admitted": true,
+          "deepest_pair": [
+            "floor",
+            "c1/left_hand_index_0_link_collision"
+          ]
+        },
+        "floor": [
+          "left_foot",
+          "left_hand",
+          "right_foot",
+          "right_hand"
+        ],
+        "toes": 2,
+        "bilateral_bar_grip": false,
+        "pushup_start": true,
+        "plank_start": false,
+        "min_elbow_degrees": 167.4822771777308,
+        "external_support": false
+      },
+      "legacy_mapping": {
+        "geometry": {
+          "max_overlap_m": 0.020498995117957625,
+          "tolerance_m": 0.002,
+          "admitted": false,
+          "deepest_pair": [
+            "floor",
+            "c1/right_hand_index_1_link_collision"
+          ]
+        },
+        "floor": [
+          "left_foot",
+          "left_hand",
+          "right_foot",
+          "right_hand"
+        ],
+        "toes": 2,
+        "bilateral_bar_grip": false,
+        "pushup_start": true,
+        "plank_start": false,
+        "min_elbow_degrees": 170.9553871385076,
+        "external_support": false
+      }
+    },
+    "legacy_pushup_cycle": {
+      "geometry": {
+        "max_overlap_m": 0.0182604227797572,
+        "tolerance_m": 0.002,
+        "admitted": false,
+        "deepest_pair": [
+          "floor",
+          "c1/left_hand_middle_1_link_collision"
+        ]
+      },
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "toes": 2,
+      "bilateral_bar_grip": false,
+      "pushup_start": true,
+      "plank_start": false,
+      "min_elbow_degrees": 167.19343729843305,
+      "external_support": false
+    },
+    "plank": {
+      "native": {
+        "geometry": {
+          "max_overlap_m": 0.00048529628209097175,
+          "tolerance_m": 0.002,
+          "admitted": true,
+          "deepest_pair": [
+            "floor",
+            "c1/left_hand_collision"
+          ]
+        },
+        "floor": [
+          "left_foot",
+          "left_forearm",
+          "left_hand",
+          "right_foot",
+          "right_forearm",
+          "right_hand"
+        ],
+        "toes": 2,
+        "bilateral_bar_grip": false,
+        "pushup_start": false,
+        "plank_start": true,
+        "min_elbow_degrees": 95.25253829171766,
+        "external_support": false
+      },
+      "legacy_mapping": {
+        "geometry": {
+          "max_overlap_m": 0.01780785925976297,
+          "tolerance_m": 0.002,
+          "admitted": false,
+          "deepest_pair": [
+            "floor",
+            "c1/right_hand_middle_1_link_collision"
+          ]
+        },
+        "floor": [
+          "left_foot",
+          "left_forearm",
+          "left_hand",
+          "right_foot",
+          "right_forearm",
+          "right_hand"
+        ],
+        "toes": 2,
+        "bilateral_bar_grip": false,
+        "pushup_start": false,
+        "plank_start": true,
+        "min_elbow_degrees": 95.81161765126029,
+        "external_support": false
+      }
+    }
+  },
+  "inputs": {
+    "pft-dex3-starts.json": "2f131d86928d1ede7880859e522904bfa1317ac18d3aab0353a0c15710af8dca",
+    "pft-starts.json": "17c3326d3940ac12aa7fe43d76931cb5fe1afb20955233af0186e85834171d7e",
+    "pft-pushup-cycle.json": "1f300e88efa99b193fbe59605fb7d91b62d81b32e7974b12ac4f03f50d31f012",
+    "gym.xml": "0b8ffa2c6e6df94170299c03066f41e87d4885475dc28b34fd9be302465d39f0"
+  }
+}

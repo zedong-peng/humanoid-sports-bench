@@ -1,0 +1,82 @@
+{
+  "evaluation": "unranked_station_witness",
+  "task": "standing_vertical_leap",
+  "rules_revision": "nba-2026.4-dex3-1",
+  "mujoco": "3.10.0",
+  "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+  "script_sha256": "2bf4c7ef534f5745619bc836d08e4a9acaee8d2ee656b28f82be86b0493a09ae",
+  "state": "dnf",
+  "reason": "no_vane_above_standing_reach",
+  "raw_in": null,
+  "starting_root": [
+    5.661199999999999,
+    13.581999999999999,
+    0.7915051068684191,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "standing_reach_m": [
+    1.6909849820182874,
+    1.6909849820182874
+  ],
+  "highest_touched_vane_m": [
+    null,
+    null
+  ],
+  "disallowed_fixture_contacts": [],
+  "rack_positive_vertical_impulse_Ns": 0.0,
+  "peak_rack_upward_force_N": 0.0,
+  "max_external_generalized_force": 0.0,
+  "max_applied_body_wrench": 0.0,
+  "max_fraction_of_actuator_force_limit": 1.0,
+  "duration_s": 1.0819999999999916,
+  "events": [
+    {
+      "time_s": 0.004,
+      "state": "set",
+      "grounded": [
+        true,
+        true
+      ],
+      "sole_clearance_m": [
+        -3.674397653920462e-05,
+        -3.750192917805107e-05
+      ],
+      "left_fingertip_m": 1.6909849820182874,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.5420000000000004,
+      "state": "airborne",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.006629410792677485,
+        0.006597158220860919
+      ],
+      "left_fingertip_m": 1.651044092449014,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 1.0819999999999916,
+      "state": "dnf",
+      "grounded": [
+        true,
+        false
+      ],
+      "sole_clearance_m": [
+        -0.0021375792621918382,
+        0.0002908838735949798
+      ],
+      "left_fingertip_m": 1.4902574871042913,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    }
+  ]
+}

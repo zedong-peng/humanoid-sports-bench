@@ -1,0 +1,105 @@
+{
+  "id": "g1-29dof-d435i-usb3-mid360-v1",
+  "robot": "Unitree G1 29-DoF with gym parallel jaws",
+  "manufacturer": "https://www.unitree.com/g1/",
+  "urdf": {
+    "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/de7f712acbe0b9dde77ca4e1c35183396c2a9b82/robots/g1_description/g1_29dof.urdf",
+    "sha256": "e1dc89366bf96aa33ba4ef211884f6d81320ddd2ac6f8b1ad82986e64008be31"
+  },
+  "camera": {
+    "module": "Intel RealSense D435i, USB 3 vendor SDK default profile",
+    "parent": "torso_link",
+    "position_m": [
+      0.0576235,
+      0.01753,
+      0.41987
+    ],
+    "rpy_rad": [
+      0,
+      0.8307767239493009,
+      0
+    ],
+    "rgb": {
+      "width": 1280,
+      "height": 720,
+      "hz": 30,
+      "fov_deg_hv": [
+        69,
+        42
+      ]
+    },
+    "depth": {
+      "width": 848,
+      "height": 480,
+      "hz": 30,
+      "fov_deg_hv": [
+        87,
+        58
+      ],
+      "unit": "mm",
+      "min_range_mm": 195,
+      "invalid": 0
+    },
+    "sdk": "https://github.com/realsenseai/librealsense/blob/50d06ec64d2c9b3d857ba0a1cb9cd04a38ef2160/src/ds/d400/d400-factory.cpp#L872-L894",
+    "assumptions": "Nominal module origin for both optical centres, separate pinhole intrinsics. No distortion, exposure integral, texture disparity loss or motion blur. Installed-unit calibration and transport delay unavailable."
+  },
+  "lidar": {
+    "module": "Livox MID-360",
+    "parent": "torso_link",
+    "position_m": [
+      0.0002835,
+      0.00003,
+      0.40618
+    ],
+    "rpy_rad": [
+      0,
+      0.04014257279586953,
+      0
+    ],
+    "channels": 4,
+    "horizontal_deg": 360,
+    "elevation_deg": [
+      -7,
+      52
+    ],
+    "points_per_second": 200000,
+    "scan_hz": 10,
+    "point_spacing_microseconds": 5,
+    "first_return": true,
+    "range_low_reflectivity_m": [
+      0.1,
+      40
+    ],
+    "source": "https://www.livoxtech.com/mid-360/specs",
+    "assumptions": "Nonrepeating surrogate direction sequence, four driver line IDs, geometry raycasts by 2 ms batches. Uniform low-reflectivity maximum range. Each scan is released only when its 100 ms acquisition completes. No intensity, per-return noise or extra link delay."
+  },
+  "proprioception": {
+    "pelvis_imu_position_m": [
+      0.04525,
+      0,
+      -0.08339
+    ],
+    "pelvis_imu_rpy_rad": [
+      0,
+      0,
+      0
+    ],
+    "sample_hz": 500,
+    "feedback": [
+      "actuated joint encoders",
+      "pelvis accelerometer",
+      "pelvis gyroscope"
+    ],
+    "control_hz": 50,
+    "assumptions": "Ideal encoders and raw inertial readings. Filtered gravity uses local gyro and accelerometer, initialized to the known upright reset. No absolute heading or translational velocity is delivered."
+  },
+  "optional_components": "The shipped depth camera's integrated inertial sensor and the LiDAR's internal inertial unit do not supply extra policy channels in this profile. The benchmark uses the G1 pelvis IMU. The jaw encoders belong to the declared gym attachment.",
+  "effects": {
+    "added_electronics_latency_ms": 0,
+    "added_noise": 0,
+    "acquisition_rounding_ms": [
+      0,
+      2
+    ]
+  }
+}

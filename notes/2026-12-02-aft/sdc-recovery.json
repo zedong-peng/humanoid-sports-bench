@@ -1,0 +1,662 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "sdc",
+  "rules_revision": "aft-2026.3",
+  "phase": "sprint_out",
+  "raw_s": null,
+  "reason": null,
+  "clock_started_s": 0.1500000000000001,
+  "events": [
+    {
+      "t": 0.1500000000000001,
+      "phase": "sprint_out",
+      "x_m": -0.5904254905464805,
+      "floor": [
+        "chest",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ]
+    }
+  ],
+  "elapsed_s": 10.001999999999896,
+  "max_progress_from_start_line_m": 0.0,
+  "sled_displacement_m": -2.5395928373583843e-05,
+  "max_actuator_fraction": 1.0,
+  "max_external_force": 0.0,
+  "samples": [
+    {
+      "t": 0.0,
+      "x_m": -0.5959938153285264,
+      "phase": "setup",
+      "feet_and_body_contacts": [
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 0.15,
+      "x_m": -0.5904254905464805,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "chest",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 0.25,
+      "x_m": -0.5988572431966567,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 0.5,
+      "x_m": -0.624476155189519,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 0.75,
+      "x_m": -0.6194192593705655,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 1.0,
+      "x_m": -0.5889208753918598,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 1.25,
+      "x_m": -0.5815665886257373,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 1.5,
+      "x_m": -0.5798691723646036,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 1.75,
+      "x_m": -0.5793292587370756,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 2.0,
+      "x_m": -0.5793445111317,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 2.25,
+      "x_m": -0.5794073228557743,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 2.5,
+      "x_m": -0.5795035545570478,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 2.75,
+      "x_m": -0.5796092759402927,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 3.0,
+      "x_m": -0.5797205127942286,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 3.25,
+      "x_m": -0.5798403045908492,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 3.5,
+      "x_m": -0.5799813082772882,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 3.75,
+      "x_m": -0.5800452851741997,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 4.0,
+      "x_m": -0.5800991750746359,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand",
+        "right_shin"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 4.25,
+      "x_m": -0.5802427233694429,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 4.5,
+      "x_m": -0.5804043984891702,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 4.75,
+      "x_m": -0.5806428186235675,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 5.0,
+      "x_m": -0.5809526967428387,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 5.25,
+      "x_m": -0.5813178384703922,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 5.5,
+      "x_m": -0.5817243696636346,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 5.75,
+      "x_m": -0.582158641995696,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 6.0,
+      "x_m": -0.5825716847563456,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 6.25,
+      "x_m": -0.5828954664958792,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 6.5,
+      "x_m": -0.5832871029558344,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 6.75,
+      "x_m": -0.583735010169085,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 7.0,
+      "x_m": -0.5842165326500826,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 7.25,
+      "x_m": -0.5847146872746787,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 7.5,
+      "x_m": -0.5852212883829718,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 7.75,
+      "x_m": -0.5857364493746172,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 8.0,
+      "x_m": -0.5862569461228886,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 8.25,
+      "x_m": -0.5867843608677935,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 8.5,
+      "x_m": -0.5873162968019241,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 8.75,
+      "x_m": -0.5878552428688549,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 9.0,
+      "x_m": -0.5884015621069352,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 9.25,
+      "x_m": -0.5889563680934597,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 9.5,
+      "x_m": -0.5895095563912037,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 9.75,
+      "x_m": -0.5900517617763535,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    },
+    {
+      "t": 10.0,
+      "x_m": -0.5905786055463884,
+      "phase": "sprint_out",
+      "feet_and_body_contacts": [
+        "left_forearm",
+        "left_gripper_mount",
+        "left_shin",
+        "left_shoulder_yaw_collision",
+        "right_hand"
+      ],
+      "upright": false,
+      "line_hand": false,
+      "line_foot": false
+    }
+  ],
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "motor_sha256": "5c3793524d7f24ed4c3b05e8515e368fe70e0954ccd7f528a7bc82ce052f97ba",
+  "script_sha256": "9acd3380ea83eb83a45c9d24dae12165eeb6fd691f1f26a2704df7886b951958",
+  "unitree_weights": null,
+  "amp_weights": "36cfc5d2a4ad8e07621a02f925d47f6a7cca4aa4e8da36d8116d07217b55f0d6"
+}

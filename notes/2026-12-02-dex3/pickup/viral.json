@@ -1,0 +1,94 @@
+{
+  "policy": "viral",
+  "upstream_revision": "92bf0863d4a9b6ee29849736152b7769bd45c49c",
+  "weights_sha256": {
+    "config.yaml": "8c0bb4de24c024bc6507acaf7e9fa6d8760fd5a0872fbc338bb64abd728411df",
+    "student.onnx": "ac5bc7a52db39e6d78a125e72e45468ca634924da1afc6490c525b8604a7d5c1",
+    "model_walk.pt": "2efa9d39c6ace247d6d68b43452f591cd5b22fb2f5e58dcfd3b6c5d1b30df77e",
+    "model_stand.pt": "ceb976d2745bdaa99e51ba7141e441dc7a140638ff8e2b0efaf50efd20290054"
+  },
+  "inputs": "head RGB and joint/IMU observation",
+  "platform": [
+    "Linux",
+    "x86_64"
+  ],
+  "python": "3.11.18",
+  "versions": {
+    "mujoco": "3.10.0",
+    "gymnasium": "1.2.2",
+    "numpy": "1.26.4",
+    "onnxruntime": "1.19.2",
+    "torch": "2.2.2+cpu",
+    "pillow": "11.3.0",
+    "pyyaml": "6.0.4"
+  },
+  "entry_point": "sports_bench:EmbodiedGym-PickupReturn-v0",
+  "control_hz": 50,
+  "motor_targets": "published joint-angle targets",
+  "scene_sha256": "0b8ffa2c6e6df94170299c03066f41e87d4885475dc28b34fd9be302465d39f0",
+  "referee_sha256": "f8a005361377df5f51205ba85c63e9f4b2c0d44653b2e8c786aa33620d375c7d",
+  "adapter_sha256": "d80e7b68450b5187b99ee79f7a8bacb8c8c4ac0b0d097bf53a28a59d6863a009",
+  "runner_sha256": "f4fc846b758bbccfe5f14d3ff08cefcd2ed2a8beb0124988f51a7153524b5790",
+  "episodes": [
+    {
+      "target": "dumbbell_2p5kg_left",
+      "seed": 0,
+      "outcome": "timeout",
+      "reward": 0.0,
+      "phases": [
+        "approach"
+      ],
+      "terminated": false,
+      "truncated": true,
+      "control_steps": 9000,
+      "simulation_s": 180.0,
+      "start_pelvis_target_xy_m": 7.260569950079677,
+      "closest_pelvis_target_xy_m": 7.260315550810629,
+      "closest_at_simulation_s": 0.02,
+      "final_pelvis_target_xy_m": 7.284397335340244,
+      "pelvis_xy_path_length_m": 0.8185571430226367,
+      "final_pelvis_displacement_xy_m": [
+        0.002467522897405218,
+        -0.04385142881971049
+      ],
+      "target_jaw_contact": false,
+      "peak_target_lift_m": 0.0,
+      "held_s": 0.0,
+      "settled_s": 0.0,
+      "clipped_motor_targets": 0,
+      "median_controller_cpu_wall_ms": 73.8747138530016,
+      "homie_walk_steps": 3,
+      "homie_stand_steps": 8997
+    },
+    {
+      "target": "dumbbell_2p5kg_right",
+      "seed": 0,
+      "outcome": "timeout",
+      "reward": 0.0,
+      "phases": [
+        "approach"
+      ],
+      "terminated": false,
+      "truncated": true,
+      "control_steps": 9000,
+      "simulation_s": 180.0,
+      "start_pelvis_target_xy_m": 7.417029324466771,
+      "closest_pelvis_target_xy_m": 6.942923736339419,
+      "closest_at_simulation_s": 6.28,
+      "final_pelvis_target_xy_m": 6.966921320492066,
+      "pelvis_xy_path_length_m": 1.4713833585552731,
+      "final_pelvis_displacement_xy_m": [
+        -0.36999966134837114,
+        0.25770853048937425
+      ],
+      "target_jaw_contact": false,
+      "peak_target_lift_m": 0.0,
+      "held_s": 0.0,
+      "settled_s": 0.0,
+      "clipped_motor_targets": 3,
+      "median_controller_cpu_wall_ms": 73.122413828969,
+      "homie_walk_steps": 94,
+      "homie_stand_steps": 8906
+    }
+  ]
+}

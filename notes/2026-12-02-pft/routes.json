@@ -1,0 +1,217 @@
+{
+  "profile": "general male, age 30, low altitude",
+  "controllers": [
+    {
+      "policy": "pd",
+      "hand_model": null,
+      "routes": {
+        "pullup": {
+          "file": "pd-pullup.json",
+          "sha256": "3c5425957d564ff97bba1e7baecdfcd4d15a126cd1543dd4ca1116d7515761fd",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "pd-pushup.json",
+          "sha256": "8bfb8a3cf14a1921bc698a9f775377016627bf9a4065724aace0f94044bf5eee",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-pd.json",
+        "sha256": "2e0cd5de432304ecca78ab74c9d3a873be7814ef243ff3145889c23417209cea",
+        "best_upright_one_second_mps": 0.001048997168845549
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    },
+    {
+      "policy": "viral",
+      "hand_model": null,
+      "routes": {
+        "pullup": {
+          "file": "viral-pullup.json",
+          "sha256": "d1417215bc612212e8646f8f62d6f5a7c6ad822e5079de6d574c911f88a69e9b",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "viral-pushup.json",
+          "sha256": "682a69f9fc318508c045bd98e9051179336f876eed6abd3444937e65322f2617",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-viral.json",
+        "sha256": "75c863c45ddff8809e74b41155b033e54526634cc15b444963999fedc434ee92",
+        "best_upright_one_second_mps": 0.005034921769676069
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    },
+    {
+      "policy": "lucky",
+      "hand_model": null,
+      "routes": {
+        "pullup": {
+          "file": "lucky-pullup.json",
+          "sha256": "3a056dc2312b3fbd4b3fc7de0769c4d223d37b7dea738fb79759705bddc00108",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "lucky-pushup.json",
+          "sha256": "0e1a61bc0c9345e6c5c9ded8b2644fafa6135769c3769f0f42f50a0558390343",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-lucky.json",
+        "sha256": "a9b37393dc772a83aed6ac555a5a5483dc877bc1b2f574ceb9b6c47751e31890",
+        "best_upright_one_second_mps": 0.3007278658544103
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    },
+    {
+      "policy": "groot17",
+      "hand_model": null,
+      "routes": {
+        "pullup": {
+          "file": "groot17-pullup.json",
+          "sha256": "6f307804ea8eae6fbd11047550a9f06e91939a42e469f0fb04f9f5d80117ce81",
+          "raw": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pullup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        },
+        "pushup": {
+          "file": "groot17-pushup.json",
+          "sha256": "6cd611df02cd63898a96e58f2737a5b05839fdc25e5efe2c486ad1e090c83e8c",
+          "raw": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+          "run_reason": "no_qualifying_short_run",
+          "points": {
+            "pushup": 0,
+            "plank": 0,
+            "run3mi": null
+          },
+          "total": null,
+          "classification": "incomplete"
+        }
+      },
+      "preflight": {
+        "file": "run-groot17.json",
+        "sha256": "8fc990983f5dae005d2391892a71cfaabe1c0be722e5f608bc502be6ba5f405f",
+        "best_upright_one_second_mps": 0.14125730389017546
+      },
+      "selected": {
+        "upper": "pullup",
+        "total": null,
+        "classification": "incomplete",
+        "normalized": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "vertical": {
+    "source": "https://www.patriots.com/news/nfl-scouting-combine-primer-112156",
+    "quote": "the differential between the reach and the flag the athlete touches is his vertical jump measurement",
+    "question": "Which height in inches should the referee report?",
+    "choices": [["touched", "Height of the touched flag above the ground"], ["difference", "Height of the touched flag minus the standing reach"], ["standing", "Standing reach alone"]]
+  },
+  "broad_jump": {
+    "source": "https://www.patriots.com/news/nfl-scouting-combine-primer-112156",
+    "quote": "he has to land without moving",
+    "question": "Which landing can be accepted for a standing broad jump?",
+    "choices": [["either", "Any landing that reaches the ground"], ["step", "A landing followed by a step"], ["still", "A landing held without a step"]]
+  },
+  "forty": {
+    "source": "https://www.nfl.com/news/nfl-combine-leonard-fournette-posts-a-4-51-in-40-yard-dash-0ap3000000789427",
+    "quote": "on the fastest of his two attempts",
+    "question": "How should the official result be selected from completed 40-yard dash times?",
+    "choices": [["best", "The shortest completed time"], ["mean", "The mean of the completed times"], ["last", "Only the last completed time"]]
+  },
+  "cone": {
+    "source": "https://www.nfl.com/news/how-to-master-the-three-cone-drill-0ap2000000326899",
+    "quote": "runs a weave around the third cone, which is the high point of the L, changes directions, comes back around that second cone and finishes",
+    "question": "After the initial out-and-back, what must precede a finish?",
+    "choices": [["near", "Round the second cone only"], ["touch", "Touch the far marker only"], ["weave", "Weave around the far cone and return around the second"]]
+  },
+  "shuttle": {
+    "source": "https://www.nfl.com/news/what-does-the-combine-data-mean-depends-on-your-position-09000d5d80ecd9a3",
+    "quote": "They must touch the ground at each stop except the last.",
+    "question": "On the 5-10-5 route, which of the two turnarounds and final finish need a ground touch?",
+    "choices": [["all", "Both turnarounds and the finish"], ["turns", "Both turnarounds"], ["one", "Either turnaround"]]
+  },
+  "bench": {
+    "source": "https://www.nfl.com/news/what-does-the-combine-data-mean-depends-on-your-position-09000d5d80ecd9a3",
+    "quote": "Bench press repetitions of 225 are the standard.",
+    "question": "At what loaded bar weight in pounds may a legal repetition enter the NFL result?",
+    "choices": [["fixed225", "225 pounds for every athlete"], ["own", "The athlete's own body weight"], ["any", "Any loaded bar weight"]]
+  }
+}

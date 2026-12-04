@@ -1,0 +1,265 @@
+{
+  "mujoco": "3.10.0",
+  "scene_sha256": "ed092e70a62893426e3d709534b0f9a2004f504d5b18f2ef9fa01de3b2ea9f46",
+  "fixture_sha256": "6aa65af6913be37fea4c3033f59973db1533586660f9871eb1517dce0d8b0296",
+  "reference_mass_kg": 45.359237,
+  "reference_hold_s": 60,
+  "load_ramp_N_per_s": 50,
+  "sample_hz": 50,
+  "travel_criterion_mm": 2.0,
+  "noslip_iterations": 0,
+  "open_control": {
+    "outcome": "slip",
+    "closure_rad": 0.0007389585633561887,
+    "plate_load_N": 12.0,
+    "initial_plate_support_N": 2.0107424342366107,
+    "final_plate_support_N": 0.0,
+    "elapsed_s": 0.2,
+    "peak_slip_mm": 2.498819123595397
+  },
+  "default_sustained_loads": [
+    {
+      "target_N": 5,
+      "outcome": "slip",
+      "closure_rad": 2.4072872626971855,
+      "plate_load_N": 5.0,
+      "initial_plate_support_N": 2.017186912405168,
+      "final_plate_support_N": 3.297798592243131,
+      "elapsed_s": 41.44,
+      "peak_slip_mm": 2.0008038468758427
+    },
+    {
+      "target_N": 20,
+      "outcome": "slip",
+      "closure_rad": 2.4072872626971855,
+      "plate_load_N": 20.0,
+      "initial_plate_support_N": 2.017186912405168,
+      "final_plate_support_N": 19.950351912616966,
+      "elapsed_s": 9.68,
+      "peak_slip_mm": 2.0037078814738596
+    },
+    {
+      "target_N": 60,
+      "outcome": "slip",
+      "closure_rad": 2.4072872626971855,
+      "plate_load_N": 60.0,
+      "initial_plate_support_N": 2.017186912405168,
+      "final_plate_support_N": 58.75409297081456,
+      "elapsed_s": 3.42,
+      "peak_slip_mm": 2.0004899264701725
+    }
+  ],
+  "solver_control": {
+    "noslip_iterations": 3,
+    "cam_mu": 0.75,
+    "spring_N_per_m": 40000,
+    "target_N": 60,
+    "outcome": "held",
+    "closure_rad": 2.402567575291077,
+    "plate_load_N": 60.0,
+    "initial_plate_support_N": 2.0028779521899756,
+    "final_plate_support_N": 60.19536295932636,
+    "elapsed_s": 61.0,
+    "peak_slip_mm": 0.0608423869014052
+  },
+  "trials": [
+    {
+      "cam_mu": 0.4,
+      "spring_N_per_m": 20000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4039197716835674,
+        "plate_load_N": 54.0,
+        "initial_plate_support_N": 1.999819471010555,
+        "final_plate_support_N": 40.54701260203441,
+        "elapsed_s": 1.04,
+        "peak_slip_mm": 2.3885957623763776
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4039197716835674,
+        "plate_load_N": 81.7353406946,
+        "initial_plate_support_N": 1.999819471010555,
+        "final_plate_support_N": 43.76915513866509,
+        "elapsed_s": 0.18,
+        "peak_slip_mm": 2.030003291207394
+      }
+    },
+    {
+      "cam_mu": 0.4,
+      "spring_N_per_m": 40000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4072727575092427,
+        "plate_load_N": 91.0,
+        "initial_plate_support_N": 1.9972264248695197,
+        "final_plate_support_N": 87.80042156578209,
+        "elapsed_s": 1.78,
+        "peak_slip_mm": 2.3114807984573327
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4072727575092427,
+        "plate_load_N": 126.03275219160001,
+        "initial_plate_support_N": 1.9972264248695197,
+        "final_plate_support_N": 81.41274151290456,
+        "elapsed_s": 0.28,
+        "peak_slip_mm": 2.190530453006878
+      }
+    },
+    {
+      "cam_mu": 0.4,
+      "spring_N_per_m": 120000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.420376210694912,
+        "plate_load_N": 168.0,
+        "initial_plate_support_N": 2.0038695220018186,
+        "final_plate_support_N": 169.8554977293063,
+        "elapsed_s": 3.32,
+        "peak_slip_mm": 2.023216464902
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.420376210694912,
+        "plate_load_N": 258.9249866826,
+        "initial_plate_support_N": 2.0038695220018186,
+        "final_plate_support_N": 239.66572698388845,
+        "elapsed_s": 0.58,
+        "peak_slip_mm": 2.1631899236722596
+      }
+    },
+    {
+      "cam_mu": 0.75,
+      "spring_N_per_m": 20000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4049366425674688,
+        "plate_load_N": 76.0,
+        "initial_plate_support_N": 2.008146911224401,
+        "final_plate_support_N": 65.50681926794373,
+        "elapsed_s": 1.48,
+        "peak_slip_mm": 2.2501643382984993
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4049366425674688,
+        "plate_load_N": 108.3137875928,
+        "initial_plate_support_N": 2.008146911224401,
+        "final_plate_support_N": 68.63193540522344,
+        "elapsed_s": 0.24,
+        "peak_slip_mm": 2.2388616306565634
+      }
+    },
+    {
+      "cam_mu": 0.75,
+      "spring_N_per_m": 40000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4072872626971855,
+        "plate_load_N": 125.0,
+        "initial_plate_support_N": 2.017186912405168,
+        "final_plate_support_N": 126.75375862093982,
+        "elapsed_s": 2.46,
+        "peak_slip_mm": 2.0135311258080435
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4072872626971855,
+        "plate_load_N": 170.3301636886,
+        "initial_plate_support_N": 2.017186912405168,
+        "final_plate_support_N": 128.11985111693812,
+        "elapsed_s": 0.38,
+        "peak_slip_mm": 2.7493332730142983
+      }
+    },
+    {
+      "cam_mu": 0.75,
+      "spring_N_per_m": 120000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4251518463167754,
+        "plate_load_N": 169.0,
+        "initial_plate_support_N": 2.035018383225941,
+        "final_plate_support_N": 171.51053284035942,
+        "elapsed_s": 3.34,
+        "peak_slip_mm": 2.0189876447647137
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4251518463167754,
+        "plate_load_N": 365.2387742754,
+        "initial_plate_support_N": 2.035018383225941,
+        "final_plate_support_N": 344.1542577057234,
+        "elapsed_s": 0.82,
+        "peak_slip_mm": 2.067511362765617
+      }
+    },
+    {
+      "cam_mu": 1.05,
+      "spring_N_per_m": 20000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.404148650989511,
+        "plate_load_N": 95.0,
+        "initial_plate_support_N": 2.021444152284491,
+        "final_plate_support_N": 90.6100541574233,
+        "elapsed_s": 1.86,
+        "peak_slip_mm": 2.094127852983907
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.404148650989511,
+        "plate_load_N": 134.892234491,
+        "initial_plate_support_N": 2.021444152284491,
+        "final_plate_support_N": 96.04075726450267,
+        "elapsed_s": 0.3,
+        "peak_slip_mm": 3.2451263412738296
+      }
+    },
+    {
+      "cam_mu": 1.05,
+      "spring_N_per_m": 40000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4082248744712076,
+        "plate_load_N": 125.0,
+        "initial_plate_support_N": 2.0032567463104924,
+        "final_plate_support_N": 125.07871702316766,
+        "elapsed_s": 2.46,
+        "peak_slip_mm": 2.0183471123894625
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4082248744712076,
+        "plate_load_N": 205.7680928862,
+        "initial_plate_support_N": 2.0032567463104924,
+        "final_plate_support_N": 159.8984244101517,
+        "elapsed_s": 0.46,
+        "peak_slip_mm": 2.3798545083142386
+      }
+    },
+    {
+      "cam_mu": 1.05,
+      "spring_N_per_m": 120000,
+      "ramp": {
+        "outcome": "slip",
+        "closure_rad": 2.4260182203734466,
+        "plate_load_N": 168.0,
+        "initial_plate_support_N": 1.9008424638301353,
+        "final_plate_support_N": 168.14361556792494,
+        "elapsed_s": 3.32,
+        "peak_slip_mm": 2.0240971466202184
+      },
+      "hold": {
+        "outcome": "slip",
+        "closure_rad": 2.4260182203734466,
+        "plate_load_N": 418.3956680718,
+        "initial_plate_support_N": 1.9008424638301353,
+        "final_plate_support_N": 370.50395686491146,
+        "elapsed_s": 0.94,
+        "peak_slip_mm": 2.1015245174189623
+      }
+    }
+  ]
+}

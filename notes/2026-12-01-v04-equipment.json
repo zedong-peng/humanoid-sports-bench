@@ -1,0 +1,147 @@
+{
+  "entry_point": "EmbodiedGym-v0",
+  "backend": "MuJoCo CPU",
+  "mujoco": "3.10.0",
+  "gymnasium": "1.2.2",
+  "scene_sha256": "245134c69b8fdd75837722dc2e857385de739be10872c3b223ddd1a0626f383f",
+  "fixture_sha256": "6b9b54066cfca1cb69147b3c96315b63f7f57d12bf43a9c8ee4d3aae5a6a2ae8",
+  "physics_step_s": 0.001,
+  "fixture_hz": 50,
+  "seed": 0,
+  "collar_open": {
+    "axial_load_N": 60.0,
+    "load_duration_s": 0.22,
+    "start_offsets_m": [
+      0.6709729005222986,
+      0.7106993321071976
+    ],
+    "lever_before_rad": -8.831909597214689e-05,
+    "lever_after_rad": -0.00014074667402276232,
+    "released_lever_rad": -0.0001397031708747286,
+    "plate_shift_m": 0.0932751539321025,
+    "collar_shift_m": 0.09317379975086604,
+    "peak_abs_shift_m": [
+      0.0932751539321025,
+      0.09317379975086604
+    ],
+    "mean_cam_normal_N": 0.0,
+    "collar_clearance_after_removal_m": 0.08556042888842229,
+    "plate_clearance_after_removal_m": 0.09338580897028702,
+    "collar_return_error_m": 0.00023760060298788461,
+    "plate_return_error_m": 0.0008549580968510653,
+    "collar_peg_support_N": 1.8907133847073605,
+    "plate_peg_support_N": 97.3346954878224
+  },
+  "collar_locked_then_released": {
+    "axial_load_N": 60.0,
+    "load_duration_s": 0.22,
+    "start_offsets_m": [
+      0.6709732778765297,
+      0.7110178741565217
+    ],
+    "lever_before_rad": 2.409945210303477,
+    "lever_after_rad": 2.408588186153167,
+    "released_lever_rad": -0.02167535115621383,
+    "plate_shift_m": 0.0005359403175869693,
+    "collar_shift_m": 0.00016417933699364173,
+    "peak_abs_shift_m": [
+      0.0005359403175869693,
+      0.00016417933699364173
+    ],
+    "mean_cam_normal_N": 131.15972422869575,
+    "collar_clearance_after_removal_m": 0.08551571115082356,
+    "plate_clearance_after_removal_m": 0.09331041652295062,
+    "collar_return_error_m": 0.0002376006029929921,
+    "plate_return_error_m": 0.000854958091315669,
+    "collar_peg_support_N": 1.890713384698394,
+    "plate_peg_support_N": 97.33469524700647
+  },
+  "selector": {
+    "side": "left",
+    "initial_pull": {
+      "selected_kg": 20,
+      "handle_force_N": 95.17623262890991,
+      "tendon_tension_N": 98.62311965594037,
+      "handle_travel_m": 0.541414985208039,
+      "head_rise_m": 0.270882426558837,
+      "selected_row_rise_m": 0.2696203901339869,
+      "travel_ratio": 1.9987084141482356,
+      "max_other_stack_motion_m": 3.7606568792196426e-17,
+      "max_other_handle_motion_m": 0.0,
+      "handle_force_range_N": [
+        94.97533363512777,
+        95.42289789669373
+      ],
+      "max_unselected_motion_m": 2.7078196856410046e-05,
+      "max_return_error_m": 6.365170850163882e-08
+    },
+    "pin_motion": [
+      {
+        "time_s": 7.3000000000007725,
+        "out_m": 0.13488869585398158,
+        "height_m": 0.6723899255910255,
+        "stack_kg": {
+          "left": null,
+          "right": 30
+        }
+      },
+      {
+        "time_s": 8.30000000000084,
+        "out_m": 0.1371451791496999,
+        "height_m": 0.5009921472727583,
+        "stack_kg": {
+          "left": null,
+          "right": 30
+        }
+      },
+      {
+        "time_s": 9.300000000000285,
+        "out_m": -0.0005335932495768643,
+        "height_m": 0.5009901540474714,
+        "stack_kg": {
+          "left": 40,
+          "right": 30
+        }
+      }
+    ],
+    "second_pull": {
+      "selected_kg": 40,
+      "handle_force_N": 193.40529421933655,
+      "tendon_tension_N": 196.83176373603573,
+      "handle_travel_m": 0.3777654281920182,
+      "head_rise_m": 0.188938274079888,
+      "selected_row_rise_m": 0.18761520690870226,
+      "travel_ratio": 1.9994118715845217,
+      "max_other_stack_motion_m": 2.3345922092223026e-17,
+      "max_other_handle_motion_m": 3.2862601528904634e-14,
+      "handle_force_range_N": [
+        192.93553154073203,
+        193.88602526884947
+      ],
+      "max_unselected_motion_m": 2.0440547221139164e-05,
+      "max_return_error_m": 7.93500346877656e-08
+    },
+    "opposite_pull": {
+      "selected_kg": 30,
+      "handle_force_N": 144.26832977259886,
+      "tendon_tension_N": 147.80392163979735,
+      "handle_travel_m": 0.459568426428065,
+      "head_rise_m": 0.22989502107314147,
+      "selected_row_rise_m": 0.22859766347491797,
+      "travel_ratio": 1.999036013406539,
+      "max_other_stack_motion_m": 2.5705566147893322e-14,
+      "max_other_handle_motion_m": 1.7188160062899716e-13,
+      "handle_force_range_N": [
+        143.9977038218856,
+        144.5716935392667
+      ],
+      "max_unselected_motion_m": 5.993010570487409e-05,
+      "max_return_error_m": 6.267600504632205e-08
+    },
+    "final_stack_kg": {
+      "left": 40,
+      "right": 30
+    },
+    "elapsed_s": 21.600000000003416
+  }
+}

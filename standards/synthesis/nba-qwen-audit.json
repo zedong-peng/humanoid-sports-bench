@@ -1,0 +1,177 @@
+{
+  "scope": "Six encoded clauses over labelled measurements and movement primitives",
+  "cases": 24,
+  "correct": 13,
+  "accepted": false,
+  "holdout_sha256": "efcf298496f02e206bd337f7cd247f39c8bcfccc6c9f1f5741cc9a77c5dced3c",
+  "results": [
+    {
+      "id": "standing-1",
+      "field": "standing",
+      "actual": 70,
+      "expected": 10,
+      "match": false
+    },
+    {
+      "id": "standing-2",
+      "field": "standing",
+      "actual": 92,
+      "expected": 0,
+      "match": false
+    },
+    {
+      "id": "standing-3",
+      "field": "standing",
+      "actual": 65.5,
+      "expected": 18.5,
+      "match": false
+    },
+    {
+      "id": "standing-4",
+      "field": "standing",
+      "actual": 89,
+      "expected": 30.5,
+      "match": false
+    },
+    {
+      "id": "maximum-1",
+      "field": "maximum",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "maximum-2",
+      "field": "maximum",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "maximum-3",
+      "field": "maximum",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "maximum-4",
+      "field": "maximum",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "lane-1",
+      "field": "lane",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "lane-2",
+      "field": "lane",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "lane-3",
+      "field": "lane",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "lane-4",
+      "field": "lane",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "sprint-1",
+      "field": "sprint",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "sprint-2",
+      "field": "sprint",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "sprint-3",
+      "field": "sprint",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "sprint-4",
+      "field": "sprint",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "light-1",
+      "field": "light",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "light-2",
+      "field": "light",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "light-3",
+      "field": "light",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "light-4",
+      "field": "light",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "trials-1",
+      "field": "trials",
+      "actual": 3.15,
+      "expected": 3.1,
+      "match": false
+    },
+    {
+      "id": "trials-2",
+      "field": "trials",
+      "actual": 3.2,
+      "expected": 3,
+      "match": false
+    },
+    {
+      "id": "trials-3",
+      "field": "trials",
+      "actual": 3.2,
+      "expected": 3.2,
+      "match": true
+    },
+    {
+      "id": "trials-4",
+      "field": "trials",
+      "actual": 3.25,
+      "expected": 3.25,
+      "match": true
+    }
+  ]
+}

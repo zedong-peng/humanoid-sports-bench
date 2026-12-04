@@ -1,0 +1,10 @@
+{
+  "table_cells": 5208,
+  "sampled_cells": 562,
+  "sampling": "ceil(10% per event/sex/age group), random seed 20261202",
+  "method": "Full original PDF character-layout extraction vs chapter-extract word-coordinate transcription",
+  "original_sha256": "e6aa1d9179b81d5f891015f1fda541d8eca4141777c0c5743ba73d4185261353",
+  "table_sha256": "33f14e051da12ad271eb9033c21e267b5dd4e89e1d5f871260599ec3750cae41",
+  "checked_cell_sha256": "955391b7c2e7c27a928eb892e5405fbd5e11b1e83c31b91049b6fc27e229e135",
+  "mismatches": 0
+}

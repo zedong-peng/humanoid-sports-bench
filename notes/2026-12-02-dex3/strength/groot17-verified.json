@@ -1,0 +1,50 @@
+{
+  "record_sha256": "8ea1306caec51d97850a01047e884e22a22546dd6a78bb95f7a2d472716fcacb",
+  "exercises": {
+    "bench_press": {
+      "exercise": "bench_press",
+      "steps": 1500,
+      "load_intact_in_interval": true,
+      "supported_steps_in_interval": 0,
+      "correct_grip_steps": 0,
+      "end_qpos_sha256": "e0b570c67a2febbb73cd5e3571e5aa9bd37f45a0c35ace84ad937dc274001301",
+      "motor_tape_sha256": "00f2e2f4fb4bcb2f88b0b64a6f6627762492c2893b5d36b29decb5f5ab3f11d0"
+    },
+    "back_squat": {
+      "exercise": "back_squat",
+      "steps": 1500,
+      "load_intact_in_interval": true,
+      "supported_steps_in_interval": 0,
+      "correct_grip_steps": 0,
+      "end_qpos_sha256": "7c8bec9f124660e0ce8d196f07543f679cbfcc02101eed0fab150f6e041cd019",
+      "motor_tape_sha256": "8f7b41905913a2d2fcd0371d5983b7c3fccab73fdad71eff42fa8ee04e020b79"
+    },
+    "deadlift": {
+      "exercise": "deadlift",
+      "steps": 1500,
+      "load_intact_in_interval": true,
+      "supported_steps_in_interval": 0,
+      "correct_grip_steps": 0,
+      "end_qpos_sha256": "c69d317e1ed7f9bd3f9863f5759dbb27c2eaae2b8f38b67377bcd16f6f1fc6e4",
+      "motor_tape_sha256": "d57d8b4bd1a2568646de9c1f45c9da06f4e763fcfac03cb852b66a05fc7ff6c4"
+    },
+    "curl_left": {
+      "exercise": "curl_left",
+      "steps": 1500,
+      "load_intact_in_interval": true,
+      "supported_steps_in_interval": 0,
+      "correct_grip_steps": 0,
+      "end_qpos_sha256": "59c5f889ba793923c321236165e0e9614a57e77e7d2d4eac4847cbe2122a3690",
+      "motor_tape_sha256": "541d56752d86b2f0b21f581befa449724f9e643e9020f233ab72220dc847f6c3"
+    },
+    "curl_right": {
+      "exercise": "curl_right",
+      "steps": 1500,
+      "load_intact_in_interval": true,
+      "supported_steps_in_interval": 0,
+      "correct_grip_steps": 0,
+      "end_qpos_sha256": "ec46a20214e801ceab28fca9c58e4a4a40288baef65fa7c3fc6a06b57458b83a",
+      "motor_tape_sha256": "c4f66dee09358bb6ae017c4dbe95199c9bbccbff48d736cb2c6c4f919a711887"
+    }
+  }
+}

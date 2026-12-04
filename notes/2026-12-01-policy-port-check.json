@@ -1,0 +1,23 @@
+{
+  "viral_revision": "92bf0863d4a9b6ee29849736152b7769bd45c49c",
+  "lucky_revision": "0e9d1f9b61772905c9f7997b527f221dc7800fc9",
+  "homie": {
+    "seed": 0,
+    "observations_per_actor": 16,
+    "max_action_abs_error": {
+      "walk": 0.0,
+      "stand": 0.0
+    }
+  },
+  "lucky_author_scene": {
+    "simulation_s": 2.9999999999999583,
+    "command_vx_m_s": -0.25,
+    "pelvis_displacement_m": [
+      -0.549071686847758,
+      0.12592663239312282,
+      -0.005956847519063779
+    ],
+    "minimum_pelvis_height_m": 0.7538525776578554,
+    "final_pelvis_up_z": 0.9997338971827335
+  }
+}

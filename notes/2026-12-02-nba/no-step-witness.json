@@ -1,0 +1,109 @@
+{
+  "evaluation": "unranked_station_witness",
+  "task": "standing_vertical_leap",
+  "rules_revision": "nba-2026.2",
+  "mujoco": "3.10.0",
+  "scene_sha256": "b912a0d88927909c86c5a47c2bafbe24babba15be29a1636734928289bb583d8",
+  "script_sha256": "eaaf9b46224ffc762f3499469e3caffb3881d8404b5e44bf0349874f1aa43f11",
+  "state": "complete",
+  "reason": null,
+  "raw_in": 11.5,
+  "starting_root": [
+    5.891199999999999,
+    13.572,
+    0.7915046069420801,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "standing_reach_m": [
+    1.6708521029371206,
+    1.6708521029371206
+  ],
+  "highest_touched_vane_m": [
+    1.9177,
+    1.9685
+  ],
+  "max_external_generalized_force": 0.0,
+  "max_applied_body_wrench": 0.0,
+  "max_fraction_of_actuator_force_limit": 1.0,
+  "duration_s": 1.7739999999999154,
+  "events": [
+    {
+      "time_s": 0.004,
+      "state": "set",
+      "grounded": [
+        true,
+        true
+      ],
+      "sole_clearance_m": [
+        -3.5960171620613575e-05,
+        -3.636371713591632e-05
+      ],
+      "left_fingertip_m": 1.6708521029371206,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.5400000000000004,
+      "state": "airborne",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.007092123062872043,
+        0.007224250988212121
+      ],
+      "left_fingertip_m": 1.6092092400811897,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.5680000000000004,
+      "state": "airborne",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.057397320964584705,
+        0.05746451461568901
+      ],
+      "left_fingertip_m": 1.6833446170800987,
+      "left_vane_contact_m": 1.6764,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.7180000000000005,
+      "state": "airborne",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.2997891515246815,
+        0.3027089306709229
+      ],
+      "left_fingertip_m": 1.926506625848854,
+      "left_vane_contact_m": 1.9177,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 1.7739999999999154,
+      "state": "complete",
+      "grounded": [
+        true,
+        false
+      ],
+      "sole_clearance_m": [
+        -0.0014307914053736971,
+        0.04878647318680834
+      ],
+      "left_fingertip_m": 1.5522135687694762,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    }
+  ]
+}

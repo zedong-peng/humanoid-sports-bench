@@ -1,0 +1,3238 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "hrp",
+  "rules_revision": "aft-2026.3",
+  "state": "complete",
+  "reason": "lost_foot_or_external_support",
+  "raw": 0,
+  "elapsed_s": 2.9999999999997806,
+  "transitions": [
+    [
+      0.05400000000000004,
+      "push"
+    ],
+    [
+      2.1399999999998753,
+      "complete"
+    ]
+  ],
+  "official_start_s": 0.05400000000000004,
+  "official_end_s": 2.1399999999998753,
+  "first_missing_toes_s": 0.3740000000000003,
+  "maximum_central_toe_floor_gap_m": [
+    0.00025827721650306147,
+    0.00026748792702017445
+  ],
+  "motor_sha256": "17b363d89d3fdf0c478ca5af3bbb8a4a7a59b24fa1c595f2622b69322d8acbe1",
+  "max_external_applied_input": 0.0,
+  "peak_motor_force_fraction": 1.0,
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "script_sha256": "a1ca111adb46af6bf9a6d0ecf6d8de6a38ccbda7edbfac3f2a871d9e9a73650f",
+  "trace": [
+    {
+      "t": 0.0,
+      "phase": "setup",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.441650369746297e-06,
+        -7.441650369746297e-06
+      ]
+    },
+    {
+      "t": 0.02000000000000001,
+      "phase": "setup",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.584268639289257e-05,
+        -5.588850924948506e-05
+      ]
+    },
+    {
+      "t": 0.04000000000000003,
+      "phase": "setup",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.106034529613802e-05,
+        -8.12040657666626e-05
+      ]
+    },
+    {
+      "t": 0.05400000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.305753036166007e-05,
+        -8.344575748860626e-05
+      ]
+    },
+    {
+      "t": 0.060000000000000046,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.82727727769691e-05,
+        -9.813513554775798e-05
+      ]
+    },
+    {
+      "t": 0.08000000000000006,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.5277833534306446e-05,
+        -2.6232737754266697e-05
+      ]
+    },
+    {
+      "t": 0.10000000000000007,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.6610320813438143e-06,
+        -1.0734748664564461e-05
+      ]
+    },
+    {
+      "t": 0.12000000000000009,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -3.8257241161609654e-05,
+        -3.725248681258307e-05
+      ]
+    },
+    {
+      "t": 0.1400000000000001,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -6.860143107214299e-05,
+        -6.82103332752728e-05
+      ]
+    },
+    {
+      "t": 0.16000000000000011,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.178059399805392e-05,
+        -8.133392937008897e-05
+      ]
+    },
+    {
+      "t": 0.18000000000000013,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.618121712309322e-05,
+        -8.576672629988756e-05
+      ]
+    },
+    {
+      "t": 0.20000000000000015,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.737266731849956e-05,
+        -8.707168793690122e-05
+      ]
+    },
+    {
+      "t": 0.22000000000000017,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.762462892778454e-05,
+        -8.741618503240421e-05
+      ]
+    },
+    {
+      "t": 0.24000000000000019,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.7661439248354e-05,
+        -8.750479709957425e-05
+      ]
+    },
+    {
+      "t": 0.2600000000000002,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.767288652344017e-05,
+        -8.753906860354231e-05
+      ]
+    },
+    {
+      "t": 0.2800000000000002,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.767729293278868e-05,
+        -8.755255424420204e-05
+      ]
+    },
+    {
+      "t": 0.3000000000000002,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.746327921455542e-05,
+        -8.734354322207337e-05
+      ]
+    },
+    {
+      "t": 0.32000000000000023,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.508600483304006e-05,
+        -8.497072302958951e-05
+      ]
+    },
+    {
+      "t": 0.34000000000000025,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.839105473906281e-05,
+        -7.827964518103935e-05
+      ]
+    },
+    {
+      "t": 0.36000000000000026,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.210208719372798e-05,
+        -5.178855987097129e-05
+      ]
+    },
+    {
+      "t": 0.3800000000000003,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -3.856128141207192e-05,
+        -3.7992090601795744e-05
+      ]
+    },
+    {
+      "t": 0.4000000000000003,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.087981693745875e-05,
+        -1.5213077275302508e-05
+      ]
+    },
+    {
+      "t": 0.4200000000000003,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.3390188576504975e-05,
+        -1.797913748246248e-05
+      ]
+    },
+    {
+      "t": 0.44000000000000034,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -4.542177529465695e-05,
+        -4.1603171128034785e-05
+      ]
+    },
+    {
+      "t": 0.46000000000000035,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.360573293876092e-05,
+        -7.301465792063609e-05
+      ]
+    },
+    {
+      "t": 0.48000000000000037,
+      "phase": "push",
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.652145250403163e-05,
+        -8.432321714316703e-05
+      ]
+    },
+    {
+      "t": 0.5000000000000003,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.9832820664885883e-05,
+        -2.524673666469933e-05
+      ]
+    },
+    {
+      "t": 0.5200000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.4364948762423876e-05,
+        -2.4871483515672907e-05
+      ]
+    },
+    {
+      "t": 0.5400000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.281582018866736e-06,
+        -1.0016133712899972e-06
+      ]
+    },
+    {
+      "t": 0.5600000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.0951262680308424e-05,
+        -1.2206172791037403e-05
+      ]
+    },
+    {
+      "t": 0.5800000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.388696372668223e-05,
+        -6.88779444280637e-05
+      ]
+    },
+    {
+      "t": 0.6000000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.7622473534919733e-05,
+        -1.5136954379690523e-05
+      ]
+    },
+    {
+      "t": 0.6200000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.7995157727422545e-05,
+        -2.843275959362422e-05
+      ]
+    },
+    {
+      "t": 0.6400000000000005,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00020222982100408758,
+        -0.00020352059595069548
+      ]
+    },
+    {
+      "t": 0.6600000000000005,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00023368753219860615,
+        -0.00023412552240540362
+      ]
+    },
+    {
+      "t": 0.6800000000000005,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00025459941486149183,
+        -0.00025467404586713115
+      ]
+    },
+    {
+      "t": 0.7000000000000005,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002949493162215152,
+        -0.0002949494745398736
+      ]
+    },
+    {
+      "t": 0.7200000000000005,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002827671361845443,
+        -0.00028274678116488837
+      ]
+    },
+    {
+      "t": 0.7400000000000005,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00019664875164070693,
+        -0.0001969964252091557
+      ]
+    },
+    {
+      "t": 0.7600000000000006,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.753932645292243e-05,
+        -1.831484832557316e-05
+      ]
+    },
+    {
+      "t": 0.7800000000000006,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00039240251623068843,
+        -0.0003953427281187024
+      ]
+    },
+    {
+      "t": 0.8000000000000006,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00021448976968362586,
+        -0.00022318812464915648
+      ]
+    },
+    {
+      "t": 0.8200000000000006,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.4403877094717674e-05,
+        -1.6579588019141264e-05
+      ]
+    },
+    {
+      "t": 0.8400000000000006,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0004016552972200462,
+        -0.0004006957148457637
+      ]
+    },
+    {
+      "t": 0.8600000000000007,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001941515549246705,
+        -0.000189888603881588
+      ]
+    },
+    {
+      "t": 0.8800000000000007,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -6.45331992254524e-05,
+        -5.8193808725020765e-05
+      ]
+    },
+    {
+      "t": 0.9000000000000007,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.711086129950182e-06,
+        -1.1125393786972498e-06
+      ]
+    },
+    {
+      "t": 0.9200000000000007,
+      "phase": "push",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0004106486462600364,
+        -0.0003909828993257005
+      ]
+    },
+    {
+      "t": 0.9400000000000007,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001835005715020207,
+        -0.00014176619525504107
+      ]
+    },
+    {
+      "t": 0.9600000000000007,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -6.322993014515853e-05,
+        -0.0002387742330214656
+      ]
+    },
+    {
+      "t": 0.9800000000000008,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00034178451300675115,
+        -0.0003046144714469231
+      ]
+    },
+    {
+      "t": 1.0000000000000007,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.000192714560604745,
+        -0.0001467597730253397
+      ]
+    },
+    {
+      "t": 1.0199999999999985,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00012504179893459665,
+        -9.309046954893672e-05
+      ]
+    },
+    {
+      "t": 1.0399999999999963,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001529238929759199,
+        -0.0001318103544774487
+      ]
+    },
+    {
+      "t": 1.059999999999994,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002128653130392174,
+        -0.00020117060402876329
+      ]
+    },
+    {
+      "t": 1.0799999999999919,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00024016591124962315,
+        -0.00023624005168735272
+      ]
+    },
+    {
+      "t": 1.0999999999999897,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002484700928486929,
+        -0.00024602976107530004
+      ]
+    },
+    {
+      "t": 1.1199999999999875,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002486184248869563,
+        -0.0002460808517778159
+      ]
+    },
+    {
+      "t": 1.1399999999999852,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002446365044761808,
+        -0.00024168300237080963
+      ]
+    },
+    {
+      "t": 1.159999999999983,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00023683240818946592,
+        -0.00023335216945154745
+      ]
+    },
+    {
+      "t": 1.1799999999999808,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002261837110978989,
+        -0.00022218212576237927
+      ]
+    },
+    {
+      "t": 1.1999999999999786,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00021882027948018877,
+        -0.0002142769947860914
+      ]
+    },
+    {
+      "t": 1.2199999999999764,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00021674233425045784,
+        -0.00021188342865361386
+      ]
+    },
+    {
+      "t": 1.2399999999999742,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002182075655409229,
+        -0.00021291912193334948
+      ]
+    },
+    {
+      "t": 1.259999999999972,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002228313820324037,
+        -0.0002171749358711502
+      ]
+    },
+    {
+      "t": 1.2799999999999698,
+      "phase": "push",
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00022733005256842485,
+        -0.00022175071628008879
+      ]
+    },
+    {
+      "t": 1.2999999999999676,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002456836735335085,
+        -0.00022579686112702245
+      ]
+    },
+    {
+      "t": 1.3199999999999654,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00016929089194070955,
+        -4.255607209941413e-05
+      ]
+    },
+    {
+      "t": 1.3399999999999632,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot",
+        "right_forearm"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010364462169282739,
+        -0.0003156065565347362
+      ]
+    },
+    {
+      "t": 1.359999999999961,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_forearm",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.5503059605729e-05,
+        -0.00020799271484097347
+      ]
+    },
+    {
+      "t": 1.3799999999999588,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00015160383536926524,
+        -0.00029026970729054656
+      ]
+    },
+    {
+      "t": 1.3999999999999566,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0002185270445851841,
+        -0.0002543077514092409
+      ]
+    },
+    {
+      "t": 1.4199999999999544,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00019370399757079847,
+        -0.0002066069455129351
+      ]
+    },
+    {
+      "t": 1.4399999999999522,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00016650122048713321,
+        -0.00017133203223226
+      ]
+    },
+    {
+      "t": 1.45999999999995,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001518277679713239,
+        -0.00015388850435323585
+      ]
+    },
+    {
+      "t": 1.4799999999999478,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00014343085053932468,
+        -0.00013095640408954633
+      ]
+    },
+    {
+      "t": 1.4999999999999456,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -4.392210759464853e-05,
+        -1.2835618559142378e-05
+      ]
+    },
+    {
+      "t": 1.5199999999999434,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.7696345093563765e-05,
+        -5.475653438027049e-05
+      ]
+    },
+    {
+      "t": 1.5399999999999412,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        3.4673934059504044e-05,
+        -3.695255848847577e-05
+      ]
+    },
+    {
+      "t": 1.559999999999939,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -4.767019935838709e-06,
+        6.318354676598283e-05
+      ]
+    },
+    {
+      "t": 1.5799999999999368,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.1422328121680975e-05,
+        -0.00011340707344337751
+      ]
+    },
+    {
+      "t": 1.5999999999999346,
+      "phase": "push",
+      "ground": [
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011879056677695753,
+        -0.0001541163412100057
+      ]
+    },
+    {
+      "t": 1.6199999999999324,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011090394956088899,
+        -9.526669094088967e-05
+      ]
+    },
+    {
+      "t": 1.6399999999999302,
+      "phase": "push",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.73068899945747e-05,
+        -8.698559152742723e-05
+      ]
+    },
+    {
+      "t": 1.659999999999928,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010915459165980988,
+        -0.00010684210395180659
+      ]
+    },
+    {
+      "t": 1.6799999999999258,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001052887510385233,
+        -0.00010404113333566632
+      ]
+    },
+    {
+      "t": 1.6999999999999236,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.8518603368394e-05,
+        -9.618545820304879e-05
+      ]
+    },
+    {
+      "t": 1.7199999999999214,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.588265700238372e-05,
+        -8.649635778686625e-05
+      ]
+    },
+    {
+      "t": 1.7399999999999192,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.62448988165395e-05,
+        -8.519465081965015e-05
+      ]
+    },
+    {
+      "t": 1.759999999999917,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.5936030308131e-05,
+        -8.430656411404468e-05
+      ]
+    },
+    {
+      "t": 1.7799999999999148,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.536210086865746e-05,
+        -8.555106404227984e-05
+      ]
+    },
+    {
+      "t": 1.7999999999999126,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.12178704871227e-05,
+        -9.109493356176078e-05
+      ]
+    },
+    {
+      "t": 1.8199999999999104,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.601856666021334e-05,
+        -9.600400899379379e-05
+      ]
+    },
+    {
+      "t": 1.8399999999999082,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.851095746924408e-05,
+        -9.853020826033031e-05
+      ]
+    },
+    {
+      "t": 1.859999999999906,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.965372360912737e-05,
+        -9.965581874234707e-05
+      ]
+    },
+    {
+      "t": 1.8799999999999037,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001001629848471821,
+        -0.00010014326195666688
+      ]
+    },
+    {
+      "t": 1.8999999999999015,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010037518951778145,
+        -0.00010034498070670382
+      ]
+    },
+    {
+      "t": 1.9199999999998993,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010042326332639594,
+        -0.00010039252626269611
+      ]
+    },
+    {
+      "t": 1.9399999999998971,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.847456399802133e-05,
+        -9.844766743496124e-05
+      ]
+    },
+    {
+      "t": 1.959999999999895,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -6.862483127788831e-05,
+        -6.757682626733728e-05
+      ]
+    },
+    {
+      "t": 1.9799999999998927,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.8056215095768255e-05,
+        -1.4204401114594964e-05
+      ]
+    },
+    {
+      "t": 1.9999999999998905,
+      "phase": "push",
+      "ground": [
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        1.091113923852062e-05,
+        1.2957591177443009e-05
+      ]
+    },
+    {
+      "t": 2.0199999999998886,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.823026675793805e-06,
+        8.130958605074082e-06
+      ]
+    },
+    {
+      "t": 2.0399999999998863,
+      "phase": "push",
+      "ground": [
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -4.6149156403279754e-05,
+        -2.3788717607017493e-05
+      ]
+    },
+    {
+      "t": 2.059999999999884,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        1.3967554548239072e-05,
+        -1.5229203842786684e-05
+      ]
+    },
+    {
+      "t": 2.079999999999882,
+      "phase": "push",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.8211487759772424e-05,
+        2.6800502021593134e-05
+      ]
+    },
+    {
+      "t": 2.0999999999998797,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -3.503588181650273e-05,
+        2.6586880783019753e-05
+      ]
+    },
+    {
+      "t": 2.1199999999998775,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": true,
+      "central_toe_floor_gap_m": [
+        1.9465602138913143e-05,
+        -6.436738145400821e-05
+      ]
+    },
+    {
+      "t": 2.1399999999998753,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        0.00022649939425913902,
+        0.0002240240257560342
+      ]
+    },
+    {
+      "t": 2.159999999999873,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        1.2996135825693936e-05,
+        4.868236934119953e-05
+      ]
+    },
+    {
+      "t": 2.179999999999871,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        2.339196930920863e-05,
+        4.132960973493929e-06
+      ]
+    },
+    {
+      "t": 2.1999999999998687,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -4.7703657315092615e-05,
+        -3.78450688664541e-05
+      ]
+    },
+    {
+      "t": 2.2199999999998665,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        1.5577842716000406e-06,
+        -4.601976143553052e-06
+      ]
+    },
+    {
+      "t": 2.2399999999998643,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        4.152181739084174e-06,
+        5.065726301428999e-06
+      ]
+    },
+    {
+      "t": 2.259999999999862,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -3.0003677211251287e-05,
+        -3.406270092858564e-05
+      ]
+    },
+    {
+      "t": 2.27999999999986,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        3.3246705249021305e-05,
+        1.097048964888471e-05
+      ]
+    },
+    {
+      "t": 2.2999999999998577,
+      "phase": "complete",
+      "ground": [
+        "left_thigh",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        2.6239774571093846e-05,
+        2.1370933465195488e-05
+      ]
+    },
+    {
+      "t": 2.3199999999998555,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.5933345618641898e-05,
+        -4.065385459991154e-05
+      ]
+    },
+    {
+      "t": 2.3399999999998533,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.053468574687825e-05,
+        -6.018705168662174e-05
+      ]
+    },
+    {
+      "t": 2.359999999999851,
+      "phase": "complete",
+      "ground": [
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        1.9281350180708548e-05,
+        -4.876148371361043e-05
+      ]
+    },
+    {
+      "t": 2.379999999999849,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_thigh",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.3427479156575516e-05,
+        -0.0001017479907072568
+      ]
+    },
+    {
+      "t": 2.3999999999998467,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.4457901572808435e-06,
+        -1.7537420157287195e-05
+      ]
+    },
+    {
+      "t": 2.4199999999998445,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.160093413163723e-05,
+        0.00010244280950293984
+      ]
+    },
+    {
+      "t": 2.4399999999998423,
+      "phase": "complete",
+      "ground": [
+        "chest"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        7.835575682478037e-05,
+        7.571935022437394e-05
+      ]
+    },
+    {
+      "t": 2.45999999999984,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010355672705309425,
+        -0.0001116768169356127
+      ]
+    },
+    {
+      "t": 2.479999999999838,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": true,
+      "central_toe_floor_gap_m": [
+        7.32483815964833e-05,
+        -0.00015444722728422643
+      ]
+    },
+    {
+      "t": 2.4999999999998357,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        0.0002134602955123719,
+        -0.0001305947465795234
+      ]
+    },
+    {
+      "t": 2.5199999999998335,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.0001501911222219817,
+        -0.000274457111597742
+      ]
+    },
+    {
+      "t": 2.5399999999998313,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_thigh",
+        "right_foot"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.630093683777672e-05,
+        -0.00021701294726914587
+      ]
+    },
+    {
+      "t": 2.559999999999829,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010823980980555724,
+        -0.00014305901442598044
+      ]
+    },
+    {
+      "t": 2.579999999999827,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.231427190921165e-06,
+        8.712141877831661e-06
+      ]
+    },
+    {
+      "t": 2.5999999999998247,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -8.5989105319614e-05,
+        -4.3235395072107816e-05
+      ]
+    },
+    {
+      "t": 2.6199999999998225,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_thigh",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -9.552809253796611e-05,
+        -5.8287432838107986e-05
+      ]
+    },
+    {
+      "t": 2.6399999999998203,
+      "phase": "complete",
+      "ground": [
+        "hips",
+        "left_foot",
+        "right_foot",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011059143610125076,
+        -9.975786062841295e-05
+      ]
+    },
+    {
+      "t": 2.659999999999818,
+      "phase": "complete",
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.778130371795776e-05,
+        -7.81975307135082e-05
+      ]
+    },
+    {
+      "t": 2.679999999999816,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.9090144567154507e-05,
+        -0.00015119120744947444
+      ]
+    },
+    {
+      "t": 2.6999999999998137,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.700909898275614e-05,
+        -8.504055468817016e-05
+      ]
+    },
+    {
+      "t": 2.7199999999998115,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -3.071045831843332e-05,
+        -5.661173291911757e-05
+      ]
+    },
+    {
+      "t": 2.7399999999998093,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -1.48030612682256e-05,
+        -9.169512215237083e-06
+      ]
+    },
+    {
+      "t": 2.759999999999807,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010028486033947757,
+        -0.00012643289888978303
+      ]
+    },
+    {
+      "t": 2.779999999999805,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011060847791897165,
+        -0.0001196864571536612
+      ]
+    },
+    {
+      "t": 2.7999999999998026,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00013310085858081987,
+        -0.0001354537027609872
+      ]
+    },
+    {
+      "t": 2.8199999999998004,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -2.5029529535458214e-05,
+        -1.4365011349345633e-05
+      ]
+    },
+    {
+      "t": 2.8399999999997982,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -5.490879985906548e-05,
+        -4.792277943246534e-06
+      ]
+    },
+    {
+      "t": 2.859999999999796,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -4.7269026341547823e-05,
+        -5.786642114444761e-05
+      ]
+    },
+    {
+      "t": 2.879999999999794,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -7.042569952780096e-05,
+        -7.2412813465891e-05
+      ]
+    },
+    {
+      "t": 2.8999999999997916,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00010986944119744345,
+        -0.00011413746249818411
+      ]
+    },
+    {
+      "t": 2.9199999999997894,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011718680792329426,
+        -0.00011816841600941451
+      ]
+    },
+    {
+      "t": 2.9399999999997872,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011760885360541894,
+        -0.0001175814933147331
+      ]
+    },
+    {
+      "t": 2.959999999999785,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011576287398005168,
+        -0.00011551317823992567
+      ]
+    },
+    {
+      "t": 2.979999999999783,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011231371639106556,
+        -0.00011204759368359761
+      ]
+    },
+    {
+      "t": 2.9999999999997806,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": false,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false,
+      "central_toe_floor_gap_m": [
+        -0.00011003413368582647,
+        -0.00010978906881617921
+      ]
+    }
+  ]
+}

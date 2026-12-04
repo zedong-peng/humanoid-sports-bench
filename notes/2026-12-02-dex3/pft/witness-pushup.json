@@ -1,0 +1,98 @@
+{
+  "provenance": {
+    "hand_model": "unitree-g1-edu-29-dex3-1-v1",
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "gymnasium": "1.2.2",
+    "seed": 0,
+    "scene_sha256": "0b8ffa2c6e6df94170299c03066f41e87d4885475dc28b34fd9be302465d39f0",
+    "starts_sha256": "17c3326d3940ac12aa7fe43d76931cb5fe1afb20955233af0186e85834171d7e",
+    "referee_sha256": "1ce69e83e1051954fed163d9cec4755a4084c9a9051adeb34f9835a3de29ef42",
+    "observer_sha256": "1c9a07370e2358b68ed6269e684e57edf3eb5a0933e5cbe6fd2b2021f0ac393b",
+    "runner_sha256": "d4d0af3fdc24670166370537be272098fe42fd9bcf1dcbb6781c798ac71a5b1f"
+  },
+  "event": "pushup",
+  "evaluation": "unranked_station_witness",
+  "period_s": 3.0,
+  "unactuated_root": true,
+  "judge": {
+    "event": "pushup",
+    "raw": 0,
+    "start_s": 0.005,
+    "end_s": 0.5600000000000004,
+    "reason": "lost_support_or_rest_on_floor"
+  },
+  "score": {
+    "raw": 0,
+    "points": 0,
+    "met_minimum": false,
+    "threshold": null,
+    "table": "2-2",
+    "pdf_page": 36
+  },
+  "samples": [
+    {
+      "time_s": 0.005,
+      "raw": 0,
+      "elbow_deg": 167.1537,
+      "shoulder_above_elbow_m": 0.1928,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00032766951118543,
+        -0.00032768161759019754
+      ]
+    },
+    {
+      "time_s": 0.20500000000000015,
+      "raw": 0,
+      "elbow_deg": 168.3293,
+      "shoulder_above_elbow_m": 0.19261,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00029907942364880424,
+        -0.00029859954072400385
+      ]
+    },
+    {
+      "time_s": 0.4050000000000003,
+      "raw": 0,
+      "elbow_deg": 170.4421,
+      "shoulder_above_elbow_m": 0.18232,
+      "floor": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        -0.00027309820512079475,
+        -0.00024441500162110386
+      ]
+    },
+    {
+      "time_s": 0.5600000000000004,
+      "raw": 0,
+      "elbow_deg": 170.285,
+      "shoulder_above_elbow_m": 0.17749,
+      "floor": [
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "foot_clearance_m": [
+        1.1668748407564489e-05,
+        -6.554744233226717e-05
+      ]
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "mujoco": "3.10.0",
+  "fixture": "Zero gravity, free base elevated 1 m. One native timestep per drive. Sphere radius 10 mm, target gaps +5 and -1 mm.",
+  "models": {
+    "unitree_ros": {
+      "revision": "de7f712acbe0b9dde77ca4e1c35183396c2a9b82",
+      "xml_sha256": "77c98e7d34e428c6cdbd1e0d665e989cbc43bf17abb8a7c048494b4bc51ead88",
+      "mesh_count": 49,
+      "mesh_catalog_sha256": "371d8477c1f0da02344c41c27c895daca1165b0b72b48c4d9d8ae5f93de1e109",
+      "nq": 50,
+      "nv": 49,
+      "nu": 43,
+      "root_free": true,
+      "step_s": 0.002,
+      "native_sensors": [
+        "imu-torso-angular-velocity",
+        "imu-torso-linear-acceleration",
+        "imu-pelvis-angular-velocity",
+        "imu-pelvis-linear-acceleration"
+      ],
+      "joint_tests": {
+        "left_hand_thumb_0_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -2.45,
+            2.45
+          ],
+          "measured_torque_Nm": [
+            -2.45,
+            2.45
+          ],
+          "one_step_driven_minus_control_rad": 0.1200626401223785,
+          "passed": true
+        },
+        "left_hand_thumb_1_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.02445309136005394,
+          "passed": true
+        },
+        "left_hand_thumb_2_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.2266183375493629,
+          "passed": true
+        },
+        "left_hand_middle_0_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.028274552220460825,
+          "passed": true
+        },
+        "left_hand_middle_1_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.23598926286175326,
+          "passed": true
+        },
+        "left_hand_index_0_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.028330095427163915,
+          "passed": true
+        },
+        "left_hand_index_1_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.2362111452047817,
+          "passed": true
+        },
+        "right_hand_thumb_0_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -2.45,
+            2.45
+          ],
+          "measured_torque_Nm": [
+            -2.45,
+            2.45
+          ],
+          "one_step_driven_minus_control_rad": 0.12006264041859355,
+          "passed": true
+        },
+        "right_hand_thumb_1_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.024453107152901554,
+          "passed": true
+        },
+        "right_hand_thumb_2_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.22661835635545313,
+          "passed": true
+        },
+        "right_hand_index_0_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.028330102934500112,
+          "passed": true
+        },
+        "right_hand_index_1_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.23621114553812683,
+          "passed": true
+        },
+        "right_hand_middle_0_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.028274561111903185,
+          "passed": true
+        },
+        "right_hand_middle_1_joint": {
+          "mode": "torque",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.23598926317561575,
+          "passed": true
+        }
+      },
+      "fingertip_contacts": {
+        "left_hand_thumb_2_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            0.4398435811915239
+          ],
+          "passed": true
+        },
+        "left_hand_index_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            0.6481210027857833
+          ],
+          "passed": true
+        },
+        "left_hand_middle_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            0.7144768544325882
+          ],
+          "passed": true
+        },
+        "right_hand_thumb_2_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            0.462077788153481
+          ],
+          "passed": true
+        },
+        "right_hand_index_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            0.47334174490775127
+          ],
+          "passed": true
+        },
+        "right_hand_middle_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            0.5019488218682111
+          ],
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "mujoco_menagerie": {
+      "revision": "79a68d43c43bf2a2b281495be4c0fe7759506db2",
+      "xml_sha256": "a6d88c9efde50e9715c71e590ce1a8d3515a0099df7f36e62add8204dae758ad",
+      "mesh_count": 49,
+      "mesh_catalog_sha256": "371d8477c1f0da02344c41c27c895daca1165b0b72b48c4d9d8ae5f93de1e109",
+      "nq": 50,
+      "nv": 49,
+      "nu": 43,
+      "root_free": true,
+      "step_s": 0.002,
+      "native_sensors": [
+        "imu-torso-angular-velocity",
+        "imu-torso-linear-acceleration",
+        "imu-pelvis-angular-velocity",
+        "imu-pelvis-linear-acceleration"
+      ],
+      "joint_tests": {
+        "left_hand_thumb_0_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -2.45,
+            2.45
+          ],
+          "measured_torque_Nm": [
+            -2.45,
+            2.45
+          ],
+          "one_step_driven_minus_control_rad": 0.0008566620851028642,
+          "passed": true
+        },
+        "left_hand_thumb_1_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004322464809570492,
+          "passed": true
+        },
+        "left_hand_thumb_2_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004392157161376975,
+          "passed": true
+        },
+        "left_hand_middle_0_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.00043231146220801264,
+          "passed": true
+        },
+        "left_hand_middle_1_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004392133148843902,
+          "passed": true
+        },
+        "left_hand_index_0_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004323020801313415,
+          "passed": true
+        },
+        "left_hand_index_1_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.00043921310180949913,
+          "passed": true
+        },
+        "right_hand_thumb_0_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -2.45,
+            2.45
+          ],
+          "measured_torque_Nm": [
+            -2.45,
+            2.45
+          ],
+          "one_step_driven_minus_control_rad": 0.000856662090308565,
+          "passed": true
+        },
+        "right_hand_thumb_1_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004322465014081345,
+          "passed": true
+        },
+        "right_hand_thumb_2_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004392157150714393,
+          "passed": true
+        },
+        "right_hand_index_0_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004323020467525973,
+          "passed": true
+        },
+        "right_hand_index_1_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004392131032434632,
+          "passed": true
+        },
+        "right_hand_middle_0_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.000432311436428634,
+          "passed": true
+        },
+        "right_hand_middle_1_joint": {
+          "mode": "position",
+          "effort_bounds_Nm": [
+            -1.4,
+            1.4
+          ],
+          "measured_torque_Nm": [
+            -1.4,
+            1.4
+          ],
+          "one_step_driven_minus_control_rad": 0.0004392133162159917,
+          "passed": true
+        }
+      },
+      "fingertip_contacts": {
+        "left_hand_thumb_2_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            4.575401337827241
+          ],
+          "passed": true
+        },
+        "left_hand_index_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            2.621212412669437
+          ],
+          "passed": true
+        },
+        "left_hand_middle_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            2.6446855276569914
+          ],
+          "passed": true
+        },
+        "right_hand_thumb_2_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            4.5393513678591315
+          ],
+          "passed": true
+        },
+        "right_hand_index_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            2.5056591733295197
+          ],
+          "passed": true
+        },
+        "right_hand_middle_1_link": {
+          "separated_normals_N": [],
+          "overlap_normals_N": [
+            2.387330517559755
+          ],
+          "passed": true
+        }
+      },
+      "passed": true
+    }
+  }
+}

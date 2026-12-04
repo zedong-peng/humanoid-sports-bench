@@ -1,0 +1,17 @@
+[
+  {
+    "target": "dumbbell_2p5kg_right",
+    "phases": [
+      "approach"
+    ],
+    "outcome": "fall",
+    "control_steps": 4635,
+    "target_jaw_contact": false,
+    "correct_grip_steps": 0,
+    "peak_target_lift_m": 0.0,
+    "held_s": 0.0,
+    "settled_s": 0.0,
+    "end_qpos_sha256": "eb54fa4712bd489b5e335f82d3de2067da01955e7fadc3a1d28b6410ae57bc0c",
+    "motor_tape_sha256": "c4dd1d913ce3c46dc9eeafc2e95a7b7c4df013b8c544e2d1f5e74b4d541d0422"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "evaluation": "unranked_station_witness",
+  "task": "standing_vertical_leap",
+  "rules_revision": "nba-2026.3",
+  "mujoco": "3.10.0",
+  "scene_sha256": "b912a0d88927909c86c5a47c2bafbe24babba15be29a1636734928289bb583d8",
+  "script_sha256": "2bf4c7ef534f5745619bc836d08e4a9acaee8d2ee656b28f82be86b0493a09ae",
+  "state": "complete",
+  "reason": null,
+  "raw_in": 10.5,
+  "starting_root": [
+    5.771199999999999,
+    13.572,
+    0.7915046069420801,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "standing_reach_m": [
+    1.6708521029371206,
+    1.6708521029371206
+  ],
+  "highest_touched_vane_m": [
+    null,
+    1.9430999999999998
+  ],
+  "disallowed_fixture_contacts": [],
+  "rack_positive_vertical_impulse_Ns": 0.9010639285013149,
+  "peak_rack_upward_force_N": 46.056832144237305,
+  "max_external_generalized_force": 0.0,
+  "max_applied_body_wrench": 0.0,
+  "max_fraction_of_actuator_force_limit": 1.0,
+  "duration_s": 1.0919999999999905,
+  "events": [
+    {
+      "time_s": 0.004,
+      "state": "set",
+      "grounded": [
+        true,
+        true
+      ],
+      "sole_clearance_m": [
+        -3.5960171620613575e-05,
+        -3.636371713591632e-05
+      ],
+      "left_fingertip_m": 1.6708521029371206,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.5400000000000004,
+      "state": "airborne",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.007193787519467889,
+        0.007085422611022615
+      ],
+      "left_fingertip_m": 1.6080159073168363,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 1.0919999999999905,
+      "state": "complete",
+      "grounded": [
+        true,
+        false
+      ],
+      "sole_clearance_m": [
+        -0.0037004767206197733,
+        0.001411333887111614
+      ],
+      "left_fingertip_m": 1.462890885815797,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "vertical-1",
+    "field": "vertical",
+    "input": [
+      67,
+      75
+    ],
+    "expected": 8
+  },
+  {
+    "id": "vertical-2",
+    "field": "vertical",
+    "input": [
+      61,
+      74.5
+    ],
+    "expected": 13.5
+  },
+  {
+    "id": "vertical-3",
+    "field": "vertical",
+    "input": [
+      61,
+      61
+    ],
+    "expected": 0
+  },
+  {
+    "id": "vertical-4",
+    "field": "vertical",
+    "input": [
+      70,
+      70.5
+    ],
+    "expected": 0.5
+  },
+  {
+    "id": "broad_jump-1",
+    "field": "broad_jump",
+    "input": [
+      true,
+      false
+    ],
+    "expected": true
+  },
+  {
+    "id": "broad_jump-2",
+    "field": "broad_jump",
+    "input": [
+      true,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "broad_jump-3",
+    "field": "broad_jump",
+    "input": [
+      false,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "broad_jump-4",
+    "field": "broad_jump",
+    "input": [
+      false,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "forty-1",
+    "field": "forty",
+    "input": [
+      4.25,
+      4.21
+    ],
+    "expected": 4.21
+  },
+  {
+    "id": "forty-2",
+    "field": "forty",
+    "input": [
+      4.5,
+      4.72
+    ],
+    "expected": 4.5
+  },
+  {
+    "id": "forty-3",
+    "field": "forty",
+    "input": [
+      5.1,
+      null
+    ],
+    "expected": 5.1
+  },
+  {
+    "id": "forty-4",
+    "field": "forty",
+    "input": [
+      null,
+      null
+    ],
+    "expected": null
+  },
+  {
+    "id": "cone-1",
+    "field": "cone",
+    "input": [
+      true,
+      true,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "cone-2",
+    "field": "cone",
+    "input": [
+      true,
+      false,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "cone-3",
+    "field": "cone",
+    "input": [
+      true,
+      true,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "cone-4",
+    "field": "cone",
+    "input": [
+      false,
+      true,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "shuttle-1",
+    "field": "shuttle",
+    "input": [
+      true,
+      true,
+      false
+    ],
+    "expected": true
+  },
+  {
+    "id": "shuttle-2",
+    "field": "shuttle",
+    "input": [
+      true,
+      true,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "shuttle-3",
+    "field": "shuttle",
+    "input": [
+      true,
+      false,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "shuttle-4",
+    "field": "shuttle",
+    "input": [
+      false,
+      true,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "bench-1",
+    "field": "bench",
+    "input": [
+      225,
+      195,
+      2
+    ],
+    "expected": 2
+  },
+  {
+    "id": "bench-2",
+    "field": "bench",
+    "input": [
+      195,
+      195,
+      2
+    ],
+    "expected": null
+  },
+  {
+    "id": "bench-3",
+    "field": "bench",
+    "input": [
+      225,
+      235,
+      0
+    ],
+    "expected": 0
+  },
+  {
+    "id": "bench-4",
+    "field": "bench",
+    "input": [
+      250,
+      235,
+      7
+    ],
+    "expected": null
+  }
+]

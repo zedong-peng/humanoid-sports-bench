@@ -1,0 +1,116 @@
+{
+  "evaluation": "unranked_station_dynamics",
+  "event": "modified_lane_agility_time",
+  "rules_revision": "nba-2026.4-dex3-1",
+  "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+  "source_sha256": "b2b957e254211abf5c97ec829b93dc0931b566bf8dd3314aea63af8d2f5c50f9",
+  "seed": 0,
+  "reset_count": 1,
+  "initial_root": [
+    25.298399999999997,
+    0.0,
+    0.7827278498533552,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "limit_s": 165.0,
+  "elapsed_s": 165.0000000004238,
+  "opportunities_completed": 1,
+  "valid_trials": 1,
+  "raw_s": null,
+  "percentile": null,
+  "trials": [
+    {
+      "status": "complete",
+      "reason": "finished",
+      "raw": 20.45749177994221,
+      "percentile": 0.0,
+      "end_s": 21.67600000000351,
+      "start_s": 1.2178293710110966,
+      "gates_s": [
+        6.368000000000461,
+        15.999999999996572
+      ],
+      "cue_direction": 1,
+      "light_on_s": 1.2178293710110966
+    }
+  ],
+  "cue_starts": [
+    {
+      "trial": 1,
+      "time_s": 1.2178293710110966,
+      "side": 1
+    }
+  ],
+  "phases": [
+    {
+      "time_s": 0.0,
+      "trial": 1,
+      "state": "setup",
+      "leg": 0,
+      "torso_m": [
+        -0.003963500000001119,
+        0.0
+      ]
+    },
+    {
+      "time_s": 0.20200000000000015,
+      "trial": 1,
+      "state": "set",
+      "leg": 0,
+      "torso_m": [
+        0.011348534472752192,
+        -0.004253283146896896
+      ]
+    },
+    {
+      "time_s": 1.2179999999999767,
+      "trial": 1,
+      "state": "running",
+      "leg": 0,
+      "torso_m": [
+        0.03756607360574549,
+        -0.004527865493738073
+      ]
+    },
+    {
+      "time_s": 6.368000000000461,
+      "trial": 1,
+      "state": "running",
+      "leg": 1,
+      "torso_m": [
+        0.1448732948642082,
+        2.422634849239008
+      ]
+    },
+    {
+      "time_s": 15.999999999996572,
+      "trial": 1,
+      "state": "running",
+      "leg": 2,
+      "torso_m": [
+        0.037028511582644086,
+        -2.325264924293118
+      ]
+    },
+    {
+      "time_s": 21.67600000000351,
+      "trial": 2,
+      "state": "setup",
+      "leg": 0,
+      "torso_m": [
+        0.14438426335118848,
+        0.0003327964146846538
+      ]
+    }
+  ],
+  "motor_limits_fraction": 1.0,
+  "max_external_input": 0.0,
+  "motor_sha256": "169e4df070d6847df96a63ace19a7074e99f7764d47237771b2c70a5211836ea",
+  "release_sha256": {
+    "policy.onnx": "610c27e463a8f666aa50a06346678c00b4df3859f10b54bcc1f817c28251406f",
+    "deploy.yaml": "64b04c0596a7010f39f8ac6e9ec46dc750141063cdcf2d42c83ecc444e57bc63"
+  }
+}

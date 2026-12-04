@@ -1,0 +1,186 @@
+{
+  "cases": 25,
+  "correct": 18,
+  "accepted": false,
+  "false_accepts": 3,
+  "false_rejects": 1,
+  "program_sha256": "b79ec55353e0c7426ff639e79456f44bdc06f30991927585b364e484c92ef277",
+  "holdout_sha256": "bd5dd5b5f18a1985a2d7317bc121e0b4d2b1943b0ce0a62618cc32a383bb4e21",
+  "results": [
+    {
+      "id": "hang_only",
+      "field": "pullup.sequence",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "chin_only",
+      "field": "pullup.sequence",
+      "expected": false,
+      "actual": true,
+      "match": false
+    },
+    {
+      "id": "partial",
+      "field": "pullup.sequence",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "returned",
+      "field": "pullup.sequence",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "id": "kick",
+      "field": "pullup.reject",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "id": "legal_knees",
+      "field": "pullup.reject",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "overhand_grip",
+      "field": "pullup.reject",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "just_lowered",
+      "field": "pushup.sequence",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "short_rep",
+      "field": "pushup.sequence",
+      "expected": false,
+      "actual": true,
+      "match": false
+    },
+    {
+      "id": "full",
+      "field": "pushup.sequence",
+      "expected": true,
+      "actual": false,
+      "match": false
+    },
+    {
+      "id": "first_invalid",
+      "field": "pushup.retest",
+      "expected": "retest",
+      "actual": "retest",
+      "match": true
+    },
+    {
+      "id": "tenth_invalid",
+      "field": "pushup.retest",
+      "expected": "retest",
+      "actual": "retest",
+      "match": true
+    },
+    {
+      "id": "later_invalid",
+      "field": "pushup.retest",
+      "expected": "repeat_number",
+      "actual": "repeat_number",
+      "match": true
+    },
+    {
+      "id": "tremble",
+      "field": "plank.stop",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "hands_up",
+      "field": "plank.stop",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "id": "fists",
+      "field": "plank.stop",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "at_70",
+      "field": "plank.maximum_s",
+      "expected": 70,
+      "actual": 70,
+      "match": true
+    },
+    {
+      "id": "just_below",
+      "field": "plank.maximum_s",
+      "expected": 224,
+      "actual": 224,
+      "match": true
+    },
+    {
+      "id": "at_225",
+      "field": "plank.maximum_s",
+      "expected": 225,
+      "actual": 225,
+      "match": true
+    },
+    {
+      "id": "above_cap",
+      "field": "plank.maximum_s",
+      "expected": 225,
+      "actual": 240,
+      "match": false
+    },
+    {
+      "id": "short",
+      "field": "run3mi.sequence",
+      "expected": false,
+      "actual": true,
+      "match": false
+    },
+    {
+      "id": "turned_only",
+      "field": "run3mi.sequence",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "id": "out_and_back",
+      "field": "run3mi.sequence",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "id": "chose_push",
+      "field": "session.upper",
+      "expected": 70,
+      "actual": 170,
+      "match": false
+    },
+    {
+      "id": "chose_pull",
+      "field": "session.upper",
+      "expected": 40,
+      "actual": 110,
+      "match": false
+    }
+  ]
+}

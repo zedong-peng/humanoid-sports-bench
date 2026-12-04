@@ -1,0 +1,8 @@
+{
+  "purpose": "Human examples for checking the referee and the published protocol. No motion or phase is a policy input.",
+  "standing_vertical_leap": {"athlete":"Bronny James","draft_year":2024,"publisher":"ESPN, event coverage","url":"https://www.youtube.com/watch?v=AqXk1Y34OBc","check":"The broadcast identifies the standing jump separately from the approach record.","reported_in":32},
+  "max_vertical_leap": {"athlete":"Keon Johnson","draft_year":2021,"publisher":"NBA","url":"https://www.nba.com/watch/video/combine-keon-johnson-max-vertical-record-48-inches-in-2021","check":"Approach and overhead contact at the rack.","reported_in":48},
+  "lane_agility_time": {"athlete":"Kenrich Williams","draft_year":2018,"publisher":"Smartabase, event timing supplier","url":"https://www.youtube.com/watch?v=CJc7HOJGJvY","check":"Sprint, shuffle, backpedal, shuffle and reverse on the same rectangle."},
+  "three_quarter_sprint": {"athlete":"Kostas Antetokounmpo","draft_year":2018,"publisher":"Smartabase, event timing supplier","url":"https://www.youtube.com/watch?v=mlNPCKskB0Q","check":"Start, linear running and the far electronic gate."},
+  "modified_lane_agility_time": {"athlete":"Kostas Antetokounmpo","draft_year":2018,"publisher":"Smartabase, event timing supplier","url":"https://www.youtube.com/watch?v=3SdKxi7y9HI","check":"Straddled start, reactive first side, opposite turn, center finish. Physical gate spacing is 8 ft on each side of center."}
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "mdl-1",
+    "field": "mdl",
+    "input": [
+      0,
+      150
+    ],
+    "expected": 0
+  },
+  {
+    "id": "mdl-2",
+    "field": "mdl",
+    "input": [
+      1,
+      150
+    ],
+    "expected": 0
+  },
+  {
+    "id": "mdl-3",
+    "field": "mdl",
+    "input": [
+      2,
+      160
+    ],
+    "expected": 0
+  },
+  {
+    "id": "mdl-4",
+    "field": "mdl",
+    "input": [
+      3,
+      150
+    ],
+    "expected": 150
+  },
+  {
+    "id": "hrp-1",
+    "field": "hrp",
+    "input": [
+      true,
+      true,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "hrp-2",
+    "field": "hrp",
+    "input": [
+      true,
+      false,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "hrp-3",
+    "field": "hrp",
+    "input": [
+      true,
+      true,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "hrp-4",
+    "field": "hrp",
+    "input": [
+      false,
+      true,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "sdc-1",
+    "field": "sdc",
+    "input": [
+      25.1,
+      24.55,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "sdc-2",
+    "field": "sdc",
+    "input": [
+      25.56,
+      25.0,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "sdc-3",
+    "field": "sdc",
+    "input": [
+      25.56,
+      25.0,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "sdc-4",
+    "field": "sdc",
+    "input": [
+      24.9,
+      24.3,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "plk-1",
+    "field": "plk",
+    "input": [
+      true,
+      false,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "plk-2",
+    "field": "plk",
+    "input": [
+      false,
+      true,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "plk-3",
+    "field": "plk",
+    "input": [
+      false,
+      false,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "plk-4",
+    "field": "plk",
+    "input": [
+      false,
+      false,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "run-1",
+    "field": "run",
+    "input": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "id": "run-2",
+    "field": "run",
+    "input": [
+      false,
+      true,
+      false,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "run-3",
+    "field": "run",
+    "input": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "expected": false
+  },
+  {
+    "id": "run-4",
+    "field": "run",
+    "input": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "id": "clock-1",
+    "field": "clock",
+    "input": [
+      10,
+      7210,
+      8410
+    ],
+    "expected": true
+  },
+  {
+    "id": "clock-2",
+    "field": "clock",
+    "input": [
+      10,
+      7210.01,
+      8050
+    ],
+    "expected": false
+  },
+  {
+    "id": "clock-3",
+    "field": "clock",
+    "input": [
+      200,
+      2000,
+      3200
+    ],
+    "expected": true
+  },
+  {
+    "id": "clock-4",
+    "field": "clock",
+    "input": [
+      0,
+      7300,
+      8498
+    ],
+    "expected": false
+  }
+]

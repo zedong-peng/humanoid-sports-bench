@@ -1,0 +1,486 @@
+{
+  "index_definition": "(nfl + aft + nba) / 3",
+  "suites": [
+    "nfl",
+    "aft",
+    "nba"
+  ],
+  "robot": "unitree-g1-edu-29-dex3-1-v1",
+  "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+  "scenes": {
+    "nfl": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+    "aft": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+    "nba": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960"
+  },
+  "controllers": {
+    "groot17": {
+      "controller_profile": {
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "controller": "groot17",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "worker_sha256": "2faf46e846f4cfb1237e20c6a023849ce41793ebe60017e448ffa7ec544de5be",
+        "checkpoint_sha256": {
+          "config.json": "66980ca9049fc0823a724c0d1e01175c05d1cdb2eed995b3019db7023d329560",
+          "embodiment_id.json": "5e8611697dc90b7b7a92cf2a8da926275c16f5966c5eb109e0216c3c51af15a1",
+          "model-00001-of-00002.safetensors": "752feb9296920b47fe4dc30fa268679683382c359fadc41a19b7c142309e2d77",
+          "model-00002-of-00002.safetensors": "5637ad4c6dc408d592570d76283a4090c441754f8d735a306cc154186ab8372a",
+          "model.safetensors.index.json": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+          "processor_config.json": "802f5fc6c2bf752c2217fea5fc59eeab80f13f40c65b1650291021e83bbf1699",
+          "statistics.json": "13d61d80e58be464378c9cd41c2ba5f3ebb174f8f3b24e660048e5fd9b66210e"
+        },
+        "lower_body_sha256": {
+          "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+          "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+        }
+      },
+      "records": {
+        "nfl": {
+          "record": "nfl-groot30.json",
+          "sha256": "87be382685762e9cba865739ad5eefd6e1ba5c9cf2a0850177f8a958230119ae",
+          "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+          "rules_revision": "nfl-2026.9-dex3-1",
+          "seed": 0,
+          "record_type": "observation_window",
+          "elapsed_s": 30.00000000001368,
+          "end": null,
+          "arrivals_s": {
+            "vertical": 9.624000000000105
+          },
+          "events": {
+            "vertical": {
+              "status": "setup_incomplete",
+              "raw": null,
+              "unit": "in"
+            },
+            "broad_jump": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "forty": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "cone": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "shuttle": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "bench": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "reps"
+            }
+          },
+          "returned": false,
+          "normalized": null
+        },
+        "aft": {
+          "record": "aft-groot.json",
+          "sha256": "b0aed63f53f76cc5ae61d064261c9990e4ec8653a93c448d75a831b59610b1ea",
+          "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+          "rules_revision": "aft-2026.7-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "mdl": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "lb"
+            },
+            "hrp": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "reps"
+            },
+            "sdc": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "plk": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "run": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            }
+          },
+          "returned": false,
+          "normalized": null,
+          "total": null,
+          "out_of": 500,
+          "passed": null
+        },
+        "nba": {
+          "record": "nba-groot30.json",
+          "sha256": "73a9d52488f55765da9a22c3bd2632e9444da57b768e1bf27426124da15f2c38",
+          "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+          "rules_revision": "nba-2026.4-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "standing_vertical_leap": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "max_vertical_leap": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "lane_agility_time": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "three_quarter_sprint": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "modified_lane_agility_time": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            }
+          },
+          "returned": false,
+          "normalized": null
+        }
+      },
+      "coverage": 0,
+      "required": 3,
+      "suites": {},
+      "index": null
+    },
+    "pi05": {
+      "controller_profile": {
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "controller": "pi05",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "worker_sha256": "956a8beb693c54a5dfd51beaf01c82d678d3702684b5664cd1b04f98dca2f446",
+        "checkpoint_sha256": "5f79cd7222cffe9aa0d84eea8f3b85796ff0ea3e7d18de0b699a09c632ec6fba",
+        "lower_body_sha256": {
+          "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+          "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+        }
+      },
+      "records": {
+        "nfl": {
+          "record": "nfl-pi05.json",
+          "sha256": "36f51c9ea4d253db071004524df517cac12056a2477adde0a77586ca71b35bc1",
+          "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+          "rules_revision": "nfl-2026.9-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "vertical": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "broad_jump": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "forty": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "cone": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "shuttle": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "bench": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "reps"
+            }
+          },
+          "returned": false,
+          "normalized": null
+        },
+        "aft": {
+          "record": "aft-pi05.json",
+          "sha256": "94ed4c19945fd793049276ac85a3d9a9115f1b356d413ecabd06844aee0079cf",
+          "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+          "rules_revision": "aft-2026.7-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "mdl": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "lb"
+            },
+            "hrp": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "reps"
+            },
+            "sdc": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "plk": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "run": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            }
+          },
+          "returned": false,
+          "normalized": null,
+          "total": null,
+          "out_of": 500,
+          "passed": null
+        },
+        "nba": {
+          "record": "nba-pi05.json",
+          "sha256": "e225a620a2919f058cfcff61333cba128b18f96860c401ca7b3699b8b1b5ee28",
+          "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+          "rules_revision": "nba-2026.4-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "standing_vertical_leap": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "max_vertical_leap": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "lane_agility_time": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "three_quarter_sprint": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "modified_lane_agility_time": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            }
+          },
+          "returned": false,
+          "normalized": null
+        }
+      },
+      "coverage": 0,
+      "required": 3,
+      "suites": {},
+      "index": null
+    },
+    "pd": {
+      "controller_profile": {
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "controller": "pd",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "streams": [
+          "joint_pos at reset"
+        ],
+        "worker_sha256": null,
+        "checkpoint_sha256": "none",
+        "lower_body_sha256": null
+      },
+      "records": {
+        "nfl": {
+          "record": "nfl-pd.json",
+          "sha256": "7452f273a0b4f8dff2ca1f7499406fedffb80c39be12b1faa073cbf77b60fbcf",
+          "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+          "rules_revision": "nfl-2026.9-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "vertical": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "broad_jump": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "forty": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "cone": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "shuttle": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "bench": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "reps"
+            }
+          },
+          "returned": false,
+          "normalized": null
+        },
+        "aft": {
+          "record": "aft-pd.json",
+          "sha256": "7ce7eff5fb2ed01b0ed6aca1b17e3d78d5a9f3195d90c37b4f0b301af4bdcc88",
+          "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+          "rules_revision": "aft-2026.6-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "mdl": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "lb"
+            },
+            "hrp": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "reps"
+            },
+            "sdc": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "plk": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "run": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            }
+          },
+          "returned": false,
+          "normalized": null,
+          "total": null,
+          "out_of": 500,
+          "passed": null
+        },
+        "nba": {
+          "record": "nba-pd.json",
+          "sha256": "4c6b79c97cc42608225a5887dbc16a5de13c5607496ec4c103dcf03c459aa846",
+          "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+          "rules_revision": "nba-2026.4-dex3-1",
+          "seed": 0,
+          "record_type": "finished_evaluation",
+          "elapsed_s": 30.00000000001368,
+          "end": "adapter_withdrew_before_first_station",
+          "arrivals_s": {},
+          "events": {
+            "standing_vertical_leap": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "max_vertical_leap": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "in"
+            },
+            "lane_agility_time": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "three_quarter_sprint": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            },
+            "modified_lane_agility_time": {
+              "status": "unreached",
+              "raw": null,
+              "unit": "s"
+            }
+          },
+          "returned": false,
+          "normalized": null
+        }
+      },
+      "coverage": 0,
+      "required": 3,
+      "suites": {},
+      "index": null
+    }
+  },
+  "not_applicable": {
+    "viral": "The released ball-task policy accepts images and robot state, with no task-instruction input.",
+    "lucky": "The released walker accepts a velocity command. Its gym adapter supplies a waypoint."
+  }
+}

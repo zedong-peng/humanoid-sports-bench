@@ -1,0 +1,33 @@
+# Sources and modifications
+
+## Robot and park
+
+The articulated 29-DoF G1, inertial parameters and visual meshes come from the Unitree G1 description in NVIDIA ProtoMotions at revision `13de0cccd06f53ce5c9cf9ec7d1932c7da73610f`. The exported MJCF packs two copies of the robot, the motor gains and effort limits, flat palm contacts, a motorized right gripper, head cameras and the entrance keyframe. Source meshes are shared between the robots. The park layout, free equipment and pickup/rally scoring originate in an earlier unpublished sports prototype by the same author. The packaged park includes its own compiled-model input, start state and visuals. [Pinned G1 MJCF](https://github.com/NVlabs/ProtoMotions/blob/13de0cccd06f53ce5c9cf9ec7d1932c7da73610f/protomotions/data/assets/mjcf/g1_holo_compat.xml) · [Unitree notice](licenses/Unitree-G1.txt) · [ProtoMotions license](licenses/ProtoMotions.txt)
+
+## Strength gym
+
+The gym uses one copy of the same G1 and meshes. It has a project-designed parallel-jaw tool on each wrist and retuned standing impedance within the existing joint effort limits. The room, equipment geometry and textures were authored for this project. The dual pulley uses the manufacturer's 2:1 ratio and 75 kg per stack. The Smith model uses the published 7° guide and 13.6 kg starting resistance. Version 0.3 also uses published overall dimensions of these two machines, Wolverson HEX dimensions, Rogue training bumper dimensions and IPF bar and bench ranges. The floor plan, grip diameter, material friction and several internal dimensions remain project choices. [Specification by component](docs/physics-and-backends.md) [Life Fitness dual adjustable pulley](https://www.lifefitness.com/en-us/catalog/strength-training/cable-machines-functional-trainers/life-fitness-dual-adjustable-pulley-2-1) · [Hammer Strength Smith machine](https://www.lifefitness.com/en-gb/catalog/strength-training/benches/smith-machine)
+
+## Embodied First Exam and Embodied Olympics
+
+The source revision used here is `mll-lab-nu/embodied-first-exam@3407d5f731a3a2ba8d5db337af41fb8456ae6dec`. In its released match simulator we used the `tabletennis/sim/serve.py` strike and bounce referee, the position and obstruction functions and the corresponding constants. The source file's SHA-256 is `ab2e785471e8e11038ae719472ae3e81bbbde7e7e4c0e50cce2b8b868627a2d0`. The local module keeps the upstream minimum service depth of 0.20 m as its default. The cooperative park task sets the depth to zero to allow short legal serves. The park verifies the physical toss before passing its contact sequence to the referee. [Original referee](https://github.com/mll-lab-nu/embodied-first-exam/blob/3407d5f731a3a2ba8d5db337af41fb8456ae6dec/embodied_first_exam/benchmarks/embodied-olympics-match/privileged/environment/fullsim/sports/tabletennis/sim/serve.py) · [MIT notice](licenses/Embodied-First-Exam.txt)
+
+The public G1 table-tennis task has its own stronger scripted opponent, its own action interface and its own numerical result. Its published CPU-tier example plays to five points. The newer tournament website describes a different match format. These can be used for external comparison under their original rules. [Pinned G1 task and solution](https://github.com/mll-lab-nu/embodied-first-exam/tree/3407d5f731a3a2ba8d5db337af41fb8456ae6dec/tasks/embodied-olympics-match/embodied-olympics-match-tabletennisg1-matchcpu-i01-realtime) · [Tournament interface](https://olympics.embodied-first-exam.ai/sports/tabletennis/)
+
+On a Linux host prepared for the upstream Harbor setup, select a frozen task from the upstream checkout. The following uses its bundled reference agent. The task author describes that agent as a pipeline check. The full upstream competition stack has separate runtime dependencies. [Installation instructions](https://github.com/mll-lab-nu/embodied-first-exam/tree/3407d5f731a3a2ba8d5db337af41fb8456ae6dec)
+
+```sh
+harbor run -d embodied-first-exam@all \
+  -p tasks/embodied-olympics-match/embodied-olympics-match-tabletennisg1-matchcpu-i01-realtime -a oracle
+```
+
+HumanoidOlympics also publishes human and robot sports environments useful for locomotion or tennis baselines. Its supported bodies include H1 and G1. Embodied First Exam adds existing clean-and-jerk and shuttle-run tasks. A weightlifting clean and jerk measures a different movement from a powerlifting squat, bench press or deadlift. [HumanoidOlympics](https://humanoidolympics.github.io/) · [Clean and jerk](https://github.com/mll-lab-nu/embodied-first-exam/tree/3407d5f731a3a2ba8d5db337af41fb8456ae6dec/tasks/embodied-olympics-fun/embodied-olympics-fun-clean-and-jerk-i00-standard)
+
+
+## Optional pretrained controllers
+
+The pickup evaluator verifies public checkpoints against pinned SHA-256 digests. Downloaded checkpoints, upstream source clones and model configuration files live under the ignored `runs/` directory. They are obtained from their publishers separately from the benchmark wheel. The upstream projects provide the model terms and descriptions. [NVIDIA visual policy release](https://github.com/NVlabs/GR00T-VisualSim2Real/tree/92bf0863d4a9b6ee29849736152b7769bd45c49c) · [Lucky Robots release](https://github.com/luckyrobots/g1-manipulation-challenge/tree/0e9d1f9b61772905c9f7997b527f221dc7800fc9)
+
+The GR00T baseline loads NVIDIA's G1 Factory N1.7 checkpoint under the NVIDIA Open Model License. Its upper-body policy uses the Isaac-GR00T revision pinned by G1 Factory. Two separately downloaded Arena HOMIE ONNX files drive the lower body. The optional worker uses the public Qwen architecture and processor files whose Git object IDs match NVIDIA's Cosmos-Reason2-2B listing. All learned parameters come from NVIDIA's G1 Factory release. [Model card and license](https://huggingface.co/nvidia/G1-Factory-GR00T-1.7/tree/e0f5a056257fc89b386b7584cd5978285c6a02de) · [Arena source](https://github.com/isaac-sim/IsaacLab-Arena/tree/c5826c87aa181442328c2c74c49f9e551b5c3d8c) · [Qwen release](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/tree/89644892e4d85e24eaac8bacfd4f463576704203)
+
+The G1 EDU hand files are from Unitree ROS revision `de7f712acbe0b9dde77ca4e1c35183396c2a9b82`. The package carries the original whole-body XML and hand meshes used for the two mounted Dex3-1 wrists. The whole-robot audit uses all meshes from the pinned upstream checkout. The fixed-wrist calibration needs only the local hand and wrist meshes. [Original model](https://github.com/unitreerobotics/unitree_ros/blob/de7f712acbe0b9dde77ca4e1c35183396c2a9b82/robots/g1_description/g1_29dof_with_hand_rev_1_0.xml) · [Unitree BSD license](licenses/Unitree-Dex3.txt)

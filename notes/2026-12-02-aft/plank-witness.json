@@ -1,0 +1,3729 @@
+{
+  "evaluation": "unranked_station_witness",
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "rules_revision": "aft-2026.2",
+  "script_sha256": "e5055ac043ad6ae41b448441717832a512a7c5750d882296a1fa5d45288c68f2",
+  "initial_q": [
+    2.0349221193395395e-05,
+    -0.06971115598463316,
+    0.0,
+    1.0270406098852793e-05,
+    -1.1819061843364558e-05,
+    0.23076511575452724,
+    2.0349221193395395e-05,
+    0.06971115598463316,
+    0.0,
+    1.0270406098852793e-05,
+    -1.1819061843364558e-05,
+    -0.23076511575452724,
+    0.0,
+    0.0,
+    0.0,
+    -1.3818192269489142,
+    0.037539488726345244,
+    -0.20849163307826532,
+    -0.05748837443012708,
+    0.20852078874938382,
+    0.03510116054260185,
+    0.6821360420045365,
+    -1.3818192269489142,
+    -0.037539488726345244,
+    0.20849163307826532,
+    -0.05748837443012708,
+    -0.20852078874938382,
+    0.03510116054260185,
+    -0.6821360420045365,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "release_command_s": 210.25,
+  "started_s": 0.008,
+  "ended_s": 210.26200000063992,
+  "reason": "lost_support",
+  "observed_hold_s": 210.2540000006399,
+  "raw_s": 210.2540000006399,
+  "score": {
+    "event": "plk",
+    "raw": 210.2540000006399,
+    "unit": "s",
+    "age_column": 27,
+    "scale_column": "M|C",
+    "standard": "general",
+    "points": 100,
+    "meets_minimum": true,
+    "threshold": 210,
+    "pdf_page": 5
+  },
+  "peak_motor_force_fraction": 1.0,
+  "max_external_applied_input": 0.0,
+  "trace": [
+    {
+      "t": 0.0,
+      "phase": "setup",
+      "ground": [
+        "left_forearm",
+        "left_hand",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": false,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07159556822435591
+    },
+    {
+      "t": 0.002,
+      "phase": "setup",
+      "ground": [
+        "left_forearm",
+        "left_hand",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": false,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07159498915750899
+    },
+    {
+      "t": 0.01,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0716230828601275
+    },
+    {
+      "t": 0.05,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07218967505688488
+    },
+    {
+      "t": 0.2,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07221760584825364
+    },
+    {
+      "t": 1.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07251317210765046
+    },
+    {
+      "t": 2.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07279675998137812
+    },
+    {
+      "t": 3.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07308888266729718
+    },
+    {
+      "t": 4.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0733723508231257
+    },
+    {
+      "t": 5.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07362599787994663
+    },
+    {
+      "t": 6.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07384079507929828
+    },
+    {
+      "t": 7.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07401399548473701
+    },
+    {
+      "t": 8.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07414584366126009
+    },
+    {
+      "t": 9.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07423797930204375
+    },
+    {
+      "t": 10.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07429264556782587
+    },
+    {
+      "t": 11.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07431324084642209
+    },
+    {
+      "t": 12.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0743011384176049
+    },
+    {
+      "t": 13.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07425873537436734
+    },
+    {
+      "t": 14.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07418613493608993
+    },
+    {
+      "t": 15.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07406361210048497
+    },
+    {
+      "t": 16.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07390781100187965
+    },
+    {
+      "t": 17.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0737324796314935
+    },
+    {
+      "t": 18.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0735362729608174
+    },
+    {
+      "t": 19.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07332086024028482
+    },
+    {
+      "t": 20.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0730878386968328
+    },
+    {
+      "t": 21.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0728385790756762
+    },
+    {
+      "t": 22.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07257442061180384
+    },
+    {
+      "t": 23.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07229715536714572
+    },
+    {
+      "t": 24.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07200810113313728
+    },
+    {
+      "t": 25.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0717081037635307
+    },
+    {
+      "t": 26.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07139826968427884
+    },
+    {
+      "t": 27.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07107954435805099
+    },
+    {
+      "t": 28.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07075281808378997
+    },
+    {
+      "t": 29.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07041898607103202
+    },
+    {
+      "t": 30.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.07007878302780333
+    },
+    {
+      "t": 31.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06973290609665461
+    },
+    {
+      "t": 32.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06938207382535845
+    },
+    {
+      "t": 33.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06902685499294263
+    },
+    {
+      "t": 34.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06866779472844063
+    },
+    {
+      "t": 35.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06830547260840335
+    },
+    {
+      "t": 36.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06794032638601068
+    },
+    {
+      "t": 37.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0675727812842603
+    },
+    {
+      "t": 38.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06720330735801235
+    },
+    {
+      "t": 39.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06683223866325713
+    },
+    {
+      "t": 40.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06645990567231698
+    },
+    {
+      "t": 41.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06608669199713271
+    },
+    {
+      "t": 42.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06571284945019268
+    },
+    {
+      "t": 43.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06533863350600068
+    },
+    {
+      "t": 44.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06496435945580269
+    },
+    {
+      "t": 45.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06459021374554867
+    },
+    {
+      "t": 46.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06421639239312232
+    },
+    {
+      "t": 47.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06384315662567314
+    },
+    {
+      "t": 48.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06347064082652516
+    },
+    {
+      "t": 49.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06309899380869437
+    },
+    {
+      "t": 50.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06272843397147661
+    },
+    {
+      "t": 51.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06235905414511962
+    },
+    {
+      "t": 52.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0619909656156247
+    },
+    {
+      "t": 53.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06162435282681941
+    },
+    {
+      "t": 54.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06125927529173686
+    },
+    {
+      "t": 55.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06089581457165036
+    },
+    {
+      "t": 56.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06053412814866432
+    },
+    {
+      "t": 57.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.06017424895745903
+    },
+    {
+      "t": 58.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05981623461914899
+    },
+    {
+      "t": 59.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0594602212692832
+    },
+    {
+      "t": 60.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.059106220499750395
+    },
+    {
+      "t": 61.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05875427095949855
+    },
+    {
+      "t": 62.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.058404491830432045
+    },
+    {
+      "t": 63.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05805687750914816
+    },
+    {
+      "t": 64.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05771145151763958
+    },
+    {
+      "t": 65.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05736831959678729
+    },
+    {
+      "t": 66.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05702746228870828
+    },
+    {
+      "t": 67.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05668889105624454
+    },
+    {
+      "t": 68.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.056352700997344296
+    },
+    {
+      "t": 69.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05601886147378696
+    },
+    {
+      "t": 70.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.055685953708422345
+    },
+    {
+      "t": 71.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05535420361168847
+    },
+    {
+      "t": 72.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.055025017726472836
+    },
+    {
+      "t": 73.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.054698448868173086
+    },
+    {
+      "t": 74.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05437447340955866
+    },
+    {
+      "t": 75.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.054053076898905206
+    },
+    {
+      "t": 76.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.053734171931261634
+    },
+    {
+      "t": 77.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.053417845813415535
+    },
+    {
+      "t": 78.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05310407969387107
+    },
+    {
+      "t": 79.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05279145369075236
+    },
+    {
+      "t": 80.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.052478557951743526
+    },
+    {
+      "t": 81.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0521638765574626
+    },
+    {
+      "t": 82.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05184752558080444
+    },
+    {
+      "t": 83.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.051530036876085525
+    },
+    {
+      "t": 84.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.051211724803179245
+    },
+    {
+      "t": 85.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.050892768361220336
+    },
+    {
+      "t": 86.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05057346810348602
+    },
+    {
+      "t": 87.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.05025400543228488
+    },
+    {
+      "t": 88.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0499342878747767
+    },
+    {
+      "t": 89.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.049610698095424274
+    },
+    {
+      "t": 90.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04928805207909921
+    },
+    {
+      "t": 91.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04896822030818877
+    },
+    {
+      "t": 92.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04865401430044983
+    },
+    {
+      "t": 93.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.048344874663249285
+    },
+    {
+      "t": 94.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04804041351609384
+    },
+    {
+      "t": 95.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04774036341636256
+    },
+    {
+      "t": 96.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.047444525475193344
+    },
+    {
+      "t": 97.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04715273458858729
+    },
+    {
+      "t": 98.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04686484826571498
+    },
+    {
+      "t": 99.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.046580739252132505
+    },
+    {
+      "t": 100.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.046300290688025825
+    },
+    {
+      "t": 101.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.046023394592498476
+    },
+    {
+      "t": 102.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04574994969612224
+    },
+    {
+      "t": 103.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04547986132358467
+    },
+    {
+      "t": 104.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04521303997218987
+    },
+    {
+      "t": 105.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.044949401602174185
+    },
+    {
+      "t": 106.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.044688866450129955
+    },
+    {
+      "t": 107.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04443135946137054
+    },
+    {
+      "t": 108.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.044176809198759465
+    },
+    {
+      "t": 109.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04392514834223317
+    },
+    {
+      "t": 110.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04367631265171085
+    },
+    {
+      "t": 111.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04343024150973944
+    },
+    {
+      "t": 112.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04318687692360329
+    },
+    {
+      "t": 113.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.042946164101010195
+    },
+    {
+      "t": 114.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04270805048414873
+    },
+    {
+      "t": 115.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04247248635251662
+    },
+    {
+      "t": 116.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04223942388414351
+    },
+    {
+      "t": 117.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0420088177812617
+    },
+    {
+      "t": 118.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.041780624354956275
+    },
+    {
+      "t": 119.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04155480217019271
+    },
+    {
+      "t": 120.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.041331311150813704
+    },
+    {
+      "t": 121.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04111011324093715
+    },
+    {
+      "t": 122.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04089117152772086
+    },
+    {
+      "t": 123.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04067445091659459
+    },
+    {
+      "t": 124.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.040459917269529355
+    },
+    {
+      "t": 125.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.040247538091976606
+    },
+    {
+      "t": 126.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.04003728168471973
+    },
+    {
+      "t": 127.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03982911784063693
+    },
+    {
+      "t": 128.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03962301700853142
+    },
+    {
+      "t": 129.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03941895099807072
+    },
+    {
+      "t": 130.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03921689215421695
+    },
+    {
+      "t": 131.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03901681406898097
+    },
+    {
+      "t": 132.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03881869076521281
+    },
+    {
+      "t": 133.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03862249741398692
+    },
+    {
+      "t": 134.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03842820952674714
+    },
+    {
+      "t": 135.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.038235803677261676
+    },
+    {
+      "t": 136.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.038045256701259425
+    },
+    {
+      "t": 137.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03785654642207005
+    },
+    {
+      "t": 138.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03766965085696984
+    },
+    {
+      "t": 139.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.037484548945770815
+    },
+    {
+      "t": 140.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.037301219763215376
+    },
+    {
+      "t": 141.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.037119643249819576
+    },
+    {
+      "t": 142.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03693979942981583
+    },
+    {
+      "t": 143.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03676166914364554
+    },
+    {
+      "t": 144.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.036585233270965814
+    },
+    {
+      "t": 145.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.036410473464316015
+    },
+    {
+      "t": 146.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03623737137674651
+    },
+    {
+      "t": 147.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.036065908919661785
+    },
+    {
+      "t": 148.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03589607003400529
+    },
+    {
+      "t": 149.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03572783585445716
+    },
+    {
+      "t": 150.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03556118990937318
+    },
+    {
+      "t": 151.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03539611673423068
+    },
+    {
+      "t": 152.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03523259966115899
+    },
+    {
+      "t": 153.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.035070621456963144
+    },
+    {
+      "t": 154.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.034910168172063855
+    },
+    {
+      "t": 155.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.034751223509141116
+    },
+    {
+      "t": 156.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03459377232761078
+    },
+    {
+      "t": 157.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0344377997959609
+    },
+    {
+      "t": 158.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03428329099903599
+    },
+    {
+      "t": 159.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03413023157189912
+    },
+    {
+      "t": 160.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03397860702394116
+    },
+    {
+      "t": 161.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03382840339892765
+    },
+    {
+      "t": 162.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03367960660217058
+    },
+    {
+      "t": 163.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03353220305917218
+    },
+    {
+      "t": 164.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.033386179045772346
+    },
+    {
+      "t": 165.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03324152134527998
+    },
+    {
+      "t": 166.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03309821658152787
+    },
+    {
+      "t": 167.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03295625187440601
+    },
+    {
+      "t": 168.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03281561417572307
+    },
+    {
+      "t": 169.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03267629092305083
+    },
+    {
+      "t": 170.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0325382693783452
+    },
+    {
+      "t": 171.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03240153728002093
+    },
+    {
+      "t": 172.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03226608218425778
+    },
+    {
+      "t": 173.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03213189211525634
+    },
+    {
+      "t": 174.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03199895490916746
+    },
+    {
+      "t": 175.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.031867258862467676
+    },
+    {
+      "t": 176.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.031736792078486314
+    },
+    {
+      "t": 177.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03160754311382839
+    },
+    {
+      "t": 178.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0314795003274526
+    },
+    {
+      "t": 179.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03135265252514491
+    },
+    {
+      "t": 180.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03122698831106864
+    },
+    {
+      "t": 181.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03110249673025929
+    },
+    {
+      "t": 182.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.030979166622633544
+    },
+    {
+      "t": 183.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.030856987263450042
+    },
+    {
+      "t": 184.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.030735947719778417
+    },
+    {
+      "t": 185.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.030616037488868098
+    },
+    {
+      "t": 186.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0304972458570687
+    },
+    {
+      "t": 187.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03037956253611375
+    },
+    {
+      "t": 188.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.03026297702441176
+    },
+    {
+      "t": 189.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.030147479241254466
+    },
+    {
+      "t": 190.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.030033058890467396
+    },
+    {
+      "t": 191.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.02991970609252706
+    },
+    {
+      "t": 192.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.02980741075054115
+    },
+    {
+      "t": 193.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.029696163180255905
+    },
+    {
+      "t": 194.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.029585953478372215
+    },
+    {
+      "t": 195.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.029476772150428834
+    },
+    {
+      "t": 196.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.02936860948139769
+    },
+    {
+      "t": 197.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.029261456161495197
+    },
+    {
+      "t": 198.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.029155302659025023
+    },
+    {
+      "t": 199.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.029050139844067485
+    },
+    {
+      "t": 200.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028945958363610844
+    },
+    {
+      "t": 201.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028842749263107093
+    },
+    {
+      "t": 202.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028740503363842207
+    },
+    {
+      "t": 203.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028639211882392795
+    },
+    {
+      "t": 204.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028538865810217626
+    },
+    {
+      "t": 205.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.02843945653099643
+    },
+    {
+      "t": 206.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.0283409752024313
+    },
+    {
+      "t": 207.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028243413371498535
+    },
+    {
+      "t": 208.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028146762358421007
+    },
+    {
+      "t": 209.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.028051013688990434
+    },
+    {
+      "t": 210.0,
+      "phase": "holding",
+      "ground": [
+        "left_foot",
+        "left_forearm",
+        "left_hand",
+        "right_foot",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": true,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.02795615973383414
+    },
+    {
+      "t": 210.262,
+      "phase": "complete",
+      "ground": [
+        "left_forearm",
+        "left_hand",
+        "right_forearm",
+        "right_hand"
+      ],
+      "toes": false,
+      "feet_width_ok": true,
+      "aligned": true,
+      "plank_shape": true,
+      "hands_gap_m": 0.02793212783076625
+    }
+  ]
+}

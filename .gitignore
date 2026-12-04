@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+dist/
+runs/
+# Agent instructions stay local.
+CLAUDE.md
+# Non-US official originals are fetched by `python -m tools.fetch_originals`, not redistributed.
+standards/originals/cn-*
+standards/originals/ru-*

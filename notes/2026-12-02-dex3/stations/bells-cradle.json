@@ -1,0 +1,793 @@
+{
+  "evaluation": "unranked_carry_segment_probe",
+  "event": "sdc",
+  "raw_course_s": null,
+  "mass_kg_each": [
+    18.143694800000002,
+    18.143694800000002
+  ],
+  "grip_rotation_deg": -135.0,
+  "initial_handle_center_fit_error_m": 0.006180486995806286,
+  "bilateral_grip_s": 1.2020000000000008,
+  "gripped_upright_and_clear_s": 0.0,
+  "maximum_base_rise_m": [
+    0.1275280273476697,
+    0.09038576918575278
+  ],
+  "max_external_force": 0.0,
+  "max_actuator_fraction": 1.0,
+  "trace": [
+    {
+      "t": 0.0,
+      "rise_m": [
+        0.0,
+        0.0
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.10000000000000007,
+      "rise_m": [
+        0.0015650676767716616,
+        0.0015774850987692207
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.20000000000000015,
+      "rise_m": [
+        0.0009415493598575035,
+        0.0007409677287582286
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.3000000000000002,
+      "rise_m": [
+        0.004969255977217115,
+        0.004959568746501849
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.4000000000000003,
+      "rise_m": [
+        0.00819886402557448,
+        0.008418921264657216
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.5000000000000003,
+      "rise_m": [
+        0.01112038302908791,
+        0.011015985157613761
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.6000000000000004,
+      "rise_m": [
+        0.01479313487444016,
+        0.014556562367421972
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.7000000000000005,
+      "rise_m": [
+        0.019607730642005716,
+        0.01943562625648921
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.8000000000000006,
+      "rise_m": [
+        0.024269580493610554,
+        0.02408478600105233
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.9000000000000007,
+      "rise_m": [
+        0.02789380675769764,
+        0.02778627631524974
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.0000000000000007,
+      "rise_m": [
+        0.03348475814618135,
+        0.032580920109631525
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.0999999999999897,
+      "rise_m": [
+        0.028051536079973245,
+        0.02878989941344818
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.1999999999999786,
+      "rise_m": [
+        0.012216918792440478,
+        0.00929422213246232
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.2999999999999676,
+      "rise_m": [
+        0.01377383356945566,
+        0.0127849661275577
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": []
+    },
+    {
+      "t": 1.3999999999999566,
+      "rise_m": [
+        0.02677714864696875,
+        0.05508944932447418
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": []
+    },
+    {
+      "t": 1.4999999999999456,
+      "rise_m": [
+        0.05725067334517237,
+        0.08071456239902532
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "right_forearm"
+      ]
+    },
+    {
+      "t": 1.5999999999999346,
+      "rise_m": [
+        0.06050235816487763,
+        0.08589153161177501
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "right_forearm",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 1.6999999999999236,
+      "rise_m": [
+        0.05904535494229605,
+        0.08931794204169968
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 1.7999999999999126,
+      "rise_m": [
+        0.06036188227834469,
+        0.07681083683006848
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 1.8999999999999015,
+      "rise_m": [
+        0.06165197954409225,
+        0.0678614584866573
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 1.9999999999998905,
+      "rise_m": [
+        0.06317614636597417,
+        0.06946073964390005
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.0999999999998797,
+      "rise_m": [
+        0.061826997553482144,
+        0.06883466420555726
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.1999999999998687,
+      "rise_m": [
+        0.061849437812966646,
+        0.06844873606651146
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.2999999999998577,
+      "rise_m": [
+        0.06182903752649396,
+        0.06841168800690905
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.3999999999998467,
+      "rise_m": [
+        0.06185672169864462,
+        0.0685743127234476
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.4999999999998357,
+      "rise_m": [
+        0.061840626375422744,
+        0.06871436248474758
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.5999999999998247,
+      "rise_m": [
+        0.06188181708203193,
+        0.06884345417081052
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.6999999999998137,
+      "rise_m": [
+        0.06259067967637158,
+        0.06920854708484148
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.7999999999998026,
+      "rise_m": [
+        0.0616875464307888,
+        0.07020352994655671
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.8999999999997916,
+      "rise_m": [
+        0.07297773293596216,
+        0.07073179180088993
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.9999999999997806,
+      "rise_m": [
+        0.09305614587031594,
+        0.07079633308780017
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.0999999999997696,
+      "rise_m": [
+        0.11353765445989165,
+        0.07069288548867952
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.1999999999997586,
+      "rise_m": [
+        0.12540813294554945,
+        0.0694599648748578
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.2999999999997476,
+      "rise_m": [
+        0.12226232998941058,
+        0.06838305396495942
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.3999999999997366,
+      "rise_m": [
+        0.1175272406803044,
+        0.06804487497541846
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.4999999999997256,
+      "rise_m": [
+        0.11430196343265302,
+        0.06803736047473727
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.5999999999997145,
+      "rise_m": [
+        0.11256568840474873,
+        0.06783942703610304
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.6999999999997035,
+      "rise_m": [
+        0.11227451022978792,
+        0.0674524920862518
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.7999999999996925,
+      "rise_m": [
+        0.11342046055393219,
+        0.06756395283762419
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.8999999999996815,
+      "rise_m": [
+        0.11603832542400938,
+        0.06740598492821738
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 3.9999999999996705,
+      "rise_m": [
+        0.12016971478064961,
+        0.06696982081550377
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.099999999999704,
+      "rise_m": [
+        0.12579424474449008,
+        0.06739214656724908
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.199999999999737,
+      "rise_m": [
+        0.1248152451830685,
+        0.06765855538896559
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.299999999999771,
+      "rise_m": [
+        0.12306234883873701,
+        0.06698252198868698
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.399999999999804,
+      "rise_m": [
+        0.1227975264562277,
+        0.06685621992980993
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.4999999999998375,
+      "rise_m": [
+        0.12402446094737887,
+        0.06728954071530599
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.599999999999871,
+      "rise_m": [
+        0.12672390485199475,
+        0.06710972967113096
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.699999999999904,
+      "rise_m": [
+        0.12600131515782173,
+        0.06639403116661485
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_forearm",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.799999999999938,
+      "rise_m": [
+        0.12604367200021616,
+        0.06655488290258603
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 4.899999999999971,
+      "rise_m": [
+        0.1270614967698015,
+        0.06665619758855482
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 5.000000000000004,
+      "rise_m": [
+        0.12691609012583815,
+        0.06634061454354791
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": true,
+      "support": [
+        "head_collision",
+        "left_thigh",
+        "left_wrist_yaw_link_collision",
+        "right_thigh"
+      ]
+    }
+  ],
+  "rules_revision": "aft-2026.6-dex3-1",
+  "motor_sha256": "2a8cb3ce883f42d18e56bb232c42991255bd2869c84eb085c853913d80b448c1",
+  "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+  "script_sha256": "98ca746dca8a96b16d838ac21e5883e74c2bbcecb62eec97a9076061c4f38369"
+}

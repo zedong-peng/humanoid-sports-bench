@@ -1,0 +1,147 @@
+{
+  "robot": "unitree-g1-edu-29-dex3-1-v1",
+  "evaluation": "unranked_station_witnesses",
+  "age": 30,
+  "sex": "M",
+  "aft_standard": "general",
+  "scenes": {
+    "nfl": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+    "aft": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24"
+  },
+  "demonstrated": 8,
+  "total": 11,
+  "stations": [
+    {
+      "suite": "nfl",
+      "event": "forty",
+      "raw": 22.754744413006737,
+      "unit": "s",
+      "reference_score": 0.0,
+      "score_unit": "percentile",
+      "reachability": "reachable",
+      "record": "stations/forty.json",
+      "record_sha256": "74bbb831a9932a1089c9fe7253d641ea5c39c3b3606bc3dbc6d9040b80c8c9de",
+      "referee_revision": "nfl-2026.9-dex3-1"
+    },
+    {
+      "suite": "nfl",
+      "event": "bench",
+      "raw": null,
+      "unit": "reps",
+      "reference_score": null,
+      "score_unit": "percentile",
+      "reachability": "undetermined",
+      "record": "stations/bench-hook.json",
+      "record_sha256": "8557d7af03a05c22a09b8fe81838f7080100d29a9820091c43affc1d227ab1ee",
+      "referee_revision": "nfl-2026.9-dex3-1"
+    },
+    {
+      "suite": "nfl",
+      "event": "vertical",
+      "raw": 7.0,
+      "unit": "in",
+      "reference_score": 0.0,
+      "score_unit": "percentile",
+      "reachability": "reachable",
+      "record": "stations/vertical.json",
+      "record_sha256": "9208771465a6715f595cb9cc63a2760f0679d9fa744d11d087bfb5937ef8a6ee",
+      "referee_revision": "nfl-2026.9-dex3-1"
+    },
+    {
+      "suite": "nfl",
+      "event": "broad_jump",
+      "raw": 6,
+      "unit": "in",
+      "reference_score": 0.0,
+      "score_unit": "percentile",
+      "reachability": "reachable",
+      "record": "stations/broad.json",
+      "record_sha256": "fabda0f1a88948f510c5d99f92e3a719bf52f19dd7d956dba22fef45047ea131",
+      "referee_revision": "nfl-2026.9-dex3-1"
+    },
+    {
+      "suite": "nfl",
+      "event": "cone",
+      "raw": 101.41959869619669,
+      "unit": "s",
+      "reference_score": 0.0,
+      "score_unit": "percentile",
+      "reachability": "reachable",
+      "record": "stations/cone.json",
+      "record_sha256": "1e8591835e572c702eec9d9acf0ecae688f2f50a97d04aca5e7601ecc17d5fc0",
+      "referee_revision": "nfl-2026.9-dex3-1"
+    },
+    {
+      "suite": "nfl",
+      "event": "shuttle",
+      "raw": 52.80368232535492,
+      "unit": "s",
+      "reference_score": 0.0,
+      "score_unit": "percentile",
+      "reachability": "reachable",
+      "record": "stations/shuttle.json",
+      "record_sha256": "9b0efef2bdaffc9d161ffee56c5b1542790e664c7b481ba7a1750939f9d5819d",
+      "referee_revision": "nfl-2026.9-dex3-1"
+    },
+    {
+      "suite": "aft",
+      "event": "mdl",
+      "raw": 0,
+      "unit": "lb",
+      "reference_score": 0,
+      "score_unit": "points",
+      "reachability": "undetermined",
+      "record": "stations/mdl-neutral.json",
+      "record_sha256": "d99403d004e7ca543b020b2192d186b3047362f41ed44a8ef428857b9d188449",
+      "referee_revision": "aft-2026.6-dex3-1"
+    },
+    {
+      "suite": "aft",
+      "event": "hrp",
+      "raw": 1,
+      "unit": "reps",
+      "reference_score": 0,
+      "score_unit": "points",
+      "reachability": "reachable",
+      "record": "stations/hrp-full-cycle.json",
+      "record_sha256": "887f24f404897d3f02f7fb40af9951881fb8aeb2287069f9162f87e5127e2a40",
+      "referee_revision": "aft-2026.7-dex3-1"
+    },
+    {
+      "suite": "aft",
+      "event": "sdc",
+      "raw": null,
+      "unit": "s",
+      "reference_score": null,
+      "score_unit": "points",
+      "reachability": "undetermined",
+      "record": "stations/sdc-course.json",
+      "record_sha256": "b31b08f46cb099ca9fef43d1fb060f278d82154e67c11a2c06fb83d7bace3059",
+      "referee_revision": "aft-2026.6-dex3-1"
+    },
+    {
+      "suite": "aft",
+      "event": "plk",
+      "raw": 210.2540000006399,
+      "unit": "s",
+      "reference_score": 100,
+      "score_unit": "points",
+      "reachability": "reachable",
+      "record": "stations/plank.json",
+      "record_sha256": "7465fb01bca486f1cab78b6fd36a75351ca52b142f15e2d17a7978382afb4de6",
+      "referee_revision": "aft-2026.6-dex3-1"
+    },
+    {
+      "suite": "aft",
+      "event": "run",
+      "raw": 2513.5107053649776,
+      "unit": "s",
+      "reference_score": 0,
+      "score_unit": "points",
+      "reachability": "reachable",
+      "record": "stations/two-mile.json",
+      "record_sha256": "fea273111198b2a418c2d95d7895d044a94f84b958ce84e3f05370419f1edf02",
+      "referee_revision": "aft-2026.6-dex3-1"
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+[
+  {
+    "drop": 0.0014,
+    "gain": 0.35,
+    "feed": 0.8,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.6939999999998143,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.694,
+        "complete",
+        false,
+        [
+          "hips",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.0014,
+    "gain": 0.35,
+    "feed": 1.2,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.6179999999998227,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.618,
+        "complete",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.0014,
+    "gain": 1.0,
+    "feed": 0.8,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.431999999999843,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.432,
+        "complete",
+        false,
+        [
+          "left_foot",
+          "left_hand",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.0014,
+    "gain": 1.0,
+    "feed": 1.2,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.3579999999998513,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.358,
+        "complete",
+        false,
+        [
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_hand"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.0014,
+    "gain": 2.5,
+    "feed": 0.8,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.8099999999998015,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.81,
+        "complete",
+        false,
+        [
+          "chest",
+          "left_foot",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.0014,
+    "gain": 2.5,
+    "feed": 1.2,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.6179999999998227,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.618,
+        "complete",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00015,
+    "gain": 0.35,
+    "feed": 0.8,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00015,
+    "gain": 0.35,
+    "feed": 1.2,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00015,
+    "gain": 1.0,
+    "feed": 0.8,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00015,
+    "gain": 1.0,
+    "feed": 1.2,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00015,
+    "gain": 2.5,
+    "feed": 0.8,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00015,
+    "gain": 2.5,
+    "feed": 1.2,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00045,
+    "gain": 0.35,
+    "feed": 0.8,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00045,
+    "gain": 0.35,
+    "feed": 1.2,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.615999999999823,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        0.002,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.616,
+        "complete",
+        false,
+        [
+          "left_foot",
+          "left_hand",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00045,
+    "gain": 1.0,
+    "feed": 0.8,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00045,
+    "gain": 1.0,
+    "feed": 1.2,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.3399999999998533,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        0.002,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.34,
+        "complete",
+        false,
+        [
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_hand"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00045,
+    "gain": 2.5,
+    "feed": 0.8,
+    "raw": null,
+    "progress": 0,
+    "end_s": 0.9020000000000007,
+    "reason": null,
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  },
+  {
+    "drop": 0.00045,
+    "gain": 2.5,
+    "feed": 1.2,
+    "raw": 0,
+    "progress": 1,
+    "end_s": 2.749999999999808,
+    "reason": "lost_foot_or_external_support",
+    "phases": [
+      [
+        0.0,
+        "setup",
+        false,
+        [
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        0.002,
+        "push",
+        true,
+        [
+          "chest",
+          "hips",
+          "left_foot",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ],
+      [
+        2.75,
+        "complete",
+        false,
+        [
+          "hips",
+          "left_hand",
+          "left_thigh",
+          "right_foot",
+          "right_hand",
+          "right_thigh"
+        ]
+      ]
+    ],
+    "fit_max_cost": 2366.0158399337197
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "population": "nflverse/PFR player-year records, all positions, 2000–2026 except 2021",
+  "source_csv": "https://github.com/nflverse/nflverse-data/releases/download/combine/combine.csv",
+  "source_csv_sha256": "5648886b1bb9de8a0c42b05ee7b1d9cbe58897676caaa2f6a4a3d3c9228235bb",
+  "source_parquet_sha256": "1b6c48a0b56e515b043dd678ea38a2e6ae83cb9de488e6a0a89f8b2f980bf2cf",
+  "raw_rows": 8968,
+  "cohort_rows": 8504,
+  "nonmissing": {
+    "forty": 7643,
+    "bench": 5043,
+    "vertical": 6393,
+    "broad_jump": 6298,
+    "cone": 4724,
+    "shuttle": 4870
+  },
+  "sampling_seed": 20261202,
+  "sampled_cells": {
+    "forty": 765,
+    "bench": 505,
+    "vertical": 640,
+    "broad_jump": 630,
+    "cone": 473,
+    "shuttle": 487
+  },
+  "sample_sha256": {
+    "forty": "4a052b645259d6a9d9a0c0dd8ac0d3657199f136862bf7500ac28f428acd6ada",
+    "bench": "a373ac8b7574cc29a44768fa7420f17cf1623a946bfa9b8d3060dbd6a911d0b7",
+    "vertical": "289ae6619f49aebf2ce7f82d4e177ca40d11cc0d2ff09ee6b4e24cb0c833d0e0",
+    "broad_jump": "b7e457abd674776d78fc0e5b2d30dd878aa19885591c07c07108f28645753c7b",
+    "cone": "bcc04e56470b2f06cf3cf77a5d9ea0ebb704a971170a9148ba762b4f842a2f8d",
+    "shuttle": "a082e180e9eda4549bee670abf5ec711d33bdfccdb0365987c204cf2cd51d2e2"
+  },
+  "mismatches": 0,
+  "scope": "same publisher, two serializations; individual site of testing is unavailable",
+  "table_sha256": "4bde5440b78f5575eb0770c2ecd99b5b5f9083ab97cee35d10d0769bdcbd4da4"
+}

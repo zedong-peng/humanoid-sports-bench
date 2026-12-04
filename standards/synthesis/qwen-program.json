@@ -1,0 +1,109 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "device": "cpu",
+  "torch": "2.13.0+cu129",
+  "decoding": "single-token constrained argmax",
+  "pdf_sha256": "55b866a25b088844d38a7a852b9dac5032662efe984f113530735e8bf786ef4f",
+  "fields": {
+    "pullup.sequence": {
+      "letter": "A",
+      "value": [
+        "dead_hang",
+        "chin_above"
+      ],
+      "logits_ABC": [
+        26.233349,
+        25.200245,
+        23.915237
+      ],
+      "prompt_sha256": "32569fde19a11752d06e6edb6b7adc665f6a45723e3c2e0bcffaacd933bb9a5d",
+      "full_order_pdf_page": 27
+    },
+    "pullup.reject": {
+      "letter": "A",
+      "value": "kipping",
+      "logits_ABC": [
+        25.701408,
+        25.201712,
+        24.045723
+      ],
+      "prompt_sha256": "39c203a04abb8b1d8c725651e3aabc01594b5e770282b897e82afa2f3e3b8005",
+      "full_order_pdf_page": 27
+    },
+    "pushup.sequence": {
+      "letter": "B",
+      "value": [
+        "extended",
+        "shallow",
+        "extended"
+      ],
+      "logits_ABC": [
+        25.740284,
+        25.976164,
+        25.151617
+      ],
+      "prompt_sha256": "718d6fb431a46d5fef94584c94a91ed1ab0dfc84ec5808183a3514703acd1cb7",
+      "full_order_pdf_page": 28
+    },
+    "pushup.retest": {
+      "letter": "B",
+      "value": "retest",
+      "logits_ABC": [
+        25.223417,
+        26.537689,
+        24.677925
+      ],
+      "prompt_sha256": "06b46d2de49feb621c0aab92c85dd5480fcd060a364306d3f96eff56075c5469",
+      "full_order_pdf_page": 28
+    },
+    "plank.stop": {
+      "letter": "A",
+      "value": "hand_lifted",
+      "logits_ABC": [
+        27.284704,
+        26.154966,
+        24.939379
+      ],
+      "prompt_sha256": "8cbc49965011af244bdc033e10af2dbc2e0de6ad90e1ec239e18db0fc13fb28e",
+      "full_order_pdf_page": 30
+    },
+    "plank.maximum_s": {
+      "letter": "A",
+      "value": 250,
+      "logits_ABC": [
+        27.481783,
+        25.256926,
+        24.70215
+      ],
+      "prompt_sha256": "9292bd1b16e250f682d4a5cc7ebb1a4e81985531ab8190d546a48fb38746e018",
+      "full_order_pdf_page": 39
+    },
+    "run3mi.sequence": {
+      "letter": "A",
+      "value": [
+        "start",
+        "finish"
+      ],
+      "logits_ABC": [
+        26.368402,
+        25.845301,
+        24.269566
+      ],
+      "prompt_sha256": "49fb4d1efb52b2c594bca387bc05e87aeb804c5a5dae598b90f709559ea7f398",
+      "full_order_pdf_page": 31
+    },
+    "session.upper": {
+      "letter": "A",
+      "value": "sum",
+      "logits_ABC": [
+        26.043787,
+        24.656113,
+        24.799156
+      ],
+      "prompt_sha256": "0614c775a666f62ed6b807e607090233cb6e75ad557c71f364ba87cce4f04c9a",
+      "full_order_pdf_page": 26
+    }
+  }
+}

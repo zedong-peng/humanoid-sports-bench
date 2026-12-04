@@ -1,0 +1,1260 @@
+{
+  "event": "hrp",
+  "evaluation": "unranked_station_dynamics",
+  "rules_revision": "aft-2026.7-dex3-1",
+  "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+  "tape_sha256": "fd1f142ec1741c6d68e97632607c9780e88cf60ff4bde90efc2fdd426e468cf7",
+  "motor_sha256": "22b5d7177b8f7db0b3bb184198934a559dcfa2d9131721c56fab62ffd8437407",
+  "initial_geometry": {
+    "max_overlap_m": 0.0013478031569691407,
+    "deepest_pair": [
+      "floor",
+      "c1/head_collision"
+    ],
+    "tolerance_m": 0.002,
+    "admitted": true
+  },
+  "judge_period_s": 0.002,
+  "steps": 1284,
+  "official_start_s": 0.0,
+  "end_s": 2.567999999999828,
+  "reason": null,
+  "state": "release",
+  "raw": 0,
+  "peak_actuator_fraction": 1.0,
+  "max_external_input": 0.0,
+  "score": {
+    "event": "hrp",
+    "raw": 0,
+    "unit": "reps",
+    "age_column": 27,
+    "scale_column": "M|C",
+    "standard": "general",
+    "points": 0,
+    "meets_minimum": false,
+    "threshold": null,
+    "pdf_page": 2
+  },
+  "trace": [
+    {
+      "t": 0.0,
+      "tick": 0,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        57.179651137620155,
+        57.17965113761973
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        -0.001300037027360348,
+        -0.0012996507282140718,
+        -0.0013005098320612923,
+        -0.0013005098320612923
+      ],
+      "feet_clearance_m": [
+        -0.001149862701105564,
+        -0.001149862701105564
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": true,
+      "hand_offset_from_midline_m": [
+        0.11797407557027365,
+        -0.1179740755702735
+      ],
+      "ground": [
+        "chest",
+        "head_collision",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "body_parts_on_ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 0.10000000000000007,
+      "tick": 50,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        60.018749790698664,
+        60.081741284928086
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.0007899844023076315,
+        0.0031516989744314466,
+        0.001923967069158367,
+        0.0019275246973513571
+      ],
+      "feet_clearance_m": [
+        -0.000310939971367552,
+        -0.0003110917270156416
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12154879839885042,
+        -0.12132064663398685
+      ],
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.20000000000000015,
+      "tick": 100,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        61.153448295915034,
+        61.1279255052478
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.0004985049979805983,
+        0.0036137191850399153,
+        0.0016305847722069083,
+        0.0017562409616543343
+      ],
+      "feet_clearance_m": [
+        -0.0003355747574526613,
+        -0.00032828502716068797
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12322020967297403,
+        -0.12278787340961701
+      ],
+      "ground": [
+        "head_collision",
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.3000000000000002,
+      "tick": 150,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        62.448193837593365,
+        62.558622335525946
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.0038482502834968485,
+        0.011982405817658928,
+        0.005471014828515057,
+        0.007188417125382332
+      ],
+      "feet_clearance_m": [
+        -0.00034828461622292417,
+        -0.00033153131763918875
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12415359066064906,
+        -0.12339633066984247
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.4000000000000003,
+      "tick": 200,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        67.12454466290252,
+        67.55782767958857
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.014371845288592028,
+        0.035211703362249935,
+        0.01937957851280043,
+        0.021162540535948085
+      ],
+      "feet_clearance_m": [
+        -0.0003246212439815682,
+        -0.00030082171154362236
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12686600760290237,
+        -0.1266546693188894
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.5000000000000003,
+      "tick": 250,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        70.9083863195717,
+        72.13435584434393
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.035688713817485465,
+        0.0648285064574993,
+        0.035403301678377845,
+        0.03696489643547449
+      ],
+      "feet_clearance_m": [
+        2.806279363627706e-05,
+        -0.0001306387608380477
+      ],
+      "feet_width_ok": true,
+      "toe_start": false,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12682656986089166,
+        -0.12711156970109083
+      ],
+      "ground": [
+        "left_hand",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.6000000000000004,
+      "tick": 300,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        74.31917186893327,
+        75.49323079533046
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.05148562599545728,
+        0.08575754269674168,
+        0.044408003597677215,
+        0.046725868361321116
+      ],
+      "feet_clearance_m": [
+        -0.00017630709729331978,
+        -3.176719574800313e-05
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12710613842387464,
+        -0.1254775829970297
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.7000000000000005,
+      "tick": 350,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        82.05030507509072,
+        82.67668799871959
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.07797010919435822,
+        0.08860452199304972,
+        0.04560213783583824,
+        0.04896535300331727
+      ],
+      "feet_clearance_m": [
+        -0.00043742202038385414,
+        -0.0004321803687774642
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13121908920697714,
+        -0.1173123937561434
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.8000000000000006,
+      "tick": 400,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        113.2174519438568,
+        112.97336389710672
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.15333262248883991,
+        0.139962238166512,
+        0.07557231089640108,
+        0.0773565326072391
+      ],
+      "feet_clearance_m": [
+        -0.00032770145537567436,
+        -0.0003686589722725342
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.14348057634529826,
+        -0.09570502156229543
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 0.9000000000000007,
+      "tick": 450,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        140.74967005849376,
+        141.4908543931032
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.21102889907129618,
+        0.20691663101665575,
+        0.11770291984846218,
+        0.11364535708850396
+      ],
+      "feet_clearance_m": [
+        -0.00010026516860679735,
+        -0.00015538652271611386
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13487739955454453,
+        -0.10390953593587739
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.0000000000000007,
+      "tick": 500,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        153.75062008180012,
+        153.05308835397636
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.22525342083148786,
+        0.2166504445710667,
+        0.12572435448354416,
+        0.11870667582025952
+      ],
+      "feet_clearance_m": [
+        -8.589784878714618e-05,
+        -7.10104494651212e-05
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1260184098017457,
+        -0.10688909908731421
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.0999999999999897,
+      "tick": 550,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        157.67204108175764,
+        157.28151317716885
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.23611486197547385,
+        0.20704667735920185,
+        0.11722115988933196,
+        0.11181989384689023
+      ],
+      "feet_clearance_m": [
+        -0.00038387123865887135,
+        -0.0003002838588758716
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13528382786508109,
+        -0.09773649676698778
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.1999999999999786,
+      "tick": 600,
+      "phase": "push",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        164.05859086871055,
+        163.78152537175853
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.24983432034075218,
+        0.21968032968052276,
+        0.12326540509984268,
+        0.12052280025676965
+      ],
+      "feet_clearance_m": [
+        -0.0003490589279189285,
+        -0.00022316249858419374
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.14308297655318408,
+        -0.0842450227979502
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.2179999999999767,
+      "tick": 609,
+      "phase": "front_rest",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        165.32913337726802,
+        165.05295537206013
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.25239497086081775,
+        0.2237696938221922,
+        0.12571834198771953,
+        0.12309432007459226
+      ],
+      "feet_clearance_m": [
+        -0.00034336601963112084,
+        -0.00021675831644666493
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.14142587081571617,
+        -0.08380560308208646
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.2279999999999756,
+      "tick": 614,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        165.44425745732332,
+        164.9855092071108
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.25381811912860786,
+        0.22566480093883584,
+        0.12701868087356458,
+        0.12414547661961303
+      ],
+      "feet_clearance_m": [
+        -0.00031958789665510745,
+        -0.0002093445853387152
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.14120534171282273,
+        -0.08304293265342635
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.2999999999999676,
+      "tick": 650,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        159.53543067123763,
+        161.48843180057702
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.25260142836415306,
+        0.22333048286877683,
+        0.12634506997258432,
+        0.12203231385311634
+      ],
+      "feet_clearance_m": [
+        -0.000315717946911466,
+        -0.00030856748551436747
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13574222556391088,
+        -0.0946931788831277
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.3999999999999566,
+      "tick": 700,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        156.85499770609064,
+        155.93991116612784
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.24198882164418584,
+        0.21740008642683917,
+        0.12387506999757092,
+        0.11761516808957306
+      ],
+      "feet_clearance_m": [
+        -0.000386933503928405,
+        -0.0003638126611748421
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13431929632788692,
+        -0.1020922706446509
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.4999999999999456,
+      "tick": 750,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        152.02387499093038,
+        151.61647013309155
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.23275764514900044,
+        0.22594838428347463,
+        0.13011385652334853,
+        0.12456805365642479
+      ],
+      "feet_clearance_m": [
+        -0.00013353786666674486,
+        -0.0003134677150315075
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1341157619110572,
+        -0.10415885599938901
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.5999999999999346,
+      "tick": 800,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        135.08164706483225,
+        133.88494310634934
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.20539062652979842,
+        0.19316073077811807,
+        0.10543385057818544,
+        0.10799104068790666
+      ],
+      "feet_clearance_m": [
+        -0.00019626103165017866,
+        -0.00012382021548056066
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.14072641680448367,
+        -0.10138174766275447
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.6999999999999236,
+      "tick": 850,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        105.76583515359948,
+        104.92101815376502
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.14548959690363217,
+        0.1345986887474851,
+        0.07085900223279573,
+        0.07639796290962067
+      ],
+      "feet_clearance_m": [
+        -0.0003267221184430624,
+        -0.0001527246095442622
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.14502869547300418,
+        -0.10651608612142521
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.7999999999999126,
+      "tick": 900,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        84.67647052032672,
+        85.12247402197237
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.09189462861077043,
+        0.10219466889991163,
+        0.053360837633089894,
+        0.05708403619291931
+      ],
+      "feet_clearance_m": [
+        -0.00045234339319934896,
+        -0.00037105835073192317
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1350911856108719,
+        -0.12545749453677593
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.8999999999999015,
+      "tick": 950,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        82.83927696586413,
+        81.95300312438157
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.08120971527360935,
+        0.10674790343134025,
+        0.0571937210319467,
+        0.05830226831861515
+      ],
+      "feet_clearance_m": [
+        -0.0003236468654675348,
+        -0.0003436751061650714
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13506703197426234,
+        -0.12909337176396882
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 1.9999999999998905,
+      "tick": 1000,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        80.99138140088537,
+        80.27639557935237
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.08053741663785578,
+        0.10193045376850579,
+        0.05838260562593889,
+        0.05878824978632241
+      ],
+      "feet_clearance_m": [
+        -0.0001664547384978149,
+        -4.3005057047268425e-05
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1365434465445918,
+        -0.13212388781687878
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_wrist_yaw_link_collision",
+        "right_foot",
+        "right_hand",
+        "right_wrist_yaw_link_collision"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 2.0999999999998797,
+      "tick": 1050,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        73.83196141215177,
+        73.44561821397865
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.052817543801126174,
+        0.06955238134363748,
+        0.04175626686182893,
+        0.04233287532773728
+      ],
+      "feet_clearance_m": [
+        -0.00021944109448523985,
+        -0.00022475782102281128
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1387194444097116,
+        -0.13748479929947857
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 2.1999999999998687,
+      "tick": 1100,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        66.53945805730625,
+        66.38320352400483
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.01354064582458571,
+        0.01881365706188609,
+        0.01013912827944256,
+        0.011818301354723698
+      ],
+      "feet_clearance_m": [
+        -0.0003628496649823315,
+        -0.0003589283693658102
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1399132103831353,
+        -0.13908829208794896
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": []
+    },
+    {
+      "t": 2.2999999999998577,
+      "tick": 1150,
+      "phase": "lower",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        64.43553766455629,
+        64.35646792781664
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        0.00016160868828598408,
+        0.001505159925574956,
+        -0.00023294404675700507,
+        0.001330358830850311
+      ],
+      "feet_clearance_m": [
+        -5.3169744020739595e-05,
+        -0.00021082854969406428
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.13820811333810534,
+        -0.13814717521373282
+      ],
+      "ground": [
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand"
+      ],
+      "body_parts_on_ground": [
+        "left_thigh"
+      ]
+    },
+    {
+      "t": 2.3299999999998544,
+      "tick": 1165,
+      "phase": "release",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        63.91403198472072,
+        63.8175710412929
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        -1.5277841060558407e-05,
+        -5.976021952557031e-05,
+        -0.00010296748902357319,
+        -0.0002460149522428598
+      ],
+      "feet_clearance_m": [
+        -9.198807212731919e-05,
+        -7.3520566883159e-05
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": true,
+      "hand_offset_from_midline_m": [
+        0.13595230406112513,
+        -0.1365505061874309
+      ],
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "body_parts_on_ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.3999999999998467,
+      "tick": 1200,
+      "phase": "release",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        62.44671016098093,
+        62.58714912493659
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        -2.011432690296855e-05,
+        -2.987643598419132e-05,
+        -6.31653503884149e-05,
+        -6.345716041110741e-05
+      ],
+      "feet_clearance_m": [
+        1.4807481487633112e-06,
+        -1.911193254822141e-06
+      ],
+      "feet_width_ok": true,
+      "toe_start": false,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.1284673633009301,
+        -0.12949026346595321
+      ],
+      "ground": [
+        "chest",
+        "hips",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "body_parts_on_ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.4999999999998357,
+      "tick": 1250,
+      "phase": "release",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        61.024800187247386,
+        61.03200415233505
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        -3.1647923932509036e-05,
+        -2.9359607696247125e-05,
+        -6.323934177878765e-05,
+        -6.565622033751113e-05
+      ],
+      "feet_clearance_m": [
+        -4.127378613674737e-06,
+        -6.445087141121464e-06
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.12064344177769787,
+        -0.12153851185416366
+      ],
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "body_parts_on_ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ]
+    },
+    {
+      "t": 2.567999999999828,
+      "tick": 1284,
+      "phase": "release",
+      "raw": 0,
+      "movement_error": false,
+      "elbow_degrees": [
+        61.180287208833526,
+        60.938511834916014
+      ],
+      "aligned": true,
+      "prone_contact_clearance_m": [
+        -3.4110347275448595e-05,
+        -2.7613696005776567e-05,
+        -6.349096167473488e-05,
+        -6.683184423626016e-05
+      ],
+      "feet_clearance_m": [
+        -1.900367850769802e-05,
+        -4.891806746940008e-06
+      ],
+      "feet_width_ok": true,
+      "toe_start": true,
+      "extended_T": false,
+      "both_hands_contact": true,
+      "flat_hands_inside_shoulders": false,
+      "hand_offset_from_midline_m": [
+        0.11905590151962461,
+        -0.11940984951949987
+      ],
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "body_parts_on_ground": [
+        "chest",
+        "hips",
+        "left_thigh",
+        "right_thigh"
+      ]
+    }
+  ]
+}

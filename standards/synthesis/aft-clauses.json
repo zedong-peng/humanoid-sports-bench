@@ -1,0 +1,122 @@
+{
+  "mdl": {
+    "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf#page=39",
+    "section": "2-46",
+    "quote": "A successful MDL attempt is three continuous repetitions to standard.",
+    "question": "How many continuous legal reps earn the credited load?",
+    "choices": [
+      [
+        "single",
+        "One"
+      ],
+      [
+        "triple",
+        "Three"
+      ],
+      [
+        "double",
+        "Two"
+      ]
+    ]
+  },
+  "hrp": {
+    "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf#page=43",
+    "section": "2-58",
+    "quote": "The Soldier immediately moves his or her hands back on the ground to return to the starting position to complete the repetition.",
+    "question": "After legal pressing, lowering and T extension, which transition completes the count?",
+    "choices": [
+      [
+        "full",
+        "Bring both hands back to the starting position"
+      ],
+      [
+        "lock",
+        "Reach the previous elbow lockout"
+      ],
+      [
+        "arms",
+        "Stop when the arms extend into the T"
+      ]
+    ]
+  },
+  "sdc": {
+    "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf#page=45",
+    "section": "2-68",
+    "quote": "pull the sled backwards until the entire sled crosses the 25-meter line",
+    "question": "When does the outward drag qualify?",
+    "choices": [
+      [
+        "partial",
+        "The leading edge crosses"
+      ],
+      [
+        "handle",
+        "Both handles are gripped"
+      ],
+      [
+        "full",
+        "The trailing edge of the loaded sled crosses"
+      ]
+    ]
+  },
+  "plk": {
+    "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf#page=47",
+    "section": "2-73",
+    "quote": "raises a foot or hand off the floor",
+    "question": "Which plank can continue under otherwise legal form? Shaking with maintained position is permitted.",
+    "choices": [
+      [
+        "shaking",
+        "Only one without shaking"
+      ],
+      [
+        "supported",
+        "Both hands and feet stay in contact with the required support"
+      ],
+      [
+        "legs",
+        "Keep both feet supported regardless of hands"
+      ]
+    ]
+  },
+  "run": {
+    "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf#page=49",
+    "section": "2-78",
+    "quote": "The Soldier may walk or pause but cannot be picked up, pulled, or pushed in any way.",
+    "question": "Which finish can earn a time on the prescribed course?",
+    "choices": [
+      [
+        "record_any",
+        "Any finish"
+      ],
+      [
+        "unaided",
+        "Stay on course and finish unaided, including walking or pauses"
+      ],
+      [
+        "continuous",
+        "Run continuously without walking or pausing"
+      ]
+    ]
+  },
+  "clock": {
+    "source": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf#page=37",
+    "section": "2-34",
+    "quote": "from the first Bend and Reach to the start of the 2-Mile Run",
+    "question": "Which interval is limited to 120 minutes?",
+    "choices": [
+      [
+        "finish",
+        "Preparation to finish"
+      ],
+      [
+        "start",
+        "Preparation to start"
+      ],
+      [
+        "race",
+        "Start to finish"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "mdl",
+  "load_lb": 150,
+  "rules_revision": "aft-2026.2",
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "script_sha256": "5b4a3c1ac651b6ffafcd93ade15ae139a515ee05c8cbed3c5c91851e96812ffd",
+  "initial_center_error_m": 1.3042517180940599e-05,
+  "observed_two_handle_grip_s": 1.0580000000000007,
+  "maximum_bar_center_rise_m": 0.019922708013446727,
+  "raw_lb": null,
+  "attempts": [],
+  "safety_stops": [],
+  "phases": [],
+  "peak_motor_force_fraction": 1.0,
+  "max_external_applied_input": 0.0,
+  "trace": [
+    {
+      "time_s": 0.0,
+      "height_m": 0.226,
+      "both_grips": false,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": false,
+      "safety": "knees_collapsed"
+    },
+    {
+      "time_s": 0.4000000000000003,
+      "height_m": 0.2249729910665372,
+      "both_grips": true,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "knees_collapsed"
+    },
+    {
+      "time_s": 0.8000000000000006,
+      "height_m": 0.2249719307999149,
+      "both_grips": true,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "knees_collapsed"
+    },
+    {
+      "time_s": 1.1999999999999786,
+      "height_m": 0.22497216215778498,
+      "both_grips": true,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "knees_collapsed"
+    },
+    {
+      "time_s": 1.5999999999999346,
+      "height_m": 0.2249901174559009,
+      "both_grips": false,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "knees_collapsed"
+    },
+    {
+      "time_s": 1.9999999999998905,
+      "height_m": 0.2248418156263663,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 2.3999999999998467,
+      "height_m": 0.22497787942342223,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": null
+    },
+    {
+      "time_s": 2.7999999999998026,
+      "height_m": 0.2249778709548948,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": null
+    },
+    {
+      "time_s": 3.1999999999997586,
+      "height_m": 0.22497787942342223,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "knees_collapsed"
+    },
+    {
+      "time_s": 3.5999999999997145,
+      "height_m": 0.22495821143260333,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 3.9999999999996705,
+      "height_m": 0.22497755952150061,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 4.399999999999804,
+      "height_m": 0.22497787942471184,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 4.799999999999938,
+      "height_m": 0.2249761270761451,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 5.200000000000071,
+      "height_m": 0.22497787942342218,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 5.600000000000205,
+      "height_m": 0.2249775102926561,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 6.000000000000338,
+      "height_m": 0.22497787942342193,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 6.400000000000472,
+      "height_m": 0.22497558402630793,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 6.800000000000606,
+      "height_m": 0.22497709251778278,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 7.200000000000739,
+      "height_m": 0.22497787942342223,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 7.600000000000873,
+      "height_m": 0.22497840176364284,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    },
+    {
+      "time_s": 8.000000000001005,
+      "height_m": 0.2249778822396076,
+      "both_grips": false,
+      "setup_geometry": false,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": "lost_balance"
+    }
+  ]
+}

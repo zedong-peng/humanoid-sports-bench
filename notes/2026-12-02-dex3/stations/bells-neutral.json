@@ -1,0 +1,739 @@
+{
+  "evaluation": "unranked_carry_segment_probe",
+  "event": "sdc",
+  "raw_course_s": null,
+  "mass_kg_each": [
+    18.143694800000002,
+    18.143694800000002
+  ],
+  "grip_rotation_deg": 0.0,
+  "initial_handle_center_fit_error_m": 2.5317982363852257e-05,
+  "bilateral_grip_s": 0.5200000000000004,
+  "gripped_upright_and_clear_s": 0.0,
+  "maximum_base_rise_m": [
+    0.032129015151283906,
+    0.038025098270928835
+  ],
+  "max_external_force": 0.0,
+  "max_actuator_fraction": 1.0,
+  "trace": [
+    {
+      "t": 0.0,
+      "rise_m": [
+        0.0,
+        0.0
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": true,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.10000000000000007,
+      "rise_m": [
+        -0.002033268888496169,
+        -0.002032903322027832
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.20000000000000015,
+      "rise_m": [
+        -0.0020331438408442686,
+        -0.0020331718119031986
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.3000000000000002,
+      "rise_m": [
+        -0.0020322640059763923,
+        -0.002032156309178635
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.4000000000000003,
+      "rise_m": [
+        -0.0020325527183615902,
+        -0.0020337415262546184
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.5000000000000003,
+      "rise_m": [
+        -0.0020327897545753732,
+        -0.0020326912087378283
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.6000000000000004,
+      "rise_m": [
+        -0.002029128396529021,
+        -0.0020298583724886526
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.7000000000000005,
+      "rise_m": [
+        -0.001946781834955738,
+        -0.0019380608910849713
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.8000000000000006,
+      "rise_m": [
+        0.002613820827557921,
+        0.0019609472078662227
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 0.9000000000000007,
+      "rise_m": [
+        0.010056374966019419,
+        0.009207907163272733
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.0000000000000007,
+      "rise_m": [
+        0.019502743667868347,
+        0.01852824090887345
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.0999999999999897,
+      "rise_m": [
+        0.02607278432969467,
+        0.0249283529728443
+      ],
+      "bilateral_grasp": true,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.1999999999999786,
+      "rise_m": [
+        0.029649429700853103,
+        0.029175139225496173
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.2999999999999676,
+      "rise_m": [
+        0.03131847522074192,
+        0.03150841530421313
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.3999999999999566,
+      "rise_m": [
+        0.031991701154603445,
+        0.032972108299503415
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.4999999999999456,
+      "rise_m": [
+        0.03211893312146337,
+        0.03451856804332663
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.5999999999999346,
+      "rise_m": [
+        0.03178417151870196,
+        0.03709457231557992
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.6999999999999236,
+      "rise_m": [
+        0.03076639613911728,
+        0.03784367675318929
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.7999999999999126,
+      "rise_m": [
+        0.028380127926479294,
+        0.03754949836488807
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.8999999999999015,
+      "rise_m": [
+        0.02295688893150412,
+        0.037445645022141455
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 1.9999999999998905,
+      "rise_m": [
+        0.01060426293495355,
+        0.03738323669929925
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.0999999999998797,
+      "rise_m": [
+        0.007035167379577642,
+        0.03725541985627061
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.1999999999998687,
+      "rise_m": [
+        0.01793038962578905,
+        0.03717136003397067
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.2999999999998577,
+      "rise_m": [
+        0.01884289930461175,
+        0.03709694190118833
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.3999999999998467,
+      "rise_m": [
+        0.010639091039042528,
+        0.03701018460439258
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.4999999999998357,
+      "rise_m": [
+        0.004484274283634863,
+        0.03693488998232695
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.5999999999998247,
+      "rise_m": [
+        0.015098053176910707,
+        0.036860827881175486
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.6999999999998137,
+      "rise_m": [
+        0.014103324459295895,
+        0.03678096797001874
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.7999999999998026,
+      "rise_m": [
+        0.0015473948435817926,
+        0.03670603572079035
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.8999999999997916,
+      "rise_m": [
+        0.010673679306953333,
+        0.03664222688567698
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 2.9999999999997806,
+      "rise_m": [
+        0.01301331682650677,
+        0.03659169374453531
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.0999999999997696,
+      "rise_m": [
+        0.0028927856333595134,
+        0.036554763306852374
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.1999999999997586,
+      "rise_m": [
+        0.008979503902156363,
+        0.036532783961063485
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.2999999999997476,
+      "rise_m": [
+        0.010904434797082193,
+        0.03652473521486489
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.3999999999997366,
+      "rise_m": [
+        0.00023825635696109876,
+        0.03652650116560467
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.4999999999997256,
+      "rise_m": [
+        0.009406329203643107,
+        0.03653344647663571
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.5999999999997145,
+      "rise_m": [
+        0.008065104412060107,
+        0.03655051367164337
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.6999999999997035,
+      "rise_m": [
+        0.0022898762616094456,
+        0.03657883134193626
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.7999999999996925,
+      "rise_m": [
+        0.009604762098251342,
+        0.03661572708686508
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.8999999999996815,
+      "rise_m": [
+        0.003342892179920202,
+        0.036659319503221516
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 3.9999999999996705,
+      "rise_m": [
+        0.006849666562768763,
+        0.03670860306116753
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.099999999999704,
+      "rise_m": [
+        0.007484072744430668,
+        0.0367631067473834
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.199999999999737,
+      "rise_m": [
+        0.001683381471885612,
+        0.03682180414581379
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.299999999999771,
+      "rise_m": [
+        0.008223418123021665,
+        0.03688276638005185
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.399999999999804,
+      "rise_m": [
+        0.0012993266694019913,
+        0.03694344400295074
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.4999999999998375,
+      "rise_m": [
+        0.006997986471671769,
+        0.037000690504700735
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.599999999999871,
+      "rise_m": [
+        0.004648572603966002,
+        0.03705149338464371
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.699999999999904,
+      "rise_m": [
+        0.00452733027181975,
+        0.03709397016529744
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.799999999999938,
+      "rise_m": [
+        0.006433896027254601,
+        0.03712635415107644
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 4.899999999999971,
+      "rise_m": [
+        0.0015966657258253696,
+        0.03714894300101226
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    },
+    {
+      "t": 5.000000000000004,
+      "rise_m": [
+        0.006873455192387296,
+        0.037164325265210546
+      ],
+      "bilateral_grasp": false,
+      "bells_at_sides": false,
+      "clear": false,
+      "support": [
+        "left_foot",
+        "right_foot"
+      ]
+    }
+  ],
+  "rules_revision": "aft-2026.6-dex3-1",
+  "motor_sha256": "9e54b9cbe7d80ddc28a94db6d5b5639f3f918163145436d87ea4cb1c7192b88c",
+  "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+  "script_sha256": "98ca746dca8a96b16d838ac21e5883e74c2bbcecb62eec97a9076061c4f38369"
+}

@@ -1,0 +1,179 @@
+{
+  "type": "unranked_equipment_fixture",
+  "mujoco": "3.10.0",
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "hex_lanes": {
+    "60": {
+      "moving_kg": 27.442338386,
+      "credited_lb": 60.000000002204615
+    },
+    "80": {
+      "moving_kg": 36.514185786,
+      "credited_lb": 80.00000000220462
+    },
+    "90": {
+      "moving_kg": 41.050109486,
+      "credited_lb": 90.00000000220462
+    },
+    "100": {
+      "moving_kg": 45.586033185999995,
+      "credited_lb": 100.0000000022046
+    },
+    "110": {
+      "moving_kg": 50.121956986,
+      "credited_lb": 110.00000022266688
+    },
+    "120": {
+      "moving_kg": 54.657880586000005,
+      "credited_lb": 120.00000000220463
+    },
+    "130": {
+      "moving_kg": 59.193804386,
+      "credited_lb": 130.00000022266687
+    },
+    "140": {
+      "moving_kg": 63.72972808600001,
+      "credited_lb": 140.0000002226669
+    },
+    "150": {
+      "moving_kg": 68.265651786,
+      "credited_lb": 150.0000002226669
+    },
+    "160": {
+      "moving_kg": 72.801575586,
+      "credited_lb": 160.00000044312912
+    },
+    "170": {
+      "moving_kg": 77.337499186,
+      "credited_lb": 170.00000022266687
+    },
+    "180": {
+      "moving_kg": 81.873422986,
+      "credited_lb": 180.00000044312912
+    },
+    "190": {
+      "moving_kg": 86.40934658600001,
+      "credited_lb": 190.0000002226669
+    },
+    "200": {
+      "moving_kg": 90.945270386,
+      "credited_lb": 200.00000044312915
+    },
+    "210": {
+      "moving_kg": 95.481194086,
+      "credited_lb": 210.00000044312915
+    },
+    "220": {
+      "moving_kg": 100.017117786,
+      "credited_lb": 220.00000044312912
+    },
+    "230": {
+      "moving_kg": 104.55304148600001,
+      "credited_lb": 230.00000044312915
+    },
+    "240": {
+      "moving_kg": 109.08896518600002,
+      "credited_lb": 240.00000044312918
+    },
+    "250": {
+      "moving_kg": 113.62488888600002,
+      "credited_lb": 250.00000044312918
+    },
+    "260": {
+      "moving_kg": 118.16081258599999,
+      "credited_lb": 260.0000004431291
+    },
+    "270": {
+      "moving_kg": 122.69673628600002,
+      "credited_lb": 270.0000004431292
+    },
+    "280": {
+      "moving_kg": 127.232660086,
+      "credited_lb": 280.0000006635914
+    },
+    "290": {
+      "moving_kg": 131.76858378600002,
+      "credited_lb": 290.00000066359144
+    },
+    "300": {
+      "moving_kg": 136.304507586,
+      "credited_lb": 300.00000088405363
+    },
+    "310": {
+      "moving_kg": 140.84043118600002,
+      "credited_lb": 310.00000066359144
+    },
+    "320": {
+      "moving_kg": 145.37635488600003,
+      "credited_lb": 320.00000066359144
+    },
+    "330": {
+      "moving_kg": 149.912278586,
+      "credited_lb": 330.00000066359144
+    },
+    "340": {
+      "moving_kg": 154.448202286,
+      "credited_lb": 340.0000006635914
+    },
+    "350": {
+      "moving_kg": 158.984125986,
+      "credited_lb": 350.00000066359144
+    }
+  },
+  "hex_handle_spacing_m": 0.6349999999999998,
+  "hex_handle_diameter_m": 0.034036,
+  "kettlebells": {
+    "left": {
+      "kg": 18.143694800000002,
+      "height_m": 0.27940000000000004
+    },
+    "right": {
+      "kg": 18.143694800000002,
+      "height_m": 0.27940000000000004
+    }
+  },
+  "sled_assembly_kg": 41.8233133,
+  "sled_mat_dimensions_m": [
+    0.5588,
+    0.4953
+  ],
+  "sled_strap_limit_m": 2.3368,
+  "reset_strap_legs_m": [
+    0.9829750759810748,
+    0.9829750759810753
+  ],
+  "shuttle_m": 25.0,
+  "run_outbound_m": 1609.344,
+  "drag_sweep": [
+    {
+      "assumed_mu": 0.25,
+      "applied_horizontal_force_N": -250.0,
+      "sliding_samples": 172,
+      "loaded_sliding_samples": 89,
+      "signed_travel_m": -0.21490958092585122,
+      "mean_opposing_force_while_sliding_N": 103.04526562297715,
+      "mean_normal_force_while_sliding_N": 412.1810624919086,
+      "tangential_to_normal_impulse_ratio": 0.25
+    },
+    {
+      "assumed_mu": 0.35,
+      "applied_horizontal_force_N": -250.0,
+      "sliding_samples": 171,
+      "loaded_sliding_samples": 89,
+      "signed_travel_m": -0.15509956178733453,
+      "mean_opposing_force_while_sliding_N": 145.26173066192266,
+      "mean_normal_force_while_sliding_N": 415.033516176922,
+      "tangential_to_normal_impulse_ratio": 0.3499999999999999
+    },
+    {
+      "assumed_mu": 0.45,
+      "applied_horizontal_force_N": -250.0,
+      "sliding_samples": 166,
+      "loaded_sliding_samples": 108,
+      "signed_travel_m": -0.09521812567700394,
+      "mean_opposing_force_while_sliding_N": 185.72791226448768,
+      "mean_normal_force_while_sliding_N": 412.7286939210837,
+      "tangential_to_normal_impulse_ratio": 0.4500000000000001
+    }
+  ]
+}

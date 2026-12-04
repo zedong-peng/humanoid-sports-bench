@@ -1,0 +1,376 @@
+{
+  "scorecard": {
+    "evaluation": "instruction",
+    "rules_revision": "nba-2026.4-dex3-1",
+    "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+    "cohort_year": 2026,
+    "returned": false,
+    "equipment_returned": null,
+    "complete": false,
+    "normalized": null,
+    "elapsed_s": 30.00000000001368,
+    "ended": "adapter_withdrew_before_first_station",
+    "arrivals_s": {},
+    "current_stage": "warmup",
+    "stage_state": "warmup",
+    "standing_reach_m": null,
+    "warmup_started_s": null,
+    "warmup_residence_s": 0.0,
+    "warmup_observed_motion_s": 0.0,
+    "closest_to_current_station_m": 2.9126587103203674,
+    "max_displacement_from_entrance_m": 0.08734139674303719,
+    "events": {
+      "standing_vertical_leap": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "in",
+        "attempts": []
+      },
+      "max_vertical_leap": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "in",
+        "attempts": []
+      },
+      "lane_agility_time": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "s",
+        "attempts": []
+      },
+      "three_quarter_sprint": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "s",
+        "attempts": []
+      },
+      "modified_lane_agility_time": {
+        "status": "unreached",
+        "raw": null,
+        "percentile": null,
+        "unit": "s",
+        "attempts": []
+      }
+    },
+    "robot": "unitree-g1-edu-29-dex3-1-v1",
+    "controller": "pd"
+  },
+  "instruction": "Complete the NBA Draft Combine. From the court entrance walk to the yellow warm-up area and warm up dynamically for ten minutes. At the yellow vane rack on the adjacent practice key measure your flat-footed standing reach with both arms up. Do a standing vertical jump without stepping, then a maximum jump with an approach inside the marked fifteen-foot arc. At the left free-throw corner run the lane agility drill around all four cones and reverse, facing the near baseline throughout. Sprint from the baseline to the far free-throw line. At the opposite key straddle the center gate, wait for a red light, touch the lit sideline with a foot, then the other side and run through the middle. Do three shuttle trials. Recover for two minutes between different drills, leave the fixtures in place and return to the entrance.",
+  "seed": 0,
+  "reset_count": 1,
+  "gymnasium_id": "EmbodiedGym-NBADraftCombine-v0",
+  "record_type": "finished_evaluation",
+  "observation_limit_s": null,
+  "controller": {
+    "streams_actually_read": [
+      "joint_pos at reset"
+    ],
+    "weights": "none"
+  },
+  "motor_action_sha256": "8b7c6e7dfcdd1436139842d8ce6aae6d30d7b885a46f825505c407c046f08a2b",
+  "sampled_trajectory": [
+    {
+      "t": 0.02,
+      "pelvis_xyz": [
+        1.4000028790362924,
+        -8.420067030640505,
+        0.7822068426151886
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 1.0,
+      "pelvis_xyz": [
+        1.4000392136070148,
+        -8.357567959751742,
+        0.7801197563701946
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 2.0,
+      "pelvis_xyz": [
+        1.3999376902343117,
+        -8.338697692780086,
+        0.7784862679908866
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 3.0,
+      "pelvis_xyz": [
+        1.4000936044980357,
+        -8.384750228974308,
+        0.7816037630233929
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 4.0,
+      "pelvis_xyz": [
+        1.4000904392135418,
+        -8.378363938338461,
+        0.7813462794824655
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 5.0,
+      "pelvis_xyz": [
+        1.4000489184556304,
+        -8.351080990824087,
+        0.7796135495547327
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 6.0,
+      "pelvis_xyz": [
+        1.4000650012994353,
+        -8.366808911439502,
+        0.7807399026771361
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 7.0,
+      "pelvis_xyz": [
+        1.4000774865953929,
+        -8.377793644657089,
+        0.7813209173551743
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 8.0,
+      "pelvis_xyz": [
+        1.4000613461647864,
+        -8.362885522560273,
+        0.7804904803063228
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 9.0,
+      "pelvis_xyz": [
+        1.400061038463402,
+        -8.362089365277004,
+        0.7804379326995796
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 10.0,
+      "pelvis_xyz": [
+        1.400073029030773,
+        -8.372102735391843,
+        0.7810406164826128
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 11.0,
+      "pelvis_xyz": [
+        1.4000691277459296,
+        -8.368348663222028,
+        0.7808306949608596
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 12.0,
+      "pelvis_xyz": [
+        1.4000638684632885,
+        -8.36344267124476,
+        0.7805273096630576
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 13.0,
+      "pelvis_xyz": [
+        1.4000695791345235,
+        -8.367968146311725,
+        0.7808086047424553
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 14.0,
+      "pelvis_xyz": [
+        1.4000714187059737,
+        -8.369224161581377,
+        0.7808814230902431
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 15.0,
+      "pelvis_xyz": [
+        1.4000678376372564,
+        -8.365750391755263,
+        0.7806741824611432
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 16.0,
+      "pelvis_xyz": [
+        1.4000690471404453,
+        -8.366413631939844,
+        0.7807151431534702
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 17.0,
+      "pelvis_xyz": [
+        1.4000717383667554,
+        -8.368386260172596,
+        0.7808330056014293
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 18.0,
+      "pelvis_xyz": [
+        1.4000706856278156,
+        -8.367115309108433,
+        0.780757595902161
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 19.0,
+      "pelvis_xyz": [
+        1.4000702532155889,
+        -8.366375623732605,
+        0.7807127468677805
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 20.0,
+      "pelvis_xyz": [
+        1.4000719889506719,
+        -8.367515793495677,
+        0.7807816254899335
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 21.0,
+      "pelvis_xyz": [
+        1.4000723887765871,
+        -8.367510392654898,
+        0.7807812583597901
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 22.0,
+      "pelvis_xyz": [
+        1.4000719459390132,
+        -8.36677239310816,
+        0.7807368778023192
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 23.0,
+      "pelvis_xyz": [
+        1.400072723401264,
+        -8.367090190635267,
+        0.780756093982212
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 24.0,
+      "pelvis_xyz": [
+        1.4000735221661895,
+        -8.367434005683641,
+        0.7807766894716431
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 25.0,
+      "pelvis_xyz": [
+        1.4000735140170868,
+        -8.367081251467589,
+        0.7807555179018396
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 26.0,
+      "pelvis_xyz": [
+        1.4000738292600778,
+        -8.36700826166641,
+        0.780751122839114
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 27.0,
+      "pelvis_xyz": [
+        1.4000745250568556,
+        -8.367268396491264,
+        0.7807667587806276
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 28.0,
+      "pelvis_xyz": [
+        1.4000748425513,
+        -8.367205013853487,
+        0.7807629398476497
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 29.0,
+      "pelvis_xyz": [
+        1.4000750679854344,
+        -8.367063125460234,
+        0.7807544014031749
+      ],
+      "stage": "warmup"
+    },
+    {
+      "t": 30.0,
+      "pelvis_xyz": [
+        1.4000755722589924,
+        -8.367164724153076,
+        0.7807605105338622
+      ],
+      "stage": "warmup"
+    }
+  ],
+  "wall_s": 122.16844356432557,
+  "physics": "MuJoCo 3.10.0",
+  "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+  "file_sha256": {
+    "sports_bench/gym/factory_sensors.py": "c5f654fd72626f4a7629d53947f9eed48a18845caf485369495678fa324b237e",
+    "sports_bench/gym/field_session.py": "28bf74a609e71a6d450f2d1ecaaa3f7a1b78d2fa423d37f4364b1cb3829edee6",
+    "sports_bench/gym/field.py": "04751ca9ca787aac253f461880df823f0bb896b09459586da11f196e3405733b",
+    "sports_bench/gym/dex3.py": "1d17b1717b4e57670d578612fb28282fa00e2ee82f812ed0b9bb6ae1166f9413",
+    "tools/evaluate_groot.py": "b6228ae1b1eeffd440ae75e282007a25afde0b0f4a1e8601626ed08051355890",
+    "tools/evaluate_nfl.py": "1d9c2c5567b277a2632bc0e889a24f780ab3993ed3a667576292b08d2f4cdd7f",
+    "sports_bench/gym/nba.py": "8093d4cf0922780dc0120d033edd06415949c9d659711b4d14bb1cc52f3f73f6",
+    "sports_bench/gym/nba_venue.py": "d3a5604c821542ea60d819995af303e1f951bd7ead8b48c437767865b765c95e",
+    "sports_bench/referees/nba.py": "063cb7e6c221583dcebbe90078697ccf2b74f4cd2594ff8b7d04e993dfa9f581",
+    "sports_bench/gym/nfl.py": "1381349b667f886a7e9c61a49b981cb26e3d778309a0022feae71983c268ea16",
+    "sports_bench/gym/nfl_venue.py": "c6432912e2603b1a608cdc95750b75c00a94217f0cf1c6332e732617c4d6de5f",
+    "sports_bench/referees/nfl.py": "5a12df9db7bdae606c24a73d9bdfadde62ad95c2d7fe339c5cc8b02f64003b0a",
+    "sports_bench/referees/fitness.py": "01d3409ab7bd907323b6baa5a87041877366ebc88b672848790570c890ff6638",
+    "standards/tables/nba_combine.csv": "7e4dd1cf694f22c76e182ca5e0194425090469a2811ce549097e179c1fda670e"
+  },
+  "cold_start_withdrawal_s": 30.0
+}

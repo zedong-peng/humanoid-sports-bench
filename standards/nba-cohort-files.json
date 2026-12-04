@@ -1,0 +1,276 @@
+{
+  "release": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_draft_combine",
+  "download_base": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_draft_combine/",
+  "files": [
+    {
+      "name": "draftcombinedrillresults_2001.parquet",
+      "size": 7501,
+      "digest": "sha256:4e5b88d52bbca10472752361f834e43f9dd198377d773d99d125afb2aba9bf1a"
+    },
+    {
+      "name": "draftcombinedrillresults_2002.parquet",
+      "size": 7926,
+      "digest": "sha256:dccb7efeaf28ee806681270b35787eae2d89d30528313a50854a20a028057936"
+    },
+    {
+      "name": "draftcombinedrillresults_2003.parquet",
+      "size": 7979,
+      "digest": "sha256:f36b51c89efcdc69e4a4b4ff8303ff2f870c736a12ca2989157ca44f162591d3"
+    },
+    {
+      "name": "draftcombinedrillresults_2004.parquet",
+      "size": 7908,
+      "digest": "sha256:32bec36be78b8503416395920f86819f1246f40bca8399282bd9cf4e7b89cb10"
+    },
+    {
+      "name": "draftcombinedrillresults_2005.parquet",
+      "size": 7933,
+      "digest": "sha256:7c5eb262dff4def9ea40dee4eaea19eca77097058ea606b154e35f64f81257c9"
+    },
+    {
+      "name": "draftcombinedrillresults_2006.parquet",
+      "size": 7946,
+      "digest": "sha256:87d2f1b85f015b6de8685f5b919fbfad145ee111db610fc75f5a54f282962068"
+    },
+    {
+      "name": "draftcombinedrillresults_2007.parquet",
+      "size": 7793,
+      "digest": "sha256:c803553be48a375cb73a39ce8ebdf085f404bee869d89ad9519f18e4f773efc3"
+    },
+    {
+      "name": "draftcombinedrillresults_2008.parquet",
+      "size": 7848,
+      "digest": "sha256:7b812ace52d3dd895110dbb0e6f32deff8102f1fe93992c5b49803dbad4edcb3"
+    },
+    {
+      "name": "draftcombinedrillresults_2009.parquet",
+      "size": 7885,
+      "digest": "sha256:ba5e1d65b5c66aa12c8427ad33ccff8c5bf90c9e07b0bf24a24d57befef36191"
+    },
+    {
+      "name": "draftcombinedrillresults_2010.parquet",
+      "size": 6799,
+      "digest": "sha256:bb32bfaea6f4504a10cff18aff9c81cd7751d457493f78028c4678ed92e71180"
+    },
+    {
+      "name": "draftcombinedrillresults_2011.parquet",
+      "size": 7083,
+      "digest": "sha256:6135ca4709788da228829135cd876c345537ad7d5a940d5f2ac94a25480564f8"
+    },
+    {
+      "name": "draftcombinedrillresults_2012.parquet",
+      "size": 7077,
+      "digest": "sha256:fa40522056bee0d38f6c83cf65752cdedce6bc19323df696e8aeab2695f19c48"
+    },
+    {
+      "name": "draftcombinedrillresults_2013.parquet",
+      "size": 7303,
+      "digest": "sha256:b342f0fa39740e10dc3fb5e1cfff05cc5468750a37a1f8c9b2a4fc8521c31ac2"
+    },
+    {
+      "name": "draftcombinedrillresults_2014.parquet",
+      "size": 7699,
+      "digest": "sha256:21f8812d8e24e7c4183fae8e98418a82559b2de7d407901e359f85fcecb01ec1"
+    },
+    {
+      "name": "draftcombinedrillresults_2015.parquet",
+      "size": 7427,
+      "digest": "sha256:575aafe82b337dec631d813ab9bb6a217a0697b61b38fed4f2d2e17e07f30e17"
+    },
+    {
+      "name": "draftcombinedrillresults_2016.parquet",
+      "size": 7834,
+      "digest": "sha256:4ff0e941e4205053d5361379fdde9fc003fdfb3aa288fb966a95a95161daa819"
+    },
+    {
+      "name": "draftcombinedrillresults_2017.parquet",
+      "size": 7430,
+      "digest": "sha256:c3df899ee1489e5dc84c3bc4f9f79d99664942d644c1dbc847a891bc1a65f08f"
+    },
+    {
+      "name": "draftcombinedrillresults_2018.parquet",
+      "size": 8075,
+      "digest": "sha256:2c0bc43af30fdb67059c54295d34f113f02c21be9b8a954ba8cd4a4fcfde28b9"
+    },
+    {
+      "name": "draftcombinedrillresults_2019.parquet",
+      "size": 8122,
+      "digest": "sha256:7415e33a0ac110b3f0b31823e056cc453b8c12cd9c5bf1c54d46c4321bdcac07"
+    },
+    {
+      "name": "draftcombinedrillresults_2020.parquet",
+      "size": 8472,
+      "digest": "sha256:9c7aefc36f2eb8158b857cb664308b5229cd3563eff645212992ea1ec1f54b5b"
+    },
+    {
+      "name": "draftcombinedrillresults_2021.parquet",
+      "size": 7087,
+      "digest": "sha256:458b4e361215f6b470ab7c514b2c097d40f2c7c925ae87068b272ce6bdb6d869"
+    },
+    {
+      "name": "draftcombinedrillresults_2022.parquet",
+      "size": 8032,
+      "digest": "sha256:86dec2dabb8c95849d1ea8a4ac9e89aba06c04499ff1ee0c0ada5e584c3178aa"
+    },
+    {
+      "name": "draftcombinedrillresults_2023.parquet",
+      "size": 8193,
+      "digest": "sha256:403091400a655e8dfbe3aba4eb916507edeced0ff63435bf740495626b0e2c6e"
+    },
+    {
+      "name": "draftcombinedrillresults_2024.parquet",
+      "size": 8155,
+      "digest": "sha256:bdb17c5bc14a89716f3a2d9538a60a60f7d636b1f268058684d05de7b61f78cc"
+    },
+    {
+      "name": "draftcombinedrillresults_2025.parquet",
+      "size": 8355,
+      "digest": "sha256:d52e3bf8b212fa25334db1aa525b49d0b99974f8c3034c1e2580c1e1e97ef57a"
+    },
+    {
+      "name": "draftcombinedrillresults_2026.parquet",
+      "size": 8287,
+      "digest": "sha256:19360479a0669a0addfee487ade3b44edfeb4a1ed45209197fcc4cd7e8f1f704"
+    },
+    {
+      "name": "draftcombinedrillresults_2027.parquet",
+      "size": 8373,
+      "digest": "sha256:bc22499287abc6b909ca8f36baa0076b5f405e1b3d315050119fdc2bf5348ceb"
+    },
+    {
+      "name": "draftcombinestats_2001.parquet",
+      "size": 12380,
+      "digest": "sha256:4716fe04c056efb48140b25977059d59732ef4e9a09273f0d273d826c185f646"
+    },
+    {
+      "name": "draftcombinestats_2002.parquet",
+      "size": 13159,
+      "digest": "sha256:56b03757a49df9a50f4832845f46be325712f34e676373cd0fee277e418c8110"
+    },
+    {
+      "name": "draftcombinestats_2003.parquet",
+      "size": 12912,
+      "digest": "sha256:017fc80b5298624985ac579407ac4e49ffb1525842b2ed1a3e697ba87e8e4c32"
+    },
+    {
+      "name": "draftcombinestats_2004.parquet",
+      "size": 13125,
+      "digest": "sha256:f1ff775bc303780110b8768346ed9ad429312467e37e91c4247e5bd1750cc2f1"
+    },
+    {
+      "name": "draftcombinestats_2005.parquet",
+      "size": 13692,
+      "digest": "sha256:a145c7da68e119134697967ca74f11f53d449168e4c7fb94dc04406a66b71073"
+    },
+    {
+      "name": "draftcombinestats_2006.parquet",
+      "size": 13672,
+      "digest": "sha256:5308952fb1d2b4825cd1d4881230846dbb0a719ced885c9e23a6fe355241d179"
+    },
+    {
+      "name": "draftcombinestats_2007.parquet",
+      "size": 13539,
+      "digest": "sha256:59cfbbcc055968d934b4ab248f9a97c78227a3e4d7c8dad2ac60519eb2f9f90d"
+    },
+    {
+      "name": "draftcombinestats_2008.parquet",
+      "size": 13535,
+      "digest": "sha256:01b0e7e6294160bc4875f82eb699713ceb13c5c93d62ce40d792fdc96ad63d5e"
+    },
+    {
+      "name": "draftcombinestats_2009.parquet",
+      "size": 13711,
+      "digest": "sha256:95d46e26beb31c020d6156757fc0affeff353e5434d36b309a3bdff0808df86f"
+    },
+    {
+      "name": "draftcombinestats_2010.parquet",
+      "size": 12135,
+      "digest": "sha256:43ae79923944769db947fedbe516e337f7382f78ef1cdc887c89f13cc5252549"
+    },
+    {
+      "name": "draftcombinestats_2011.parquet",
+      "size": 12984,
+      "digest": "sha256:81be078c0ae8eb54afd59365e7e4740fe1ea282674b101bc98546572e15be50d"
+    },
+    {
+      "name": "draftcombinestats_2012.parquet",
+      "size": 12999,
+      "digest": "sha256:a4e184e7bfa638b7bfa95a24a685e688cb18f00cf238c926a91de21b3a4a7341"
+    },
+    {
+      "name": "draftcombinestats_2013.parquet",
+      "size": 13433,
+      "digest": "sha256:92fece901a562667a695bc688a24ba820c41ea5d0f35f6841b1719f09ad40f6e"
+    },
+    {
+      "name": "draftcombinestats_2014.parquet",
+      "size": 20219,
+      "digest": "sha256:a83f3ad2c18a0e10a4d2aec9389227bf4eef125f6e10a51c9f8a9be65b5aa7d3"
+    },
+    {
+      "name": "draftcombinestats_2015.parquet",
+      "size": 22441,
+      "digest": "sha256:76ad1d92634fc57d0ceb604eeaa025476ac9da7269254a96887a81c69c6705b6"
+    },
+    {
+      "name": "draftcombinestats_2016.parquet",
+      "size": 22690,
+      "digest": "sha256:a79138e5e5ac11b6b8baf066f56279552f164581e87ee8c389b4d7d3a57906e7"
+    },
+    {
+      "name": "draftcombinestats_2017.parquet",
+      "size": 22476,
+      "digest": "sha256:96832b50ceddca7f409d4c6a37d44e1f0d928c3ce6469cba241e5f6253adb2d5"
+    },
+    {
+      "name": "draftcombinestats_2018.parquet",
+      "size": 23790,
+      "digest": "sha256:5c708e0bf94832c289435347ece08dc75c13ff12eb2930d6a0b2a6e7b8b861cf"
+    },
+    {
+      "name": "draftcombinestats_2019.parquet",
+      "size": 23829,
+      "digest": "sha256:bc873df51beb425dced6dd0722632ebc627a5c60d0be7d81693b886a62efdfb6"
+    },
+    {
+      "name": "draftcombinestats_2020.parquet",
+      "size": 24599,
+      "digest": "sha256:c38a1940410d387b143a0979b4cfba346d6857dc8653ca1cd37f215238e6107a"
+    },
+    {
+      "name": "draftcombinestats_2021.parquet",
+      "size": 19307,
+      "digest": "sha256:6f137f035bfcdea411e31ca1425f1458e21b09ada64b093c97395ed1d610ef16"
+    },
+    {
+      "name": "draftcombinestats_2022.parquet",
+      "size": 21477,
+      "digest": "sha256:c662c8572408febba372d2246a3752c59646ec8a32dee752a18d7d19f10ed110"
+    },
+    {
+      "name": "draftcombinestats_2023.parquet",
+      "size": 21728,
+      "digest": "sha256:bddb24b4add34d4534424944c3655b111b7b2d97e3e97dd2cc5410f7c4148968"
+    },
+    {
+      "name": "draftcombinestats_2024.parquet",
+      "size": 20835,
+      "digest": "sha256:931f5b8f71411f0861fb366c0106c9cc4d42564bf942bb7b2101d34dd59fa193"
+    },
+    {
+      "name": "draftcombinestats_2025.parquet",
+      "size": 21273,
+      "digest": "sha256:13709b6466871997f1a1785e5b8f987d357d649d029d2eb43a6d0754781f42f5"
+    },
+    {
+      "name": "draftcombinestats_2026.parquet",
+      "size": 21104,
+      "digest": "sha256:1fb28910dd5a3003bd42361303e958a545514b4cf5bd938c8e6671af8a1279bb"
+    },
+    {
+      "name": "draftcombinestats_2027.parquet",
+      "size": 21200,
+      "digest": "sha256:aef12e3b1d119def0485a59b3225107488418956c1f68f590c8018e2850d1d78"
+    }
+  ]
+}

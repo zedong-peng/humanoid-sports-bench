@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-04",
+  "benchmark_version": "1.0.0",
+  "installation": "Non-editable wheel built with uv and installed into an isolated Python 3.11 venv; executed outside the source checkout.",
+  "wheel": {
+    "filename": "humanoid_sports_bench-1.0.0-py3-none-any.whl",
+    "sha256": "bbe2c7ebae73c7d508bb04401313bcddc6efa4dfaf7a699a9a1225730c87ec47",
+    "bytes": 16706140,
+    "entries": 140,
+    "packaged_csv_tables": [
+      "sports_bench/data/aft_scores.csv",
+      "sports_bench/data/nba_combine.csv",
+      "sports_bench/data/nfl_combine.csv",
+      "sports_bench/data/usmc_pft.csv"
+    ],
+    "packaged_licenses": [
+      "sports_bench/licenses/Embodied-First-Exam.txt",
+      "sports_bench/licenses/ProtoMotions.txt",
+      "sports_bench/licenses/Unitree-Dex3.txt",
+      "sports_bench/licenses/Unitree-G1.txt"
+    ]
+  },
+  "versions": {
+    "python": "3.11.18",
+    "mujoco": "3.10.0",
+    "gymnasium": "1.2.2",
+    "pettingzoo": "1.25.0",
+    "numpy": "1.26.4"
+  },
+  "unittests_passed": 99,
+  "registered_gymnasium_envs": {
+    "EmbodiedGym-NFLCombine-v0": {
+      "action_dim": 43,
+      "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+      "terminated": false,
+      "truncated": false,
+      "rules_revision": "nfl-2026.9-dex3-1",
+      "event_count": 6
+    },
+    "EmbodiedGym-ArmyAFT-v0": {
+      "action_dim": 43,
+      "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+      "terminated": false,
+      "truncated": false,
+      "rules_revision": "aft-2026.7-dex3-1",
+      "event_count": 5
+    },
+    "EmbodiedGym-NBADraftCombine-v0": {
+      "action_dim": 43,
+      "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+      "terminated": false,
+      "truncated": false,
+      "rules_revision": "nba-2026.4-dex3-1",
+      "event_count": 5
+    },
+    "EmbodiedGym-MarinePFT-v0": {
+      "action_dim": 43,
+      "scene_sha256": null,
+      "terminated": false,
+      "truncated": false,
+      "rules_revision": null,
+      "event_count": 3
+    },
+    "EmbodiedGym-StrengthStation-v0": {
+      "action_dim": 43,
+      "scene_sha256": null,
+      "terminated": false,
+      "truncated": false
+    },
+    "EmbodiedGym-PickupReturn-v0": {
+      "action_dim": 43,
+      "scene_sha256": null,
+      "terminated": false,
+      "truncated": false
+    },
+    "EmbodiedGym-v0": {
+      "action_dim": 43,
+      "scene_sha256": null,
+      "terminated": false,
+      "truncated": false
+    }
+  },
+  "sports_park_parallel_env": {
+    "agents": [
+      "athlete_1",
+      "athlete_2"
+    ],
+    "action_dim": 31
+  },
+  "packaged_table_lookups": {
+    "nfl_vertical_36in_pct": 75.1369,
+    "nba_2026_sprint_3p06s_pct": 98.5915,
+    "aft_plank_210s_pts": 100,
+    "pft_plank_225s_pts": 100
+  }
+}

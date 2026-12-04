@@ -1,0 +1,211 @@
+{
+  "evaluation": "supplementary_entrance_grasp",
+  "controller": "openpi pi05_base + HOMIE stand",
+  "instruction": "Walk from the gym entrance to the dumbbell rack. Take the 2.5 kg dumbbell from the left slot, lift it at least ten centimetres, hold it for one second and return it to the same slot.",
+  "actual_inputs": {
+    "worker": {
+      "model": "pi05_base",
+      "config": "pi05_aloha",
+      "source": "215abfb217dbac7d5f1273282331b9b1866c0479",
+      "jax": "0.5.3",
+      "backend": "cpu",
+      "weights_manifest_sha256": "5f79cd7222cffe9aa0d84eea8f3b85796ff0ea3e7d18de0b699a09c632ec6fba"
+    },
+    "worker_source_sha256": "956a8beb693c54a5dfd51beaf01c82d678d3702684b5664cd1b04f98dca2f446",
+    "homie": {
+      "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+    },
+    "streams_actually_read": [
+      "instruction",
+      "head RGB",
+      "joint positions and speeds",
+      "pelvis gyroscope",
+      "pelvis accelerometer via gravity filter"
+    ],
+    "chunks": [
+      {
+        "rgb_sha256": "bb40b2cdf3c2b8f690f821c12981f998987897a4798c71797fe0f65a6c0d85d8",
+        "capture_s": 0.0,
+        "action_chunk_sha256": "33941762d88c27a5842afb88a1171e16f6dcbd994f49937580e843d6178b661c"
+      },
+      {
+        "rgb_sha256": "331c247df08dfb6529114922fd87c362ae1a8386f5152290fc3107cd848994ee",
+        "capture_s": 1.0000000000000007,
+        "action_chunk_sha256": "df8f6a6b3417430c700abf6e5b84e9be41f975aee9e666ddca7e0dd9ec2445d7"
+      },
+      {
+        "rgb_sha256": "70244f2f6e79b73513887335adc30a97a15baaf34eb69a49e5f9faf65256d2ea",
+        "capture_s": 1.9999999999998905,
+        "action_chunk_sha256": "51d8ef5bc070e3641a00e3837aa40a1be27718f6f6f59ac94f3265f01fbcc16d"
+      },
+      {
+        "rgb_sha256": "76616444244c22fe6cd817fcb38c41d2ad4fc1042c4daead272465020af63632",
+        "capture_s": 2.9999999999997806,
+        "action_chunk_sha256": "403199c43f23c9bb8c20802f56190ac05cca60ee0242fbc3426a23d9f7e572f5"
+      },
+      {
+        "rgb_sha256": "0ab693c5036ce7ef361a86a6c2fb84ca58ec59b538826b8932ce60758f6273f5",
+        "capture_s": 3.9999999999996705,
+        "action_chunk_sha256": "ea9c65e4a7c33866fb9cdc7e6dffae27a4bebe482c5701462a21f8014c163256"
+      },
+      {
+        "rgb_sha256": "7c88972dd78c435fb5c17e34fb5c5a345b4778230dcd58c6f38db8c2d7eacb45",
+        "capture_s": 5.000000000000004,
+        "action_chunk_sha256": "6cca3618019609247f15dc7289f728f208aa404ee49f82853093b98012da4b43"
+      },
+      {
+        "rgb_sha256": "0dd3e6485a37294336463246382a08e17e6a5468e7092c068a0c79c544dfff46",
+        "capture_s": 6.000000000000338,
+        "action_chunk_sha256": "84d91f364f82588f17c8b3dcc5c1a63b3f10caa8262c4563f253daeef697b1ba"
+      },
+      {
+        "rgb_sha256": "14f2f960f8df7984b82fbca1f89349b2930b07fde8b6c4187d16b9176fe98061",
+        "capture_s": 7.000000000000672,
+        "action_chunk_sha256": "bab35782fd78e563f008bee043fcfe62eb1416f25555b7ac9c40a2665823f444"
+      },
+      {
+        "rgb_sha256": "26984d7cde7c776279236e0d97e639bb6ef7367fcb13e713920d8becb7fcd7b1",
+        "capture_s": 8.000000000001005,
+        "action_chunk_sha256": "854baef6a5e557e270f18393706bba3542d5c645ac37a30bf1f310020389a39c"
+      },
+      {
+        "rgb_sha256": "a1f2d9b0e9f1c5d826e7719ce235fe7ae98dcd7000a82e060e6f01e7f156e8c3",
+        "capture_s": 9.000000000000451,
+        "action_chunk_sha256": "07374be85d39468601bc9dc3e571507781d08ada9e7c4de7d6449b0495f81e57"
+      },
+      {
+        "rgb_sha256": "e26a5149ccf14c2a12a9ea99b4a3917b06be694a966c8635f36357ad58b015d2",
+        "capture_s": 9.999999999999897,
+        "action_chunk_sha256": "85912192303c93b0c0eb8ef1b41045df5204d6caec2ed92fa0af2d991ddce33a"
+      },
+      {
+        "rgb_sha256": "813be4c3399f931d644be3e889807c7ccfb1ce3a4dc68cdcaec76f436564dd8d",
+        "capture_s": 10.999999999999343,
+        "action_chunk_sha256": "7e8f5a53a7eae954c39a1981c807bfba5fcedd217cd748d78681114e16291f0b"
+      },
+      {
+        "rgb_sha256": "dcb1c988baaed4aebfabc3b5ca1fdef3c98e8c316e2af6a608491f17dcdc1d5a",
+        "capture_s": 11.999999999998789,
+        "action_chunk_sha256": "05f96249013299d7901588b53330e5cf35f54381408ba5c49b094ea5566158e2"
+      },
+      {
+        "rgb_sha256": "33a95c77cde9fe51d850f809e3ea099f05c1730ed97d35c28542dd20a750ec80",
+        "capture_s": 12.999999999998234,
+        "action_chunk_sha256": "0b40f3f6c32d63b7c52aa19b731c28b2c481ed150de24ecfde48d3eabb1cfe85"
+      },
+      {
+        "rgb_sha256": "f777f429f5e3d0fef3fd5211f3b462601f24a134247e7e6358f21c0af446862f",
+        "capture_s": 13.99999999999768,
+        "action_chunk_sha256": "e27f9ae6f886216b897114438437d5f4f48e62002fc9d29b88fd0a0d97f42c0e"
+      },
+      {
+        "rgb_sha256": "227b6cd073513c83bd87343effced7311c08dd0baeee61e91be30cbea314b82f",
+        "capture_s": 14.999999999997126,
+        "action_chunk_sha256": "3f0fb7389bfc44ac8d59349f33db64926847182637b35541d5f7bb4d380f851f"
+      },
+      {
+        "rgb_sha256": "841f25e4cadfabcda669a81544f7befcc83bdc7614d924c3809f7008c02063c3",
+        "capture_s": 15.999999999996572,
+        "action_chunk_sha256": "c8f402c6e6dca87ee0951a2d4a1a255266ff96a3a5a68a19843d0cea2379c372"
+      },
+      {
+        "rgb_sha256": "ffd5cca1e5ccf998cb97fe1c9a314e06f808c067aab7a58ae991d5f9fbca1f6b",
+        "capture_s": 16.999999999997794,
+        "action_chunk_sha256": "dcc94563cf7bcd67866619d5303b7f73b1ea4102045601cb865eca13eae86baa"
+      },
+      {
+        "rgb_sha256": "6e6a218279b0bac65aea5b5e3cec3fd445737b435fa6fcee81f88056f3c7ab7e",
+        "capture_s": 17.999999999999016,
+        "action_chunk_sha256": "295c4ff0c7b1313308fde8eecbda9dfcbe6d5793e2ffab88237247d65eb4f269"
+      },
+      {
+        "rgb_sha256": "f76c58fdae90efdf492c9bd0afb9bf02fd7fc8072e5580c4283f7d26b4f80040",
+        "capture_s": 19.000000000000238,
+        "action_chunk_sha256": "35414e244dab6a24331e1bed1ad739f1e60785fd919b522d1d7ca60e8e9bf6d9"
+      },
+      {
+        "rgb_sha256": "d828bfc39a8e65f86b50da0995598f88ce5be16b423ac6870ad7db9bce43a9cc",
+        "capture_s": 20.00000000000146,
+        "action_chunk_sha256": "ac3c4a90b2ca23c5d6b65f4ea1a985c5484301b1c7a488bbfdc0c53d7d348e9f"
+      },
+      {
+        "rgb_sha256": "81d2475d2b318da3350f685bb18bf6767041004d76700affdcd06bca7ec699de",
+        "capture_s": 21.000000000002682,
+        "action_chunk_sha256": "fbbd04a0bcf1e6c152af506401c7262b0bcf109fab4a06c3ca75aedfa998d6d2"
+      },
+      {
+        "rgb_sha256": "a4f7d18d5d6acea2c9290e5dd9ea918876a1a6780a78d88fe2c926a8eada4c0d",
+        "capture_s": 22.000000000003904,
+        "action_chunk_sha256": "b3d3ee047d8636ccad6636a77a86e8fdc7062f6b81c23ac31401ce6f29abacbf"
+      },
+      {
+        "rgb_sha256": "3fb1247d5513e39a63fbf6be4d5ab0a57c9f05c649def4393b0737bb11f601bf",
+        "capture_s": 23.000000000005127,
+        "action_chunk_sha256": "b99f8ebfedd44a5ae244d2218ed44c197c8f6d48700c4186b4f6dfe74a32eb05"
+      },
+      {
+        "rgb_sha256": "81b9dc12316e48459876c52f5ecfd5f165eb8d9bd4b70d839b607f9ae4697b15",
+        "capture_s": 24.00000000000635,
+        "action_chunk_sha256": "b75bd09750a58cf926fcce7f51ce071d137f8f833f49b769e67afa305e08c30b"
+      },
+      {
+        "rgb_sha256": "eb91418a52f2c0b1b9b3ec219b3f800fe8815b4e79c135aebb16dd9e50d22222",
+        "capture_s": 25.00000000000757,
+        "action_chunk_sha256": "2537582b3faf2036784607f3236dfc009b8b0c4b081bc6a0dc55058df127bb61"
+      },
+      {
+        "rgb_sha256": "e6edc4ade29523dd94f142eb63f978283c9c4a1e2172ec4136136852114d08b1",
+        "capture_s": 26.000000000008793,
+        "action_chunk_sha256": "821f16b1808554596ce03401e77875d6f97d1d39498413522a9c704bacd175a6"
+      },
+      {
+        "rgb_sha256": "aaccd77d8e1292d2026216b82395bd881e0218e40d259bb4b36ed2a9d701c540",
+        "capture_s": 27.000000000010015,
+        "action_chunk_sha256": "f1ff47e396845f5480df8df83f1254d3c3ea350279599e052fabd95f1da2fc47"
+      },
+      {
+        "rgb_sha256": "6685df57483e9575004ef98f3e018287d65af8488d789f96ab111ba9b227d124",
+        "capture_s": 28.000000000011237,
+        "action_chunk_sha256": "50d5215967fb5846c22face431d25dfcdf98e0a676b55fcae5319a97b39b1ae4"
+      },
+      {
+        "rgb_sha256": "a8fc73e0376d0197c10571df0df79891c761e5385f510c7996f7e5299e63a419",
+        "capture_s": 29.00000000001246,
+        "action_chunk_sha256": "f522f083ca072caa481518748a6af348c54792344fe36c9af226575797063f02"
+      }
+    ]
+  },
+  "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+  "scene_sha256": "672d19832ca70a0dad34448a9186f245d3608dc891295afffa3ebf144295f9ad",
+  "end_effector": "unitree-g1-edu-29-dex3-1-v1",
+  "mujoco_version": "3.10.0",
+  "file_sha256": {
+    "tools/evaluate_pi05_pickup.py": "8c3099bf286afddd5fa92498c5657c16092780634d33ffad52b87aff18d154ca",
+    "tools/evaluate_nfl.py": "1d9c2c5567b277a2632bc0e889a24f780ab3993ed3a667576292b08d2f4cdd7f",
+    "tools/evaluate_groot.py": "b6228ae1b1eeffd440ae75e282007a25afde0b0f4a1e8601626ed08051355890",
+    "sports_bench/gym/pickup.py": "f8a005361377df5f51205ba85c63e9f4b2c0d44653b2e8c786aa33620d375c7d",
+    "sports_bench/gym/env.py": "36db72464497fe95fc14528f07a8b5eb8c3a08e95248281b436f70f83adad2ab",
+    "sports_bench/gym/dex3.py": "1d17b1717b4e57670d578612fb28282fa00e2ee82f812ed0b9bb6ae1166f9413",
+    "sports_bench/gym/factory_sensors.py": "c5f654fd72626f4a7629d53947f9eed48a18845caf485369495678fa324b237e"
+  },
+  "seed": 0,
+  "reset_count": 1,
+  "control_steps": 1500,
+  "duration_s": 30.00000000001368,
+  "end": "timeout",
+  "final_phase": "approach",
+  "success": 0,
+  "nearest_jaw_center_to_handle_center_m": 6.9468690297501245,
+  "opposed_grip_steps": 0,
+  "peak_upward_jaw_force_N": 0.0,
+  "contact_geometry": "Two native palms and fourteen finger links. A grip requires two distinct digits or a palm and one digit on the same hand.",
+  "pelvis_displacement_m": 0.05188673681671832,
+  "wall_s": 3024.8829034119844,
+  "replay": {
+    "file": "pi05-e0ecc5af9658.npz",
+    "sha256": "e0ecc5af96583d0ce4dbdcb37e33b1acee96555ba7303d4f5c04c7d0cc633aaf",
+    "control_hz": 50,
+    "end_qpos_sha256": "a050524c16902702223892ee8788a95c3df0304d9894d1c7bc8dfd596f266872"
+  }
+}

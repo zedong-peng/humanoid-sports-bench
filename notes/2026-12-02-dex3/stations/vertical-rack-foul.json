@@ -1,0 +1,82 @@
+{
+  "evaluation": "unranked_station_witness",
+  "task": "vertical",
+  "rules_revision": "nfl-2026.9-dex3-1",
+  "mujoco": "3.10.0",
+  "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+  "script_sha256": "2bf4c7ef534f5745619bc836d08e4a9acaee8d2ee656b28f82be86b0493a09ae",
+  "state": "dnf",
+  "reason": "fixture_support",
+  "raw_in": null,
+  "starting_root": [
+    -0.08,
+    1.7799999999999998,
+    0.7915051068684191,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "standing_reach_m": [
+    1.6909846212991788,
+    null
+  ],
+  "highest_touched_vane_m": [
+    null,
+    null
+  ],
+  "disallowed_fixture_contacts": [],
+  "rack_positive_vertical_impulse_Ns": 0.00765257423833491,
+  "peak_rack_upward_force_N": 3.826287119167455,
+  "max_external_generalized_force": 0.0,
+  "max_applied_body_wrench": 0.0,
+  "max_fraction_of_actuator_force_limit": 1.0,
+  "duration_s": 0.8800000000000007,
+  "events": [
+    {
+      "time_s": 0.004,
+      "state": "set",
+      "grounded": [
+        true,
+        true
+      ],
+      "sole_clearance_m": [
+        -3.6677371479343984e-05,
+        -3.7463219043736136e-05
+      ],
+      "left_fingertip_m": 1.6909846212991788,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.5420000000000004,
+      "state": "airborne",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.008287960891697855,
+        0.00679762289024799
+      ],
+      "left_fingertip_m": 1.6018055058395069,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    },
+    {
+      "time_s": 0.8800000000000007,
+      "state": "dnf",
+      "grounded": [
+        false,
+        false
+      ],
+      "sole_clearance_m": [
+        0.3590035040420806,
+        0.3337884296587158
+      ],
+      "left_fingertip_m": 1.9055757610057251,
+      "left_vane_contact_m": null,
+      "other_floor_support": false
+    }
+  ]
+}

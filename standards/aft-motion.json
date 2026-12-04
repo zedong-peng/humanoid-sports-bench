@@ -1,0 +1,42 @@
+{
+  "purpose": "Human examples for referee review. The contemporary AFT text governs verdicts.",
+  "official_field_test_index": "https://www.army.mil/aft/",
+  "verified": "2026-12-02",
+  "publisher": "U.S. Army Holistic Health and Fitness",
+  "verification": "Matched each Field Test link to its named AFT event on the Army site and confirmed provider and title with YouTube oEmbed.",
+  "edition_note": "Historical event numbers and ACFT video titles are preserved as published. The current suite uses the five-event order in the March 2026 manual.",
+  "contemporary_footage": {
+    "url": "https://www.dvidshub.net/video/996766/1st-mission-support-command-conduct-army-fitness-test",
+    "producer": "U.S. Army Reserve, Sgt. Justin Williams-Ramos",
+    "recording_date": "2026-02-20",
+    "location": "Maxie Williams Track, Fort Buchanan",
+    "scope": "Edited AFT coverage. No official individual scorecard or continuous measured two-mile trajectory accompanies the video."
+  },
+  "events": {
+    "mdl": {
+      "film": "https://www.youtube.com/watch?v=rTBrj1CuT8w",
+      "title": "ACFT Event 1 - 3 Repetition Maximum Deadlift",
+      "source_sections": "2-41–2-52"
+    },
+    "hrp": {
+      "film": "https://www.youtube.com/watch?v=9mO6ygDS7y4",
+      "title": "ACFT Event 3 -  Hand Release Pushup",
+      "source_sections": "2-53–2-64"
+    },
+    "sdc": {
+      "film": "https://www.youtube.com/watch?v=Mv2T2bpbJpw",
+      "title": "ACFT Event 4  Sprint Drag Carry",
+      "source_sections": "2-65–2-70"
+    },
+    "plk": {
+      "film": "https://www.youtube.com/watch?v=XuprZeJa7G0",
+      "title": "ACFT Event 5 - Plank",
+      "source_sections": "2-71–2-74"
+    },
+    "run": {
+      "film": "https://www.youtube.com/watch?v=NRvQA5UXNMk",
+      "title": "AFT Event 6 - 2 Mile Run",
+      "source_sections": "2-75–2-79"
+    }
+  }
+}

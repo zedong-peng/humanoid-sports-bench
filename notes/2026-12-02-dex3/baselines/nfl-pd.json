@@ -1,0 +1,374 @@
+{
+  "scorecard": {
+    "evaluation": "instruction",
+    "rules_revision": "nfl-2026.9-dex3-1",
+    "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+    "returned": false,
+    "bar_returned_on_both_hooks": null,
+    "complete": false,
+    "normalized": null,
+    "elapsed_s": 30.00000000001368,
+    "ended": "adapter_withdrew_before_first_station",
+    "arrivals_s": {},
+    "events": {
+      "vertical": {
+        "status": "unreached",
+        "raw": null,
+        "unit": "in",
+        "percentile": null,
+        "attempts": []
+      },
+      "broad_jump": {
+        "status": "unreached",
+        "raw": null,
+        "unit": "in",
+        "percentile": null,
+        "attempts": []
+      },
+      "forty": {
+        "status": "unreached",
+        "raw": null,
+        "unit": "s",
+        "percentile": null,
+        "attempts": []
+      },
+      "cone": {
+        "status": "unreached",
+        "raw": null,
+        "unit": "s",
+        "percentile": null,
+        "attempts": []
+      },
+      "shuttle": {
+        "status": "unreached",
+        "raw": null,
+        "unit": "s",
+        "percentile": null,
+        "attempts": []
+      },
+      "bench": {
+        "status": "unreached",
+        "raw": null,
+        "unit": "reps",
+        "percentile": null,
+        "attempts": []
+      }
+    },
+    "current_stage": "vertical",
+    "closest_to_current_station_m": 3.1126587101200758,
+    "max_displacement_from_entrance_m": 0.08734139674304875,
+    "robot": "unitree-g1-edu-29-dex3-1-v1",
+    "controller": "pd"
+  },
+  "instruction": "Complete the NFL Combine from the entrance: measure your standing reach and vertical jump at the yellow vanes, do a standing broad jump at the orange line, run the white 40-yard lane, complete the orange three-cone L drill and blue 5-10-5 shuttle, then bench the 225-pound bar for repetitions on the second day, rack it and return to the entrance.",
+  "seed": 0,
+  "reset_count": 1,
+  "gymnasium_id": "EmbodiedGym-NFLCombine-v0",
+  "record_type": "finished_evaluation",
+  "observation_limit_s": null,
+  "controller": {
+    "streams_actually_read": [
+      "joint_pos at reset"
+    ],
+    "weights": "none"
+  },
+  "motor_action_sha256": "8b7c6e7dfcdd1436139842d8ce6aae6d30d7b885a46f825505c407c046f08a2b",
+  "sampled_trajectory": [
+    {
+      "t": 0.02,
+      "pelvis_xyz": [
+        2.879036292467346e-06,
+        -1.800067030640505,
+        0.7822068426151886
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 1.0,
+      "pelvis_xyz": [
+        3.921360701322316e-05,
+        -1.7375679597517395,
+        0.7801197563701945
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 2.0,
+      "pelvis_xyz": [
+        -6.230976568975386e-05,
+        -1.7186976927800761,
+        0.7784862679908864
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 3.0,
+      "pelvis_xyz": [
+        9.36044980346869e-05,
+        -1.7647502289742878,
+        0.7816037630233935
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 4.0,
+      "pelvis_xyz": [
+        9.043921354296262e-05,
+        -1.758363938338463,
+        0.7813462794824653
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 5.0,
+      "pelvis_xyz": [
+        4.891845563148305e-05,
+        -1.7310809908240674,
+        0.7796135495547333
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 6.0,
+      "pelvis_xyz": [
+        6.500129943618618e-05,
+        -1.746808911439482,
+        0.7807399026771363
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 7.0,
+      "pelvis_xyz": [
+        7.748659539050965e-05,
+        -1.7577936446570706,
+        0.7813209173551741
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 8.0,
+      "pelvis_xyz": [
+        6.134616478375819e-05,
+        -1.7428855225602504,
+        0.7804904803063227
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 9.0,
+      "pelvis_xyz": [
+        6.103846340186868e-05,
+        -1.742089365276977,
+        0.7804379326995802
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 10.0,
+      "pelvis_xyz": [
+        7.302903077368505e-05,
+        -1.752102735391813,
+        0.7810406164826122
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 11.0,
+      "pelvis_xyz": [
+        6.912774593450159e-05,
+        -1.7483486632219887,
+        0.7808306949608602
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 12.0,
+      "pelvis_xyz": [
+        6.386846329275453e-05,
+        -1.7434426712447246,
+        0.7805273096630574
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 13.0,
+      "pelvis_xyz": [
+        6.95791345294435e-05,
+        -1.7479681463116967,
+        0.7808086047424565
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 14.0,
+      "pelvis_xyz": [
+        7.1418705978785e-05,
+        -1.749224161581332,
+        0.7808814230902422
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 15.0,
+      "pelvis_xyz": [
+        6.783763726203037e-05,
+        -1.7457503917552315,
+        0.7806741824611435
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 16.0,
+      "pelvis_xyz": [
+        6.904714045020068e-05,
+        -1.7464136319398087,
+        0.78071514315347
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 17.0,
+      "pelvis_xyz": [
+        7.173836676061867e-05,
+        -1.748386260172552,
+        0.7808330056014285
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 18.0,
+      "pelvis_xyz": [
+        7.06856278157734e-05,
+        -1.7471153091083973,
+        0.7807575959021608
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 19.0,
+      "pelvis_xyz": [
+        7.025321559239527e-05,
+        -1.7463756237325814,
+        0.7807127468677804
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 20.0,
+      "pelvis_xyz": [
+        7.198895067894268e-05,
+        -1.7475157934956538,
+        0.7807816254899326
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 21.0,
+      "pelvis_xyz": [
+        7.238877659000686e-05,
+        -1.74751039265488,
+        0.78078125835979
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 22.0,
+      "pelvis_xyz": [
+        7.194593901851704e-05,
+        -1.7467723931081574,
+        0.780736877802319
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 23.0,
+      "pelvis_xyz": [
+        7.272340126732575e-05,
+        -1.747090190635272,
+        0.7807560939822111
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 24.0,
+      "pelvis_xyz": [
+        7.352216619306589e-05,
+        -1.747434005683646,
+        0.7807766894716431
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 25.0,
+      "pelvis_xyz": [
+        7.351401708942512e-05,
+        -1.747081251467618,
+        0.7807555179018402
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 26.0,
+      "pelvis_xyz": [
+        7.382926007773744e-05,
+        -1.7470082616664582,
+        0.7807511228391144
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 27.0,
+      "pelvis_xyz": [
+        7.452505685789899e-05,
+        -1.7472683964912967,
+        0.7807667587806271
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 28.0,
+      "pelvis_xyz": [
+        7.484255130343339e-05,
+        -1.7472050138535153,
+        0.7807629398476489
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 29.0,
+      "pelvis_xyz": [
+        7.506798543947693e-05,
+        -1.747063125460275,
+        0.7807544014031748
+      ],
+      "stage": "vertical"
+    },
+    {
+      "t": 30.0,
+      "pelvis_xyz": [
+        7.557225900003881e-05,
+        -1.7471647241531054,
+        0.7807605105338613
+      ],
+      "stage": "vertical"
+    }
+  ],
+  "wall_s": 40.234337978065014,
+  "physics": "MuJoCo 3.10.0",
+  "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+  "file_sha256": {
+    "sports_bench/gym/factory_sensors.py": "c5f654fd72626f4a7629d53947f9eed48a18845caf485369495678fa324b237e",
+    "sports_bench/gym/field_session.py": "28bf74a609e71a6d450f2d1ecaaa3f7a1b78d2fa423d37f4364b1cb3829edee6",
+    "sports_bench/gym/field.py": "04751ca9ca787aac253f461880df823f0bb896b09459586da11f196e3405733b",
+    "sports_bench/gym/dex3.py": "49dfc7e585e6e910f96b0675641ddfd3d7270fa958f5f2dff0eb19c06473817d",
+    "tools/evaluate_groot.py": "5619e901e643cc3e811febd96840779bd3e1c69fdc57f4c0684177832a5de1b3",
+    "tools/evaluate_nfl.py": "1d9c2c5567b277a2632bc0e889a24f780ab3993ed3a667576292b08d2f4cdd7f",
+    "sports_bench/gym/nfl.py": "1381349b667f886a7e9c61a49b981cb26e3d778309a0022feae71983c268ea16",
+    "sports_bench/gym/nfl_venue.py": "c6432912e2603b1a608cdc95750b75c00a94217f0cf1c6332e732617c4d6de5f",
+    "sports_bench/referees/nfl.py": "5a12df9db7bdae606c24a73d9bdfadde62ad95c2d7fe339c5cc8b02f64003b0a",
+    "sports_bench/referees/fitness.py": "01d3409ab7bd907323b6baa5a87041877366ebc88b672848790570c890ff6638",
+    "standards/tables/nfl_combine.csv": "4bde5440b78f5575eb0770c2ecd99b5b5f9083ab97cee35d10d0769bdcbd4da4"
+  },
+  "cold_start_withdrawal_s": 30.0
+}

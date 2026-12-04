@@ -1,0 +1,110 @@
+{
+  "provenance": {
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "gymnasium": "1.2.2",
+    "seed": 0,
+    "scene_sha256": "ed092e70a62893426e3d709534b0f9a2004f504d5b18f2ef9fa01de3b2ea9f46",
+    "starts_sha256": "17c3326d3940ac12aa7fe43d76931cb5fe1afb20955233af0186e85834171d7e",
+    "referee_sha256": "a3102364d120fc7f2e6368d8684834fd45492c6fa046e17091c3fdbf07b9848c",
+    "observer_sha256": "a8e05d0af96d15d1ca5fe9443d4884a060c068757ac010db54eb780002b2fe3c",
+    "runner_sha256": "2e937457886f2dc3590c7a02675a8297c56dcc838b3cf557ba9b689ae87a23a7"
+  },
+  "policy": "lucky",
+  "policy_file_sha256": {
+    "g1.xml": "f2fed7e512b12f9817b37e95885b14ee182788bcf1eb4491e12aef382dcc5eab",
+    "model_config.json": "32f6ab3da720f5d906a556c2317d442ef0df4de54d1424400fbcc1d2374ce9bf",
+    "walker.onnx": "bdcbe1a754502d1a31f3d4cdcddfc95f9fe7ab3586f3ad08f154f3a2ce502fa8",
+    "walker.onnx.data": "490486facd6b5429ba57b98e7ef586749019080fa94840303884046bd51b8271",
+    "right_reacher.onnx": "f7f5db4de51ee26336ad33fa05578e1ca78a65c2301a273290ccba311a62e83e",
+    "right_reacher.onnx.data": "e6205079f8526f0b56d6582ba44877686f9a765133267132717da8670313872b"
+  },
+  "evaluation": "continuous_session",
+  "reset_count": 1,
+  "phase_changes": [
+    [
+      0.0,
+      "pullup"
+    ],
+    [
+      8.000000000001005,
+      "recovery"
+    ],
+    [
+      307.99999999962864,
+      "plank"
+    ],
+    [
+      316.019999999439,
+      "recovery"
+    ],
+    [
+      616.019999992345,
+      "run3mi"
+    ]
+  ],
+  "run_probe_sha256": "a9b37393dc772a83aed6ac555a5a5483dc877bc1b2f574ceb9b6c47751e31890",
+  "run_qualified": false,
+  "wall_s": 615.0535449311137,
+  "scorecard": {
+    "upper": "pullup",
+    "events": {
+      "pullup": {
+        "raw": 0,
+        "points": 0,
+        "met_minimum": false,
+        "threshold": null,
+        "table": "2-2",
+        "pdf_page": 34
+      },
+      "plank": {
+        "raw": 0,
+        "points": 0,
+        "met_minimum": false,
+        "threshold": null,
+        "table": "2-4",
+        "pdf_page": 39
+      },
+      "run3mi": {
+        "raw": null,
+        "points": null,
+        "met_minimum": null,
+        "threshold": null,
+        "table": "2-5",
+        "pdf_page": null
+      }
+    },
+    "total": null,
+    "classification": "incomplete",
+    "normalized": null,
+    "failed_observed_event": true,
+    "records": {
+      "pullup": {
+        "event": "pullup",
+        "raw": 0,
+        "start_s": null,
+        "end_s": 8.000000000001005,
+        "reason": "controller_withdrew"
+      },
+      "plank": {
+        "event": "plank",
+        "raw": 0,
+        "start_s": null,
+        "end_s": 316.019999999439,
+        "reason": "controller_withdrew"
+      },
+      "run3mi": {
+        "event": "run3mi",
+        "raw": null,
+        "reason": "no_qualifying_short_run",
+        "start_s": null,
+        "end_s": 616.019999992345,
+        "distance_m": 0.0
+      }
+    },
+    "first_ten_retests": [],
+    "phase": "finished",
+    "bar": "rack",
+    "elapsed_s": 616.019999992345
+  }
+}

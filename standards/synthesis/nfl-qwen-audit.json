@@ -1,0 +1,177 @@
+{
+  "scope": "Six encoded clauses over labelled measurements and movement primitives",
+  "cases": 24,
+  "correct": 15,
+  "accepted": false,
+  "holdout_sha256": "501fcaa95e29c263a09920aad71bc21ee5791e455a702122b37373ab9809d0fe",
+  "results": [
+    {
+      "id": "vertical-1",
+      "field": "vertical",
+      "actual": 67,
+      "expected": 8,
+      "match": false
+    },
+    {
+      "id": "vertical-2",
+      "field": "vertical",
+      "actual": 61,
+      "expected": 13.5,
+      "match": false
+    },
+    {
+      "id": "vertical-3",
+      "field": "vertical",
+      "actual": 61,
+      "expected": 0,
+      "match": false
+    },
+    {
+      "id": "vertical-4",
+      "field": "vertical",
+      "actual": 70,
+      "expected": 0.5,
+      "match": false
+    },
+    {
+      "id": "broad_jump-1",
+      "field": "broad_jump",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "broad_jump-2",
+      "field": "broad_jump",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "broad_jump-3",
+      "field": "broad_jump",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "broad_jump-4",
+      "field": "broad_jump",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "forty-1",
+      "field": "forty",
+      "actual": 4.21,
+      "expected": 4.21,
+      "match": true
+    },
+    {
+      "id": "forty-2",
+      "field": "forty",
+      "actual": 4.72,
+      "expected": 4.5,
+      "match": false
+    },
+    {
+      "id": "forty-3",
+      "field": "forty",
+      "actual": 5.1,
+      "expected": 5.1,
+      "match": true
+    },
+    {
+      "id": "forty-4",
+      "field": "forty",
+      "actual": null,
+      "expected": null,
+      "match": true
+    },
+    {
+      "id": "cone-1",
+      "field": "cone",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "cone-2",
+      "field": "cone",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "cone-3",
+      "field": "cone",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "cone-4",
+      "field": "cone",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "id": "shuttle-1",
+      "field": "shuttle",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "shuttle-2",
+      "field": "shuttle",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "id": "shuttle-3",
+      "field": "shuttle",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "shuttle-4",
+      "field": "shuttle",
+      "actual": true,
+      "expected": false,
+      "match": false
+    },
+    {
+      "id": "bench-1",
+      "field": "bench",
+      "actual": 2,
+      "expected": 2,
+      "match": true
+    },
+    {
+      "id": "bench-2",
+      "field": "bench",
+      "actual": 2,
+      "expected": null,
+      "match": false
+    },
+    {
+      "id": "bench-3",
+      "field": "bench",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "id": "bench-4",
+      "field": "bench",
+      "actual": 7,
+      "expected": null,
+      "match": false
+    }
+  ]
+}

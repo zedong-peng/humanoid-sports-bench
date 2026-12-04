@@ -1,0 +1,70 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "clauses_sha256": "f06b5a0b2a1395c6bc3b60cb9ab5f399d0d4d2200378eadf63829b1f13e4b64c",
+  "fields": {
+    "vertical": {
+      "operation": "standing",
+      "letter": "C",
+      "logits_ABC": [
+        21.660804748535156,
+        22.224634170532227,
+        22.899324417114258
+      ],
+      "prompt_sha256": "061d3a433c23f2cdd76ddf8ba939997acaef53a2475a91532513070ac6dd86fc"
+    },
+    "broad_jump": {
+      "operation": "still",
+      "letter": "C",
+      "logits_ABC": [
+        22.28010368347168,
+        22.28697967529297,
+        23.581050872802734
+      ],
+      "prompt_sha256": "354728a0ee21c839ea15c33d608b83bb070348ab5978e964b829cdc0cc9bccc6"
+    },
+    "forty": {
+      "operation": "last",
+      "letter": "C",
+      "logits_ABC": [
+        21.748498916625977,
+        22.7331600189209,
+        23.553842544555664
+      ],
+      "prompt_sha256": "eabb6c78a2c767f19d352cdd9e13512df5451f29b31ab9145a9a9d993857a69a"
+    },
+    "cone": {
+      "operation": "weave",
+      "letter": "C",
+      "logits_ABC": [
+        21.934383392333984,
+        22.814607620239258,
+        23.76982879638672
+      ],
+      "prompt_sha256": "102a6b4a07c9329d81122f9a76d5aa0987ebf8e83abf31eca048fe582275953a"
+    },
+    "shuttle": {
+      "operation": "one",
+      "letter": "C",
+      "logits_ABC": [
+        22.116418838500977,
+        21.907142639160156,
+        23.56387710571289
+      ],
+      "prompt_sha256": "95beea813a86ec938af60439693dbc72432fe36a3d8106ccc6b80f6eae83128a"
+    },
+    "bench": {
+      "operation": "any",
+      "letter": "C",
+      "logits_ABC": [
+        21.59130859375,
+        21.698766708374023,
+        23.74826431274414
+      ],
+      "prompt_sha256": "e83febcbec3eb89bd47189a58039ba374e16cb720f321cd794dc77c6fba26a88"
+    }
+  }
+}

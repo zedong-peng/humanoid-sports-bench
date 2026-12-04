@@ -1,0 +1,91 @@
+{
+  "room_mjcf_sha256": "f2b9399afe492ec6a4dbe69e9a48bda29dcbdf0aa7cf88a5b244c4605a69fda7",
+  "converter": "mujoco-usd-converter 0.4.1",
+  "room_usd": {
+    "root": "embodied_gym.usda",
+    "scope": "conversion, stage composition and a 100 ms uncontrolled CPU step test",
+    "untranslated": [
+      "entrance keyframe",
+      "explicit contact pairs",
+      "cameras",
+      "lights",
+      "single-joint equality locks"
+    ],
+    "ovphysx_smoke": {
+      "rigid_body_prims": 112,
+      "dt_s": 0.001,
+      "steps": 100,
+      "sample_displacement_m": {
+        "dumbbell_5kg_left": 0.0003000497817993164,
+        "bench_bar": 0.049065232276916504,
+        "smith_carriage": 0.016757296903940594,
+        "pelvis": 0.3366716452231827
+      }
+    }
+  },
+  "fixture": "5 kg dumbbell. Slip means more than 2 mm axial motion in 0.4 s.",
+  "mujoco": {
+    "engine": "mujoco",
+    "version": "3.10.0",
+    "dt_s": 0.002,
+    "trials": [
+      {
+        "mu": 0.4,
+        "reported_mass_kg": 5.0,
+        "mass_from_impulse_kg": 4.99999999999999,
+        "hover_error_m": 0.0,
+        "drop_in_100ms_m": 0.0490500000000024,
+        "rest_center_height_m": 0.049918344855949384,
+        "breakaway_bracket_N": [
+          19.62,
+          19.926562500000003
+        ]
+      },
+      {
+        "mu": 0.8,
+        "reported_mass_kg": 5.0,
+        "mass_from_impulse_kg": 4.99999999999999,
+        "hover_error_m": 0.0,
+        "drop_in_100ms_m": 0.0490500000000024,
+        "rest_center_height_m": 0.04991834485574489,
+        "breakaway_bracket_N": [
+          39.24,
+          39.54656250000001
+        ]
+      }
+    ]
+  },
+  "isaac_lab": {
+    "engine": "isaaclab",
+    "version": "3.0.0",
+    "dt_s": 0.002,
+    "trials": [
+      {
+        "mu": 0.4,
+        "reported_mass_kg": 5.0,
+        "mass_from_impulse_kg": 5.000041961669922,
+        "hover_error_m": 0.0,
+        "drop_in_100ms_m": 0.049111172556877136,
+        "rest_center_height_m": 0.05000003054738045,
+        "breakaway_bracket_N": [
+          19.62,
+          19.926562500000003
+        ]
+      },
+      {
+        "mu": 0.8,
+        "reported_mass_kg": 5.0,
+        "mass_from_impulse_kg": 5.000041961669922,
+        "hover_error_m": 0.0,
+        "drop_in_100ms_m": 0.049111172556877136,
+        "rest_center_height_m": 0.05000003054738045,
+        "breakaway_bracket_N": [
+          39.24,
+          39.54656250000001
+        ]
+      }
+    ],
+    "backend": "OvPhysX CPU",
+    "ovphysx": "0.6.4.72118723"
+  }
+}

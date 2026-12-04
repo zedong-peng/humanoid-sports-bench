@@ -1,0 +1,40 @@
+{
+  "scope": "Human footage for referee review only. Links identify the published videos. Athlete results refer to named performances or source records, not motion capture reconstructed from the video.",
+  "reference_cohort_sha256": "5648886b1bb9de8a0c42b05ee7b1d9cbe58897676caaa2f6a4a3d3c9228235bb",
+  "events": {
+    "vertical": {
+      "film": "https://www.nfl.com/videos/dillon-thieneman-records-10-5-broad-41-vertical-jump-at-2026-combine",
+      "publisher": "NFL", "athlete": "Dillon Thieneman", "season": 2026, "pfr_id": "ThieDi00",
+      "reported": 41, "unit": "in", "review": "Standing jump with an overhead vane. The clip reports the credited height. The standing reach and exact vane heights are not published."
+    },
+    "broad_jump": {
+      "film": "https://www.nfl.com/videos/dillon-thieneman-records-10-5-broad-41-vertical-jump-at-2026-combine",
+      "publisher": "NFL", "athlete": "Dillon Thieneman", "season": 2026, "pfr_id": "ThieDi00",
+      "reported": 125, "unit": "in", "review": "Standing two-foot takeoff and landing. The league reports 10 ft 5 in."
+    },
+    "forty": {
+      "film": "https://www.nfl.com/videos/xavier-worthy-runs-official-4-21-second-40-yard-dash-at-2024-combine",
+      "publisher": "NFL", "athlete": "Xavier Worthy", "season": 2024, "pfr_id": "WortXa00",
+      "reported": 4.21, "unit": "s", "review": "Three-point start and marked finish. Use the published official time."
+    },
+    "cone": {
+      "film": "https://www.youtube.com/watch?v=OmvERmXLlmU", "publisher": "NFL",
+      "procedure": "https://www.nfl.com/news/how-to-master-the-three-cone-drill-0ap2000000326899",
+      "review": "Untimed human demonstration for start, hand touches and turn order. The independent timed example is a different athlete.",
+      "athlete": "Ben Heeney", "season": 2015, "pfr_id": "HeenBe00", "reported": 6.68, "unit": "s",
+      "result_source": "https://static.clubs.nfl.com/image/upload/raiders/aarv8kj4oewfdehdnwqi.pdf#page=113"
+    },
+    "shuttle": {
+      "film": "https://www.youtube.com/watch?v=1Ik4_GjdrJw", "publisher": "NFL",
+      "procedure": "https://www.nfl.com/news/combine-events-20-yard-shuttle-09000d5d806cf5e1",
+      "review": "Untimed human demonstration for straddling the middle, both hand touches and the return. The independent timed example is a different athlete.",
+      "athlete": "Ben Heeney", "season": 2015, "pfr_id": "HeenBe00", "reported": 4.0, "unit": "s",
+      "result_source": "https://static.clubs.nfl.com/image/upload/raiders/aarv8kj4oewfdehdnwqi.pdf#page=113"
+    },
+    "bench": {
+      "film": "https://www.buffalobills.com/video/paea-sets-bench-press-record-3476587",
+      "publisher": "Buffalo Bills", "athlete": "Stephen Paea", "season": 2011, "pfr_id": "PaeaSt00",
+      "reported": 49, "unit": "reps", "review": "225 lb bench set. The club reports 49 credited repetitions."
+    }
+  }
+}

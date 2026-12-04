@@ -1,0 +1,187 @@
+{
+  "event": "bench",
+  "evaluation": "unranked_station_probe",
+  "scene_sha256": "c1e45a2a09721ea9aed1f138a72000b87939241d0f9889a92eb9f45836e71824",
+  "solver_fraction": 0.918634765250232,
+  "source_sha256": "b29ab6ef43a85c4cb9bad3e86d3f7e50f7ee3af563cd7ed7671a6350183d7fb7",
+  "motor_sha256": "9e58f0ee69a9d9f8cbe307c6b135a3246253e75635883056705c6f2259a6796c",
+  "rules_revision": "nfl-2026.8",
+  "credited_reps": null,
+  "bar_mass_kg": 102.05828324999999,
+  "first_clear_both_hooks_s": null,
+  "seen_legal_support": true,
+  "peak_measured_effort_fraction_of_common": 1.0,
+  "max_external": 0.0,
+  "measured_grip_s": 0.4200000000000003,
+  "max_rise_m": 0.0,
+  "trace": [
+    {
+      "t": 0.0,
+      "both_grips": true,
+      "support": true,
+      "locked": false,
+      "any_hook": false,
+      "rise_m": 0.0
+    },
+    {
+      "t": 0.20000000000000015,
+      "both_grips": true,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005098573122144234
+    },
+    {
+      "t": 0.4000000000000003,
+      "both_grips": false,
+      "support": false,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005110021591068215
+    },
+    {
+      "t": 0.6000000000000004,
+      "both_grips": true,
+      "support": false,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005194558954415562
+    },
+    {
+      "t": 0.8000000000000006,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.000522082266250834
+    },
+    {
+      "t": 1.0000000000000007,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005217487149595801
+    },
+    {
+      "t": 1.1999999999999786,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005217817890985632
+    },
+    {
+      "t": 1.3999999999999566,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005217477556196393
+    },
+    {
+      "t": 1.5999999999999346,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.000521672718871935
+    },
+    {
+      "t": 1.7999999999999126,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005221122337524253
+    },
+    {
+      "t": 1.9999999999998905,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005220630326843168
+    },
+    {
+      "t": 2.1999999999998687,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005216971393011693
+    },
+    {
+      "t": 2.3999999999998467,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005220184775434067
+    },
+    {
+      "t": 2.5999999999998247,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184120131473957
+    },
+    {
+      "t": 2.7999999999998026,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.000518413098961501
+    },
+    {
+      "t": 2.9999999999997806,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184143566516752
+    },
+    {
+      "t": 3.1999999999997586,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184155254558398
+    },
+    {
+      "t": 3.3999999999997366,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184165980189892
+    },
+    {
+      "t": 3.5999999999997145,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184147212051737
+    },
+    {
+      "t": 3.7999999999996925,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184155757722575
+    },
+    {
+      "t": 3.9999999999996705,
+      "both_grips": false,
+      "support": true,
+      "locked": false,
+      "any_hook": true,
+      "rise_m": -0.0005184163220934845
+    }
+  ]
+}

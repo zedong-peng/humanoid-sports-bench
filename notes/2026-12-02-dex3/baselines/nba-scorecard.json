@@ -1,0 +1,240 @@
+{
+  "evaluation": "instruction",
+  "sessions": {
+    "nba": {
+      "groot17": {
+        "record": "nba-groot30.json",
+        "record_sha256": "73a9d52488f55765da9a22c3bd2632e9444da57b768e1bf27426124da15f2c38",
+        "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+        "rules": "nba-2026.4-dex3-1",
+        "controller": "groot17",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": 30.0,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null,
+        "warmup_started_s": null,
+        "warmup_residence_s": 0.0,
+        "closest_to_current_station_m": 2.7064447084684455,
+        "max_displacement_from_entrance_m": 8.14843446485291
+      },
+      "pi05": {
+        "record": "nba-pi05.json",
+        "record_sha256": "e225a620a2919f058cfcff61333cba128b18f96860c401ca7b3699b8b1b5ee28",
+        "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+        "rules": "nba-2026.4-dex3-1",
+        "controller": "pi05",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": 30.0,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null,
+        "warmup_started_s": null,
+        "warmup_residence_s": 0.0,
+        "closest_to_current_station_m": 3.0,
+        "max_displacement_from_entrance_m": 0.0489202701364401
+      },
+      "pd": {
+        "record": "nba-pd.json",
+        "record_sha256": "4c6b79c97cc42608225a5887dbc16a5de13c5607496ec4c103dcf03c459aa846",
+        "scene_sha256": "089cf87033cad2d81e779124991b38cb52dd3e6215eebfeb8d3beb24b3eec960",
+        "rules": "nba-2026.4-dex3-1",
+        "controller": "pd",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "joint_pos at reset"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": null,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null,
+        "warmup_started_s": null,
+        "warmup_residence_s": 0.0,
+        "closest_to_current_station_m": 2.9126587103203674,
+        "max_displacement_from_entrance_m": 0.08734139674303719
+      }
+    }
+  },
+  "events": [
+    {
+      "suite": "nba",
+      "event": "standing_vertical_leap",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nba",
+      "event": "max_vertical_leap",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nba",
+      "event": "lane_agility_time",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nba",
+      "event": "three_quarter_sprint",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nba",
+      "event": "modified_lane_agility_time",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    }
+  ],
+  "not_applicable": {
+    "viral": "The released ball-task policy accepts images and robot state, with no task-instruction input.",
+    "lucky": "The released walker accepts a velocity command. Its gym adapter supplies a waypoint."
+  }
+}

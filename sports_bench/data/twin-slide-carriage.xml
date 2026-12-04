@@ -1,0 +1,15 @@
+<twin_slide_carriage>
+  <geom name="c1/right_gripper_mount" size="0.01 0.043 0.015" pos="0.143 0 0" type="box" contype="4" conaffinity="1073741819" mass="0" />
+  <body name="c1/right_jaw_left" pos="0.169 0.011 0">
+    <joint name="c1/right_jaw_left" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="0 0.024" armature="0.003" damping="1" />
+    <geom name="c1/right_jaw_left" size="0.028 0.006 0.024" type="box" contype="4" conaffinity="1073741819" condim="6" priority="2" friction="1.05 0.014 0.002" solref="0.014 1.15" solimp="0.95 0.99" mass="0.019" />
+  </body>
+  <body name="c1/right_jaw_right" pos="0.169 -0.011 0">
+    <joint name="c1/right_jaw_right" pos="0 0 0" axis="0 -1 0" type="slide" limited="true" range="0 0.024" armature="0.003" damping="1" />
+    <geom name="c1/right_jaw_right" size="0.028 0.006 0.024" type="box" contype="4" conaffinity="1073741819" condim="6" priority="2" friction="1.05 0.014 0.002" solref="0.014 1.15" solimp="0.95 0.99" mass="0.019" />
+  </body>
+  <actuator>
+    <general name="c1/right_jaw_left" joint="c1/right_jaw_left" forcelimited="true" forcerange="-28 28" biastype="affine" gainprm="3100" biasprm="0 -3100 -4" />
+    <general name="c1/right_jaw_right" joint="c1/right_jaw_right" forcelimited="true" forcerange="-28 28" biastype="affine" gainprm="3100" biasprm="0 -3100 -4" />
+  </actuator>
+</twin_slide_carriage>

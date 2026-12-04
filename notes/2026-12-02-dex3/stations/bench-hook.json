@@ -1,0 +1,450 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "bench",
+  "state": "setup",
+  "reason": null,
+  "raw_reps": null,
+  "elapsed_s": 3.9999999999996705,
+  "gripper_rotation_deg": 75.0,
+  "fit_pad_clearance": true,
+  "bar_mass_kg": 102.05828324999999,
+  "fit_cost": 0.5768687555424289,
+  "fit_weighted_residuals": [
+    -4.6812766174575415e-05,
+    -0.34144994661444716,
+    -0.3626955289910683,
+    -0.3459996036647858,
+    0.7287870805332688,
+    0.0,
+    -0.04470957076568614,
+    0.0,
+    0.033068528537770134,
+    0.0,
+    0.2156235271065815,
+    0.1473095548688803,
+    -0.062493450074017964,
+    0.2157997863886867,
+    -0.1416833207923327,
+    0.16416270623836438,
+    0.048244935457124605,
+    0.06632137035012317,
+    0.04793141240814613,
+    0.07837372054998375,
+    -0.0634449455593496,
+    -0.019308122063407963,
+    -0.16717842637679098,
+    0.040061387518629775,
+    0.01236890040600971,
+    0.09239694216023775,
+    0.12583790701142758,
+    -0.017301826602753943,
+    0.1096729711240482
+  ],
+  "starting_root": [
+    4.0,
+    -1.8714689998928271,
+    0.49548400846708435,
+    0.4647785412103965,
+    -0.5328985903812616,
+    -0.5328985903812617,
+    -0.46477854121039647
+  ],
+  "bilateral_grasp_s": 0.9300000000000007,
+  "legal_bench_support_s": null,
+  "first_off_both_hooks_s": null,
+  "max_bar_lift_m": 0.0,
+  "max_actuator_fraction": 1.0,
+  "max_external_force": 0.0,
+  "events": [],
+  "trace": [
+    {
+      "t": 0.0,
+      "z_m": 1.027,
+      "on_both_hooks": false,
+      "on_any_hook": false,
+      "hook_support_N": 0.0,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/pelvis_collision"
+      ],
+      "supine": 0.9273029842657813
+    },
+    {
+      "t": 0.20000000000000015,
+      "z_m": 1.0264780576360477,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 993.5003340315859,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9803548134729525
+    },
+    {
+      "t": 0.4000000000000003,
+      "z_m": 1.0264778815385647,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 1001.1984249570719,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/pelvis_collision",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9764809206025319
+    },
+    {
+      "t": 0.6000000000000004,
+      "z_m": 1.0264779509676183,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 1000.3159785431144,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9806564294641855
+    },
+    {
+      "t": 0.8000000000000006,
+      "z_m": 1.0264779901724288,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 1001.1845922596436,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9851957368305352
+    },
+    {
+      "t": 1.0000000000000007,
+      "z_m": 1.0264783664613562,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 1001.4424422868699,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": false,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/pelvis_collision"
+      ],
+      "supine": 0.9736015773514285
+    },
+    {
+      "t": 1.1999999999999786,
+      "z_m": 1.0264801589665913,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 903.8246372929411,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": false,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9851621836910995
+    },
+    {
+      "t": 1.3999999999999566,
+      "z_m": 1.0264801663747145,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 894.7237866387591,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": false,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9955821910229999
+    },
+    {
+      "t": 1.5999999999999346,
+      "z_m": 1.02648053483384,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 879.3434408949512,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": false,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision2",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9974244909435415
+    },
+    {
+      "t": 1.7999999999999126,
+      "z_m": 1.0264838728211427,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 882.7236614283853,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": false,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision2",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9974396344202155
+    },
+    {
+      "t": 1.9999999999998905,
+      "z_m": 1.026483583665473,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 912.7762649500536,
+      "grips": false,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision2",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9974942827589909
+    },
+    {
+      "t": 2.1999999999998687,
+      "z_m": 1.0264828902330076,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 922.9612786418617,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision2",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9974483099492564
+    },
+    {
+      "t": 2.3999999999998467,
+      "z_m": 1.0264822988388624,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 939.0533782391113,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision2",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9974128696260234
+    },
+    {
+      "t": 2.5999999999998247,
+      "z_m": 1.0264826684634238,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 953.5091316249545,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision2",
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9973722229151991
+    },
+    {
+      "t": 2.7999999999998026,
+      "z_m": 1.0264821487612767,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 970.3692736477378,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.997281835135416
+    },
+    {
+      "t": 2.9999999999997806,
+      "z_m": 1.026482264025604,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 965.5560883846858,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        false,
+        false
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9965233018732379
+    },
+    {
+      "t": 3.1999999999997586,
+      "z_m": 1.0264822341478965,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 968.9575647381545,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9956735098383243
+    },
+    {
+      "t": 3.3999999999997366,
+      "z_m": 1.0264821596842282,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 970.9481869448941,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9951657515255015
+    },
+    {
+      "t": 3.5999999999997145,
+      "z_m": 1.026485387264151,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 973.3691453551486,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9945139836592194
+    },
+    {
+      "t": 3.7999999999996925,
+      "z_m": 1.0264852243454297,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 983.5993326560913,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9935001566828069
+    },
+    {
+      "t": 3.9999999999996705,
+      "z_m": 1.0264849805266723,
+      "on_both_hooks": true,
+      "on_any_hook": true,
+      "hook_support_N": 996.5111516045895,
+      "grips": true,
+      "bench_support": false,
+      "elbows_locked": true,
+      "sole_ground": [
+        true,
+        true
+      ],
+      "pad_contacts": [
+        "c1/torso_collision3"
+      ],
+      "supine": 0.9920508454561523
+    }
+  ],
+  "static_load_at_supported_grips": [],
+  "rules_revision": "nfl-2026.9-dex3-1",
+  "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+  "script_sha256": "1e35c8cf20f92faa89b49c8ef8b49dbe36edb87ee7d448ff5b44f3975595e084"
+}

@@ -1,0 +1,70 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "torch": "2.9.0+cpu",
+  "device": "cpu",
+  "clauses_sha256": "4a76ca8a087841250967ce1a40b1fce4481ab3e8c9f3ed920bb65a7fc0908934",
+  "fields": {
+    "standing": {
+      "operation": "reach",
+      "letter": "C",
+      "logits_ABC": [
+        21.058834075927734,
+        21.668371200561523,
+        23.174039840698242
+      ],
+      "prompt_sha256": "2603210f9fe12f47b75a05ee84d65b9848c52d672d42c6b0027f820f07c0a293"
+    },
+    "maximum": {
+      "operation": "bounded",
+      "letter": "C",
+      "logits_ABC": [
+        22.707950592041016,
+        22.893821716308594,
+        23.540063858032227
+      ],
+      "prompt_sha256": "506fcc992782402e34337f5ef5419b6bee6c9a02df56751a025ad27f029b7a04"
+    },
+    "lane": {
+      "operation": "any",
+      "letter": "C",
+      "logits_ABC": [
+        22.04254913330078,
+        23.169994354248047,
+        24.501358032226562
+      ],
+      "prompt_sha256": "7febc1df6072f7a448b2f9a9891810cc8a5d94bc280622c553330406eae02680"
+    },
+    "sprint": {
+      "operation": "surveyed",
+      "letter": "C",
+      "logits_ABC": [
+        22.644832611083984,
+        22.42890739440918,
+        23.6210880279541
+      ],
+      "prompt_sha256": "7202b4e8a47c0df688ad76bfc4499e9fa89f99d5317c9ca1a113dd542f9bc958"
+    },
+    "light": {
+      "operation": "first",
+      "letter": "C",
+      "logits_ABC": [
+        21.825525283813477,
+        22.5683650970459,
+        23.12033462524414
+      ],
+      "prompt_sha256": "c6c0a08adce5b9f9921aceb6871595db821c42a59c60ecf6edac7252843e4073"
+    },
+    "trials": {
+      "operation": "last",
+      "letter": "C",
+      "logits_ABC": [
+        21.647857666015625,
+        21.81483268737793,
+        23.295265197753906
+      ],
+      "prompt_sha256": "c72bd95aeded5db9c9bc751e1350b332fd5ce5476dc338ecd4e38e00daeb87dd"
+    }
+  }
+}

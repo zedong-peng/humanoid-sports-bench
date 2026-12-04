@@ -1,0 +1,3973 @@
+{
+  "script_sha256": "b3a8e0d5e84657de528feadf6a6a43706402fb1a3e201e66c3cefc92561038cf",
+  "trials": [
+    {
+      "event": "bench",
+      "configuration_index": 7,
+      "selected_phase": "descent_4",
+      "grip_mode": "opposed",
+      "evaluation": "station_from_regulation_supports",
+      "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+      "source_table_sha256": "7786c018a84364e5f47d5d5f801fb44f6daa832509db625f08143ad27d79cc98",
+      "starting_configuration": 0,
+      "initial_root": [
+        4.0,
+        -1.7397559973918915,
+        0.4937337364771953,
+        0.44792531710438477,
+        -0.547140667741794,
+        -0.5471406677417942,
+        -0.44792531710438466
+      ],
+      "initial_joint_positions_rad": [
+        0.6584744201543425,
+        0.49048013205953406,
+        0.000545807922,
+        1.1963436195156196,
+        -0.8725186294670415,
+        -0.26140311881613154,
+        0.6584744201543425,
+        -0.49048013205953406,
+        -0.000545807922,
+        1.1963436195156196,
+        -0.8725186294670415,
+        0.26140311881613154,
+        0.0,
+        0.000154777836,
+        0.5199999809265136,
+        -1.619794254785008,
+        0.7349611496694978,
+        -0.46482593299327685,
+        1.3230388891470837,
+        0.7394275144337805,
+        -0.24358096374786753,
+        -0.040599448308645765,
+        -1.619794254785008,
+        -0.7349611496694978,
+        0.46482593299327685,
+        1.3230388891470837,
+        -0.7394275144337805,
+        -0.24358096374786753,
+        0.040599448308645765,
+        0.00142121855,
+        0.38,
+        0.6975,
+        -1.35,
+        -0.8,
+        -1.35,
+        -0.8,
+        0.00142121855,
+        -0.38,
+        -0.6975,
+        1.35,
+        0.8,
+        1.35,
+        0.8
+      ],
+      "initial_load_positions_m": [
+        [
+          4.0,
+          -1.51,
+          1.027
+        ]
+      ],
+      "load_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": [
+        102.05828324999999
+      ],
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "rules_revision": "nfl-2026.9-dex3-1",
+      "judge_period_s": 0.002,
+      "elapsed_s": 8.200000000000895,
+      "raw": null,
+      "maximum_payload_rise_m": [
+        0.0
+      ],
+      "minimum_payload_height_m": [
+        1.0262188913970314
+      ],
+      "bilateral_grip_s": 1.1960000000000008,
+      "observed_support_s": 0.0,
+      "first_off_hooks_s": null,
+      "first_grounded_start_lockout_s": null,
+      "gripped_upright_bells_clear_s": 0.0,
+      "first_pickup_s": null,
+      "carry_distance_m": 0.0,
+      "carry_returned": false,
+      "attempts": [],
+      "trace": [
+        {
+          "t": 0.0,
+          "position_m": [
+            [
+              4.0,
+              -1.51,
+              1.027
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.10000000000000007,
+          "position_m": [
+            [
+              4.000000228097862,
+              -1.5099968996621786,
+              1.0264757522027774
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.20000000000000015,
+          "position_m": [
+            [
+              4.000000244909261,
+              -1.509964993714783,
+              1.0264785360774913
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.3000000000000002,
+          "position_m": [
+            [
+              4.00000026810756,
+              -1.5099060447181532,
+              1.0264788412743233
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.4000000000000003,
+          "position_m": [
+            [
+              4.00000028614547,
+              -1.509822894609344,
+              1.0264788833699254
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.5000000000000003,
+          "position_m": [
+            [
+              4.000000256755742,
+              -1.5097200513958282,
+              1.026478775786822
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.6000000000000004,
+          "position_m": [
+            [
+              4.000000231905853,
+              -1.5095993844486706,
+              1.0264788746984472
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.7000000000000005,
+          "position_m": [
+            [
+              4.000000213922876,
+              -1.5094620393246996,
+              1.0264787717337758
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.8000000000000006,
+          "position_m": [
+            [
+              4.000000185025505,
+              -1.509309785036298,
+              1.0264785273871295
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.9000000000000007,
+          "position_m": [
+            [
+              4.000000171390345,
+              -1.5091446945795444,
+              1.0264785911297243
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0000000000000007,
+          "position_m": [
+            [
+              4.000000163442554,
+              -1.5089676073246594,
+              1.026478616387362
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0999999999999897,
+          "position_m": [
+            [
+              4.0000001577063395,
+              -1.508779642611644,
+              1.0264788614831315
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.1999999999999786,
+          "position_m": [
+            [
+              4.00000015974174,
+              -1.5085821472360228,
+              1.0264796157588771
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.2999999999999676,
+          "position_m": [
+            [
+              4.000000155512902,
+              -1.5083758289117721,
+              1.0264785678975545
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.3999999999999566,
+          "position_m": [
+            [
+              4.000000146467607,
+              -1.508160752342116,
+              1.0264781924533843
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.4999999999999456,
+          "position_m": [
+            [
+              4.0000001470386986,
+              -1.507939291225126,
+              1.026478198411936
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.5999999999999346,
+          "position_m": [
+            [
+              4.000000155332125,
+              -1.507715812303013,
+              1.026477899929748
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.6999999999999236,
+          "position_m": [
+            [
+              4.000000164955471,
+              -1.5074929514917923,
+              1.026480986382504
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.7999999999999126,
+          "position_m": [
+            [
+              4.000000165094202,
+              -1.5072812363754686,
+              1.026481595886276
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.8999999999999015,
+          "position_m": [
+            [
+              4.000000165172263,
+              -1.507070224670698,
+              1.0264815944842993
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.9999999999998905,
+          "position_m": [
+            [
+              4.000000165234227,
+              -1.5068596572655653,
+              1.0264815928091773
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.0999999999998797,
+          "position_m": [
+            [
+              4.000000165924611,
+              -1.5066498316495043,
+              1.0264815656887607
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.1999999999998687,
+          "position_m": [
+            [
+              4.00000016660332,
+              -1.5064445718353217,
+              1.0264815894766974
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.2999999999998577,
+          "position_m": [
+            [
+              4.000000164749359,
+              -1.5062400986253568,
+              1.0264817114460336
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.3999999999998467,
+          "position_m": [
+            [
+              4.000000166143844,
+              -1.506044963239276,
+              1.0264815895073944
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.4999999999998357,
+          "position_m": [
+            [
+              4.000000163335091,
+              -1.5058513303150576,
+              1.0264816199677482
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.5999999999998247,
+          "position_m": [
+            [
+              4.0000001603228315,
+              -1.5056626485960143,
+              1.0264816196098157
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.6999999999998137,
+          "position_m": [
+            [
+              4.000000158197446,
+              -1.5054820516859007,
+              1.0264816763300804
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.7999999999998026,
+          "position_m": [
+            [
+              4.000000155025696,
+              -1.50531566177393,
+              1.0264830263340947
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.8999999999997916,
+          "position_m": [
+            [
+              4.000000152863062,
+              -1.5051681750509114,
+              1.0264816483826948
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.9999999999997806,
+          "position_m": [
+            [
+              4.000000149721488,
+              -1.5050382736215615,
+              1.0264815722139542
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.0999999999997696,
+          "position_m": [
+            [
+              4.000000147455501,
+              -1.5049183316899282,
+              1.0264814672875193
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.1999999999997586,
+          "position_m": [
+            [
+              4.000000144479936,
+              -1.504809350421605,
+              1.026481368991869
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.2999999999997476,
+          "position_m": [
+            [
+              4.000000137771856,
+              -1.5047148927519214,
+              1.0264814440006143
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.3999999999997366,
+          "position_m": [
+            [
+              4.000000136802927,
+              -1.5046384140248479,
+              1.0264821390725016
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.4999999999997256,
+          "position_m": [
+            [
+              4.000000140503135,
+              -1.5045788110309664,
+              1.0264812767056404
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.5999999999997145,
+          "position_m": [
+            [
+              4.000000138784658,
+              -1.5045337948796935,
+              1.026481486574085
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.6999999999997035,
+          "position_m": [
+            [
+              4.000000143802889,
+              -1.504518587990178,
+              1.0264815988774643
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.7999999999996925,
+          "position_m": [
+            [
+              4.0000001398950245,
+              -1.5045391728602284,
+              1.0264820362257878
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.8999999999996815,
+          "position_m": [
+            [
+              4.000000137647128,
+              -1.5045966486392062,
+              1.0264818216988956
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.9999999999996705,
+          "position_m": [
+            [
+              4.000000149123476,
+              -1.5046784122595525,
+              1.026483918170397
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.099999999999704,
+          "position_m": [
+            [
+              4.000000154691894,
+              -1.5047721329087824,
+              1.0264815637720546
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.199999999999737,
+          "position_m": [
+            [
+              4.00000015780978,
+              -1.5048725936724734,
+              1.0264815887527083
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.299999999999771,
+          "position_m": [
+            [
+              4.000000160365377,
+              -1.5049737185065286,
+              1.0264817070697194
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.399999999999804,
+          "position_m": [
+            [
+              4.000000156986666,
+              -1.5050745782660713,
+              1.0264815577742845
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.4999999999998375,
+          "position_m": [
+            [
+              4.000000157446614,
+              -1.5051774208393136,
+              1.0264814990450228
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.599999999999871,
+          "position_m": [
+            [
+              4.000000152707055,
+              -1.505281476756511,
+              1.0264813863578466
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.699999999999904,
+          "position_m": [
+            [
+              4.000000154403584,
+              -1.5053867622458066,
+              1.0264818758539291
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.799999999999938,
+          "position_m": [
+            [
+              4.000000156028862,
+              -1.505492495161651,
+              1.026481574666321
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.899999999999971,
+          "position_m": [
+            [
+              4.000000153455143,
+              -1.5055984348969067,
+              1.0264815745256366
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.000000000000004,
+          "position_m": [
+            [
+              4.00000015429413,
+              -1.5057045878007167,
+              1.0264815745978066
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.100000000000038,
+          "position_m": [
+            [
+              4.000000155864187,
+              -1.505810960964327,
+              1.0264815744527236
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.200000000000071,
+          "position_m": [
+            [
+              4.000000153289036,
+              -1.5059175623790826,
+              1.0264815744529656
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.300000000000105,
+          "position_m": [
+            [
+              4.000000154125738,
+              -1.5060244008906456,
+              1.0264815744710636
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.400000000000138,
+          "position_m": [
+            [
+              4.000000155693222,
+              -1.5061314863027333,
+              1.026481574269691
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.500000000000171,
+          "position_m": [
+            [
+              4.000000153116293,
+              -1.5062388293321483,
+              1.0264815742090274
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.600000000000205,
+          "position_m": [
+            [
+              4.000000153989325,
+              -1.5063464418777783,
+              1.026481572662216
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.700000000000238,
+          "position_m": [
+            [
+              4.000000155655073,
+              -1.5064543682622025,
+              1.026481568734727
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.800000000000272,
+          "position_m": [
+            [
+              4.000000153076353,
+              -1.506562643783497,
+              1.0264815686014068
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.900000000000305,
+          "position_m": [
+            [
+              4.00000015390765,
+              -1.506671282940943,
+              1.0264815684673587
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.000000000000338,
+          "position_m": [
+            [
+              4.00000015546903,
+              -1.5067803012242962,
+              1.0264815681029738
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.100000000000372,
+          "position_m": [
+            [
+              4.0000001528872975,
+              -1.5068897150823428,
+              1.0264815678860626
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.200000000000405,
+          "position_m": [
+            [
+              4.000000153714685,
+              -1.5069995418890116,
+              1.026481567662467
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.300000000000439,
+          "position_m": [
+            [
+              4.000000155271734,
+              -1.5071098000374077,
+              1.0264815672034595
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.400000000000472,
+          "position_m": [
+            [
+              4.000000152686381,
+              -1.5072205089072885,
+              1.0264815668822906
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.500000000000505,
+          "position_m": [
+            [
+              4.000000153509094,
+              -1.5073316888332156,
+              1.0264815665504965
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.600000000000539,
+          "position_m": [
+            [
+              4.0000001533981155,
+              -1.5074433259084035,
+              1.0264816441766942
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.700000000000572,
+          "position_m": [
+            [
+              4.000000155367494,
+              -1.5075552070825156,
+              1.0264815713982534
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.800000000000606,
+          "position_m": [
+            [
+              4.000000161836569,
+              -1.5076672824993018,
+              1.0264779044607852
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.900000000000639,
+          "position_m": [
+            [
+              4.000000173539393,
+              -1.507779499868757,
+              1.0264778874450275
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.000000000000672,
+          "position_m": [
+            [
+              4.00000018329286,
+              -1.5078918708804119,
+              1.0264779499937247
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.100000000000706,
+          "position_m": [
+            [
+              4.000000191932775,
+              -1.5080044194549087,
+              1.0264780191986553
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.200000000000739,
+          "position_m": [
+            [
+              4.000000202313998,
+              -1.5081171632876058,
+              1.026478321871263
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.3000000000007725,
+          "position_m": [
+            [
+              4.000000213156319,
+              -1.5082301129452387,
+              1.0264786023174917
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.400000000000806,
+          "position_m": [
+            [
+              4.00000022356487,
+              -1.5083432889644481,
+              1.0264780328134078
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.500000000000839,
+          "position_m": [
+            [
+              4.000000235009604,
+              -1.5084567096324024,
+              1.0264780132565223
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.600000000000873,
+          "position_m": [
+            [
+              4.000000245653709,
+              -1.5085703866044424,
+              1.0264785690131877
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.700000000000906,
+          "position_m": [
+            [
+              4.000000255990764,
+              -1.5086843206439298,
+              1.0264783038775833
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.8000000000009395,
+          "position_m": [
+            [
+              4.000000266879048,
+              -1.5087985108033721,
+              1.0264785602954134
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.900000000000973,
+          "position_m": [
+            [
+              4.000000277429111,
+              -1.5089129737897355,
+              1.0264783050980444
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 8.000000000001005,
+          "position_m": [
+            [
+              4.000000288302838,
+              -1.509027727868191,
+              1.0264786099263277
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 8.10000000000095,
+          "position_m": [
+            [
+              4.000000299333806,
+              -1.5091427904983616,
+              1.0264782916493838
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 8.200000000000895,
+          "position_m": [
+            [
+              4.000000313247871,
+              -1.50925818238194,
+              1.026477909254424
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        }
+      ],
+      "peak_actuator_fraction": 1.0,
+      "max_external_applied_input": 0.0,
+      "motor_commands_sha256": "0d115d8c4f261940a9b160323992f9f5d5ff4e2f7de357520b8de3a38dd20e70"
+    },
+    {
+      "event": "bench",
+      "configuration_index": 7,
+      "selected_phase": "descent_4",
+      "grip_mode": "opposed",
+      "evaluation": "exact_configuration_release",
+      "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+      "source_table_sha256": "7786c018a84364e5f47d5d5f801fb44f6daa832509db625f08143ad27d79cc98",
+      "starting_configuration": 7,
+      "initial_root": [
+        4.0,
+        -1.6812421404093125,
+        0.5164847300330334,
+        0.5212184193134661,
+        -0.47784030739188577,
+        -0.4778403073918858,
+        -0.521218419313466
+      ],
+      "initial_joint_positions_rad": [
+        0.24627199291287924,
+        0.31205979679147966,
+        0.000545807922,
+        1.1772337476504826,
+        0.47641324140817265,
+        -0.02777007924776472,
+        0.24627199291287924,
+        -0.31205979679147966,
+        -0.000545807922,
+        1.1772337476504826,
+        0.47641324140817265,
+        0.02777007924776472,
+        0.0,
+        0.000154777836,
+        -0.1267758342713752,
+        0.5250554317215756,
+        0.6088805126014334,
+        -0.2559209882025717,
+        0.14733844979640093,
+        0.9971239570356275,
+        -0.002723272730583987,
+        0.730156102741946,
+        0.5250554317215756,
+        -0.6088805126014334,
+        0.2559209882025717,
+        0.14733844979640093,
+        -0.9971239570356275,
+        -0.002723272730583987,
+        -0.730156102741946,
+        0.00142121855,
+        0.38,
+        0.6975,
+        -1.35,
+        -0.8,
+        -1.35,
+        -0.8,
+        0.00142121855,
+        -0.38,
+        -0.6975,
+        1.35,
+        0.8,
+        1.35,
+        0.8
+      ],
+      "initial_load_positions_m": [
+        [
+          4.0,
+          -1.7,
+          0.6669999999999999
+        ]
+      ],
+      "load_offset_m": [
+        0.0,
+        -0.19,
+        -0.36
+      ],
+      "mass_kg": [
+        102.05828324999999
+      ],
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "rules_revision": "nfl-2026.9-dex3-1",
+      "judge_period_s": 0.002,
+      "elapsed_s": 1.9999999999998905,
+      "raw": null,
+      "maximum_payload_rise_m": [
+        0.0
+      ],
+      "minimum_payload_height_m": [
+        0.45127546553942577
+      ],
+      "bilateral_grip_s": 0.044000000000000025,
+      "observed_support_s": 0.08600000000000006,
+      "first_off_hooks_s": null,
+      "first_grounded_start_lockout_s": null,
+      "gripped_upright_bells_clear_s": 0.0,
+      "first_pickup_s": null,
+      "carry_distance_m": 0.0,
+      "carry_returned": false,
+      "attempts": [],
+      "trace": [
+        {
+          "t": 0.0,
+          "position_m": [
+            [
+              4.0,
+              -1.7,
+              0.6669999999999999
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": true,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.10000000000000007,
+          "position_m": [
+            [
+              3.999999899518575,
+              -1.700219892754394,
+              0.6187694080360735
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.20000000000000015,
+          "position_m": [
+            [
+              4.000024658941988,
+              -1.6856671578721616,
+              0.55829440171803
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.3000000000000002,
+          "position_m": [
+            [
+              3.9995184580949146,
+              -1.6571844594887288,
+              0.5138379534102112
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.4000000000000003,
+          "position_m": [
+            [
+              3.9988464884470085,
+              -1.650243728886324,
+              0.4542030110131353
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.5000000000000003,
+          "position_m": [
+            [
+              3.998846089824199,
+              -1.649726960029347,
+              0.45463758605233373
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.6000000000000004,
+          "position_m": [
+            [
+              3.998845398863737,
+              -1.6492089192941395,
+              0.45463598435090197
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.7000000000000005,
+          "position_m": [
+            [
+              3.9988447177755915,
+              -1.6486909740516933,
+              0.45463418658408644
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.8000000000000006,
+          "position_m": [
+            [
+              3.9988440465817705,
+              -1.648173121124616,
+              0.45463238834151865
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.9000000000000007,
+          "position_m": [
+            [
+              3.998843385170294,
+              -1.647655356701086,
+              0.4546305897338031
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0000000000000007,
+          "position_m": [
+            [
+              3.9988427334294725,
+              -1.6471376769719273,
+              0.4546287907731005
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0999999999999897,
+          "position_m": [
+            [
+              3.9988420912479627,
+              -1.646620078130875,
+              0.45462699147137653
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.1999999999999786,
+          "position_m": [
+            [
+              3.9988414585147543,
+              -1.6461025563745217,
+              0.45462519184045325
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.2999999999999676,
+          "position_m": [
+            [
+              3.998840835119172,
+              -1.6455851079022603,
+              0.4546233918920079
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.3999999999999566,
+          "position_m": [
+            [
+              3.998840220950861,
+              -1.645067728916224,
+              0.454621591637574
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.4999999999999456,
+          "position_m": [
+            [
+              3.9988396158997883,
+              -1.6445504156212378,
+              0.4546197910885409
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.5999999999999346,
+          "position_m": [
+            [
+              3.9988390198562267,
+              -1.6440331642247592,
+              0.45461799025615496
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.6999999999999236,
+          "position_m": [
+            [
+              3.9988384327107602,
+              -1.6435159709368223,
+              0.4546161891515188
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.7999999999999126,
+          "position_m": [
+            [
+              3.998837854354264,
+              -1.6429988319699862,
+              0.45461438778559204
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.8999999999999015,
+          "position_m": [
+            [
+              3.9988372846779088,
+              -1.6424817435392762,
+              0.45461258616919153
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.9999999999998905,
+          "position_m": [
+            [
+              3.998836723573146,
+              -1.6419647018621333,
+              0.45461078431299123
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        }
+      ],
+      "peak_actuator_fraction": 1.0,
+      "max_external_applied_input": 0.0,
+      "motor_commands_sha256": "6168f3ee7d645bff26624c53fa551fa544c320905978dadf7b9f5a8d4b226072"
+    },
+    {
+      "event": "bench",
+      "configuration_index": 4,
+      "selected_phase": "descent_1",
+      "grip_mode": "opposed",
+      "evaluation": "station_from_regulation_supports",
+      "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+      "source_table_sha256": "7786c018a84364e5f47d5d5f801fb44f6daa832509db625f08143ad27d79cc98",
+      "starting_configuration": 0,
+      "initial_root": [
+        4.0,
+        -1.7397559973918915,
+        0.4937337364771953,
+        0.44792531710438477,
+        -0.547140667741794,
+        -0.5471406677417942,
+        -0.44792531710438466
+      ],
+      "initial_joint_positions_rad": [
+        0.6584744201543425,
+        0.49048013205953406,
+        0.000545807922,
+        1.1963436195156196,
+        -0.8725186294670415,
+        -0.26140311881613154,
+        0.6584744201543425,
+        -0.49048013205953406,
+        -0.000545807922,
+        1.1963436195156196,
+        -0.8725186294670415,
+        0.26140311881613154,
+        0.0,
+        0.000154777836,
+        0.5199999809265136,
+        -1.619794254785008,
+        0.7349611496694978,
+        -0.46482593299327685,
+        1.3230388891470837,
+        0.7394275144337805,
+        -0.24358096374786753,
+        -0.040599448308645765,
+        -1.619794254785008,
+        -0.7349611496694978,
+        0.46482593299327685,
+        1.3230388891470837,
+        -0.7394275144337805,
+        -0.24358096374786753,
+        0.040599448308645765,
+        0.00142121855,
+        0.38,
+        0.6975,
+        -1.35,
+        -0.8,
+        -1.35,
+        -0.8,
+        0.00142121855,
+        -0.38,
+        -0.6975,
+        1.35,
+        0.8,
+        1.35,
+        0.8
+      ],
+      "initial_load_positions_m": [
+        [
+          4.0,
+          -1.51,
+          1.027
+        ]
+      ],
+      "load_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": [
+        102.05828324999999
+      ],
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "rules_revision": "nfl-2026.9-dex3-1",
+      "judge_period_s": 0.002,
+      "elapsed_s": 8.200000000000895,
+      "raw": null,
+      "maximum_payload_rise_m": [
+        0.0
+      ],
+      "minimum_payload_height_m": [
+        1.0262188913970314
+      ],
+      "bilateral_grip_s": 1.274000000000001,
+      "observed_support_s": 0.0,
+      "first_off_hooks_s": null,
+      "first_grounded_start_lockout_s": null,
+      "gripped_upright_bells_clear_s": 0.0,
+      "first_pickup_s": null,
+      "carry_distance_m": 0.0,
+      "carry_returned": false,
+      "attempts": [],
+      "trace": [
+        {
+          "t": 0.0,
+          "position_m": [
+            [
+              4.0,
+              -1.51,
+              1.027
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.10000000000000007,
+          "position_m": [
+            [
+              4.000000228097862,
+              -1.5099968996621786,
+              1.0264757522027774
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.20000000000000015,
+          "position_m": [
+            [
+              4.000000244909261,
+              -1.509964993714783,
+              1.0264785360774913
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.3000000000000002,
+          "position_m": [
+            [
+              4.00000026810756,
+              -1.5099060447181532,
+              1.0264788412743233
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.4000000000000003,
+          "position_m": [
+            [
+              4.00000028614547,
+              -1.509822894609344,
+              1.0264788833699254
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.5000000000000003,
+          "position_m": [
+            [
+              4.000000256755742,
+              -1.5097200513958282,
+              1.026478775786822
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.6000000000000004,
+          "position_m": [
+            [
+              4.000000231905853,
+              -1.5095993844486706,
+              1.0264788746984472
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.7000000000000005,
+          "position_m": [
+            [
+              4.000000213922876,
+              -1.5094620393246996,
+              1.0264787717337758
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.8000000000000006,
+          "position_m": [
+            [
+              4.000000185025505,
+              -1.509309785036298,
+              1.0264785273871295
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.9000000000000007,
+          "position_m": [
+            [
+              4.000000171390345,
+              -1.5091446945795444,
+              1.0264785911297243
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0000000000000007,
+          "position_m": [
+            [
+              4.000000163442554,
+              -1.5089676073246594,
+              1.026478616387362
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0999999999999897,
+          "position_m": [
+            [
+              4.0000001577063395,
+              -1.508779642611644,
+              1.0264788614831315
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.1999999999999786,
+          "position_m": [
+            [
+              4.00000015974174,
+              -1.5085821472360228,
+              1.0264796157588771
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.2999999999999676,
+          "position_m": [
+            [
+              4.000000155512902,
+              -1.5083758289117721,
+              1.0264785678975545
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.3999999999999566,
+          "position_m": [
+            [
+              4.000000146467607,
+              -1.508160752342116,
+              1.0264781924533843
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.4999999999999456,
+          "position_m": [
+            [
+              4.000000147038976,
+              -1.5079392912288787,
+              1.0264781984041467
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.5999999999999346,
+          "position_m": [
+            [
+              4.000000155555557,
+              -1.5077157970111772,
+              1.0264778909523706
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.6999999999999236,
+          "position_m": [
+            [
+              4.000000165490799,
+              -1.5074927673638558,
+              1.0264809449004273
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.7999999999999126,
+          "position_m": [
+            [
+              4.00000016589584,
+              -1.5072699591229886,
+              1.0264815964450233
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.8999999999999015,
+          "position_m": [
+            [
+              4.0000001659695466,
+              -1.5070475993194536,
+              1.0264815952783335
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 1.9999999999998905,
+          "position_m": [
+            [
+              4.000000165425956,
+              -1.5068256681630199,
+              1.0264815557349343
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.0999999999998797,
+          "position_m": [
+            [
+              4.000000164941723,
+              -1.5066039687036445,
+              1.0264815917137493
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.1999999999998687,
+          "position_m": [
+            [
+              4.0000001650085695,
+              -1.5063826382847512,
+              1.02648159020727
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.2999999999998577,
+          "position_m": [
+            [
+              4.000000161130994,
+              -1.506168502919539,
+              1.0264815992343832
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.3999999999998467,
+          "position_m": [
+            [
+              4.000000161212858,
+              -1.5059588148097351,
+              1.0264815889507968
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.4999999999998357,
+          "position_m": [
+            [
+              4.000000141529308,
+              -1.5057518226839715,
+              1.0264816592653627
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.5999999999998247,
+          "position_m": [
+            [
+              4.000000163972087,
+              -1.5055568843127192,
+              1.0264816416566658
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.6999999999998137,
+          "position_m": [
+            [
+              4.000000201398409,
+              -1.5053771540701584,
+              1.0264816799430347
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.7999999999998026,
+          "position_m": [
+            [
+              4.0000002260446506,
+              -1.505214989217634,
+              1.0264818074552946
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.8999999999997916,
+          "position_m": [
+            [
+              4.000000246035581,
+              -1.50508006226807,
+              1.0264818391265795
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 2.9999999999997806,
+          "position_m": [
+            [
+              4.000000261024268,
+              -1.5049754397540176,
+              1.0264816386953302
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.0999999999997696,
+          "position_m": [
+            [
+              4.00000027264806,
+              -1.5048881576219988,
+              1.0264814994918932
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.1999999999997586,
+          "position_m": [
+            [
+              4.000000280618665,
+              -1.504813513114013,
+              1.0264814428341642
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.2999999999997476,
+          "position_m": [
+            [
+              4.000000282209873,
+              -1.5047553980143842,
+              1.0264812275458388
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.3999999999997366,
+          "position_m": [
+            [
+              4.000000273486478,
+              -1.5047194765830085,
+              1.0264811464998567
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.4999999999997256,
+          "position_m": [
+            [
+              4.000000274768229,
+              -1.504701836077624,
+              1.026483958498911
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.5999999999997145,
+          "position_m": [
+            [
+              4.000000283625764,
+              -1.5047019013940823,
+              1.0264843059727577
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.6999999999997035,
+          "position_m": [
+            [
+              4.000000281529017,
+              -1.504742172712712,
+              1.0264823314804528
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.7999999999996925,
+          "position_m": [
+            [
+              4.000000277707458,
+              -1.5048230943488425,
+              1.0264817620918347
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.8999999999996815,
+          "position_m": [
+            [
+              4.000000280930213,
+              -1.504930393268395,
+              1.0264819977493185
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 3.9999999999996705,
+          "position_m": [
+            [
+              4.000000285216543,
+              -1.5050728151745811,
+              1.0264816451549668
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.099999999999704,
+          "position_m": [
+            [
+              4.000000305936694,
+              -1.5052277389696043,
+              1.0264813661137182
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.199999999999737,
+          "position_m": [
+            [
+              4.000000324151505,
+              -1.505385692907578,
+              1.0264821277524
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.299999999999771,
+          "position_m": [
+            [
+              4.000000328992194,
+              -1.5055457369795568,
+              1.026481570503885
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.399999999999804,
+          "position_m": [
+            [
+              4.000000332500081,
+              -1.505705916782695,
+              1.026481572300263
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.4999999999998375,
+          "position_m": [
+            [
+              4.0000003307862855,
+              -1.5058664659497991,
+              1.0264815621602983
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.599999999999871,
+          "position_m": [
+            [
+              4.000000329188261,
+              -1.5060282239434768,
+              1.0264815718111164
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.699999999999904,
+          "position_m": [
+            [
+              4.000000332692085,
+              -1.506190227940964,
+              1.0264815715819307
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.799999999999938,
+          "position_m": [
+            [
+              4.000000330680445,
+              -1.50635249609745,
+              1.0264815695998744
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 4.899999999999971,
+          "position_m": [
+            [
+              4.000000329316254,
+              -1.506515074421525,
+              1.0264815678130552
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.000000000000004,
+          "position_m": [
+            [
+              4.000000332148419,
+              -1.506678008338531,
+              1.0264815646734797
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.100000000000038,
+          "position_m": [
+            [
+              4.000000329873347,
+              -1.5068413224164725,
+              1.0264815640614013
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.200000000000071,
+          "position_m": [
+            [
+              4.000000329136302,
+              -1.5070050416563399,
+              1.0264815632883353
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.300000000000105,
+          "position_m": [
+            [
+              4.000000331864398,
+              -1.50716919319015,
+              1.0264815625962442
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.400000000000138,
+          "position_m": [
+            [
+              4.000000329580096,
+              -1.507333806291476,
+              1.0264815617061256
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.500000000000171,
+          "position_m": [
+            [
+              4.000000329140355,
+              -1.5074988460633458,
+              1.0264815704903627
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.600000000000205,
+          "position_m": [
+            [
+              4.000000331181619,
+              -1.5076641010582736,
+              1.026478100733167
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.700000000000238,
+          "position_m": [
+            [
+              4.000000343551617,
+              -1.5078295032850753,
+              1.0264779745524377
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.800000000000272,
+          "position_m": [
+            [
+              4.000000355673337,
+              -1.5079950755186853,
+              1.026477932172145
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 5.900000000000305,
+          "position_m": [
+            [
+              4.000000366951493,
+              -1.5081608404285436,
+              1.0264779665503787
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.000000000000338,
+          "position_m": [
+            [
+              4.000000378570969,
+              -1.5083268228563718,
+              1.0264778862093964
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.100000000000372,
+          "position_m": [
+            [
+              4.000000387780191,
+              -1.5084930458305774,
+              1.0264779558413213
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.200000000000405,
+          "position_m": [
+            [
+              4.00000039715262,
+              -1.508659529339607,
+              1.0264783100658366
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.300000000000439,
+          "position_m": [
+            [
+              4.000000407599034,
+              -1.5088262753396364,
+              1.0264783166585658
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.400000000000472,
+          "position_m": [
+            [
+              4.000000419152657,
+              -1.5089932949750013,
+              1.0264779987847674
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.500000000000505,
+          "position_m": [
+            [
+              4.0000004296969,
+              -1.5091606208700223,
+              1.0264782484868413
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.600000000000539,
+          "position_m": [
+            [
+              4.000000440229814,
+              -1.5093282833747959,
+              1.0264780091328927
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.700000000000572,
+          "position_m": [
+            [
+              4.000000450495759,
+              -1.5094963053777342,
+              1.0264783178619608
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.800000000000606,
+          "position_m": [
+            [
+              4.0000004655283465,
+              -1.5096647132370777,
+              1.026478111241468
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 6.900000000000639,
+          "position_m": [
+            [
+              4.000000475341128,
+              -1.5098335390512032,
+              1.02647793902201
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.000000000000672,
+          "position_m": [
+            [
+              4.000000485310102,
+              -1.5100028097077278,
+              1.0264779093895327
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.100000000000706,
+          "position_m": [
+            [
+              4.000000493470439,
+              -1.5101725619003545,
+              1.0264786014163818
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.200000000000739,
+          "position_m": [
+            [
+              4.000000506845833,
+              -1.510342828440669,
+              1.0264779989973734
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.3000000000007725,
+          "position_m": [
+            [
+              4.000000517722636,
+              -1.5105136413335143,
+              1.0264778700122215
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.400000000000806,
+          "position_m": [
+            [
+              4.000000528200376,
+              -1.510685046343999,
+              1.0264793886722812
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.500000000000839,
+          "position_m": [
+            [
+              4.000000528647254,
+              -1.5108571327692568,
+              1.0264781102718965
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.600000000000873,
+          "position_m": [
+            [
+              4.0000004964814515,
+              -1.5110298554602826,
+              1.0264799187317386
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.700000000000906,
+          "position_m": [
+            [
+              4.000000464196002,
+              -1.511203123224786,
+              1.0264816828999626
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.8000000000009395,
+          "position_m": [
+            [
+              4.000000467187357,
+              -1.5113769873410106,
+              1.0264817810412725
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 7.900000000000973,
+          "position_m": [
+            [
+              4.000000471559674,
+              -1.5115516542641965,
+              1.02648177812608
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 8.000000000001005,
+          "position_m": [
+            [
+              4.0000004759221115,
+              -1.5117271682253406,
+              1.0264817750163509
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 8.10000000000095,
+          "position_m": [
+            [
+              4.000000480274753,
+              -1.511903573137269,
+              1.0264817717029964
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 8.200000000000895,
+          "position_m": [
+            [
+              4.000000484617272,
+              -1.512080914172998,
+              1.026481768174737
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": true,
+          "one_hook": false,
+          "locked": true,
+          "chest_contact": false,
+          "phase": "setup"
+        }
+      ],
+      "peak_actuator_fraction": 1.0,
+      "max_external_applied_input": 0.0,
+      "motor_commands_sha256": "91f45b530ced16b097a39666da9328ec8c8136c2c894ee3310f1d8c8ed93f7c4"
+    },
+    {
+      "event": "bench",
+      "configuration_index": 4,
+      "selected_phase": "descent_1",
+      "grip_mode": "opposed",
+      "evaluation": "exact_configuration_release",
+      "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+      "source_table_sha256": "7786c018a84364e5f47d5d5f801fb44f6daa832509db625f08143ad27d79cc98",
+      "starting_configuration": 4,
+      "initial_root": [
+        4.0,
+        -1.8389171088758267,
+        0.5165010095031292,
+        0.5212672175130658,
+        -0.47778707385841457,
+        -0.4777870738584147,
+        -0.5212672175130658
+      ],
+      "initial_joint_positions_rad": [
+        0.24605256347316667,
+        0.3120739334827494,
+        0.000545807922,
+        1.1772916625181435,
+        0.47636351999925053,
+        -0.027767032761283998,
+        0.24605256347316667,
+        -0.3120739334827494,
+        -0.000545807922,
+        1.1772916625181435,
+        0.47636351999925053,
+        0.027767032761283998,
+        0.0,
+        0.000154777836,
+        -0.12704375775317936,
+        -0.554920053078107,
+        0.6901534736834634,
+        -0.30870952581342004,
+        0.4883803733142225,
+        0.7852589634944784,
+        0.05281482691186134,
+        -0.010894812063376542,
+        -0.554920053078107,
+        -0.6901534736834634,
+        0.30870952581342004,
+        0.4883803733142225,
+        -0.7852589634944784,
+        0.05281482691186134,
+        0.010894812063376542,
+        0.00142121855,
+        0.38,
+        0.6975,
+        -1.35,
+        -0.8,
+        -1.35,
+        -0.8,
+        0.00142121855,
+        -0.38,
+        -0.6975,
+        1.35,
+        0.8,
+        1.35,
+        0.8
+      ],
+      "initial_load_positions_m": [
+        [
+          4.0,
+          -1.7,
+          0.9069999999999999
+        ]
+      ],
+      "load_offset_m": [
+        0.0,
+        -0.19,
+        -0.12
+      ],
+      "mass_kg": [
+        102.05828324999999
+      ],
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "rules_revision": "nfl-2026.9-dex3-1",
+      "judge_period_s": 0.002,
+      "elapsed_s": 1.9999999999998905,
+      "raw": null,
+      "maximum_payload_rise_m": [
+        0.0
+      ],
+      "minimum_payload_height_m": [
+        0.5741391272472914
+      ],
+      "bilateral_grip_s": 0.004,
+      "observed_support_s": 0.19600000000000015,
+      "first_off_hooks_s": null,
+      "first_grounded_start_lockout_s": null,
+      "gripped_upright_bells_clear_s": 0.0,
+      "first_pickup_s": null,
+      "carry_distance_m": 0.0,
+      "carry_returned": false,
+      "attempts": [],
+      "trace": [
+        {
+          "t": 0.0,
+          "position_m": [
+            [
+              4.0,
+              -1.7,
+              0.9069999999999999
+            ]
+          ],
+          "bilateral_grip": true,
+          "support": true,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.10000000000000007,
+          "position_m": [
+            [
+              3.999999863772676,
+              -1.7012578113637833,
+              0.8612273822719165
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": true,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.20000000000000015,
+          "position_m": [
+            [
+              4.000001714175193,
+              -1.7085572662415776,
+              0.7367144337093708
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": true,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": false,
+          "phase": "setup"
+        },
+        {
+          "t": 0.3000000000000002,
+          "position_m": [
+            [
+              3.999924169736654,
+              -1.7226276424513611,
+              0.5775546408564199
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 0.4000000000000003,
+          "position_m": [
+            [
+              3.9998903053512587,
+              -1.7391010903371222,
+              0.583316017901668
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 0.5000000000000003,
+          "position_m": [
+            [
+              3.9997870652630123,
+              -1.724411405130036,
+              0.5840191881928796
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 0.6000000000000004,
+          "position_m": [
+            [
+              4.00154874215868,
+              -1.7226011421819774,
+              0.5843521577319369
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 0.7000000000000005,
+          "position_m": [
+            [
+              4.003002432963325,
+              -1.7308596920216164,
+              0.5847567289788707
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 0.8000000000000006,
+          "position_m": [
+            [
+              3.9968893782326487,
+              -1.7248157003995896,
+              0.584682823878538
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 0.9000000000000007,
+          "position_m": [
+            [
+              4.000180553494683,
+              -1.7335208255047991,
+              0.5839275366936068
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0000000000000007,
+          "position_m": [
+            [
+              3.9961902437193895,
+              -1.7471904001325442,
+              0.5837590979570778
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.0999999999999897,
+          "position_m": [
+            [
+              3.992506362939568,
+              -1.7497415659004294,
+              0.584646034362256
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.1999999999999786,
+          "position_m": [
+            [
+              4.005614567139248,
+              -1.7332223771593702,
+              0.5864451910430004
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.2999999999999676,
+          "position_m": [
+            [
+              4.018049990475035,
+              -1.7235917847425886,
+              0.5904811809910167
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.3999999999999566,
+          "position_m": [
+            [
+              4.021175974635837,
+              -1.7435303766874377,
+              0.5840942940650545
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.4999999999999456,
+          "position_m": [
+            [
+              4.004630445238404,
+              -1.761980160841561,
+              0.5879008081140872
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.5999999999999346,
+          "position_m": [
+            [
+              3.9830288370963163,
+              -1.7676171437083783,
+              0.5924957003725623
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.6999999999999236,
+          "position_m": [
+            [
+              3.9765420095560224,
+              -1.7757516402516111,
+              0.5908447739040416
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.7999999999999126,
+          "position_m": [
+            [
+              4.008438415853276,
+              -1.7551224993732437,
+              0.5842721100423441
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.8999999999999015,
+          "position_m": [
+            [
+              4.046454272143689,
+              -1.7557240885684047,
+              0.5892220452597505
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        },
+        {
+          "t": 1.9999999999998905,
+          "position_m": [
+            [
+              4.052875313783611,
+              -1.7861639210935427,
+              0.5867352779625199
+            ]
+          ],
+          "bilateral_grip": false,
+          "support": false,
+          "racked": false,
+          "one_hook": false,
+          "locked": false,
+          "chest_contact": true,
+          "phase": "setup"
+        }
+      ],
+      "peak_actuator_fraction": 1.0,
+      "max_external_applied_input": 0.0,
+      "motor_commands_sha256": "b48a9713fb65c46fb606e5cd0d79945781a72be08a8664e02159fd0fa18c3152"
+    }
+  ]
+}

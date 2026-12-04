@@ -1,0 +1,168 @@
+[
+  {
+    "id": "pft",
+    "title": "US Marine Corps Order 6100.13A, administrative change 5",
+    "edition": "2025-05-28",
+    "url": "https://www.marines.mil/Portals/1/Publications/MCO%206100.13A%20W%20ADMIN%20CH-5%20%28SECURED%29.pdf?ver=_Cd9D-v4wfAiMrAXq3Y-Mw%3D%3D",
+    "original_sha256": "e6aa1d9179b81d5f891015f1fda541d8eca4141777c0c5743ba73d4185261353",
+    "notes": "Reference link and original digest. The archived Chapter 2 print extract contains the physical fitness test.",
+    "local": "originals/usmc-pft-ch5-pages-25-48.pdf",
+    "local_sha256": "55b866a25b088844d38a7a852b9dac5032662efe984f113530735e8bf786ef4f"
+  },
+  {
+    "id": "aft",
+    "title": "Army Fitness Test Scoring Scales",
+    "edition": "2025-06-01",
+    "url": "https://www.army.mil/e2/downloads/rv7/aft/AFT_Scoring_Scales_250601.pdf",
+    "original_sha256": "572ee5afe149add73e951c404ee2f120cd98a2746b2888746a6012009a7c366d",
+    "notes": "Full score sheet.",
+    "local": "originals/us-army-aft-2025.pdf",
+    "local_sha256": "572ee5afe149add73e951c404ee2f120cd98a2746b2888746a6012009a7c366d"
+  },
+  {
+    "id": "aft-protocol",
+    "title": "ATP 7-22.01, Holistic Health and Fitness Testing, Chapter 2",
+    "edition": "2026-03-12",
+    "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46104-ATP_7-22.01-000-WEB-1.pdf",
+    "original_sha256": "0279c18eaca42d0c790596edda2c258c59679903f7ef2a6e25ddaa28743e0af2",
+    "notes": "Active Army Publishing Directorate record 1032672. Extract contains original PDF pages 29–53, printed pages 17–41. Local page 1 is original page 29. All 25 pages match the original text.",
+    "local": "originals/us-army-aft-atp-2026-ch2.pdf",
+    "local_sha256": "752e4dff0bce9488d8bff1bb62924107f866e7d2590fd95a8b33e867ce769355",
+    "equipment_extract": {
+      "local": "originals/us-army-aft-atp-2026-equipment.pdf",
+      "sha256": "a9acfc10f3945032ca0e7ac83248a7e9550e03879fa38016daa49b35b3e58057",
+      "original_pdf_pages": [
+        99,
+        100,
+        101,
+        102,
+        105,
+        106
+      ]
+    }
+  },
+  {
+    "id": "cn-adults",
+    "title": "National Physical Fitness Measurement Standards, adults",
+    "edition": "2023 revision",
+    "url": "https://www.sport.gov.cn/n315/n20001395/c25880704/part/25880716.pdf",
+    "original_sha256": "6327d3a27b581185774480df29df696e273c67508040537fce71765f3cb60d91",
+    "notes": "Source has all age sections. Adults are PDF pages 23–48.",
+    "local": "originals/cn-adults-2023.pdf",
+    "local_sha256": "6327d3a27b581185774480df29df696e273c67508040537fce71765f3cb60d91",
+    "redistributed": false,
+    "fetch": "python -m tools.fetch_originals"
+  },
+  {
+    "id": "navy",
+    "title": "US Navy Physical Readiness Program Guide 5A: Physical Readiness Test",
+    "edition": "2025-12",
+    "url": "https://www.mynavyhr.navy.mil/Portals/55/Support/Culture%20Resilience/Physical/Guide-5A%20Physical%20Readiness%20Test.pdf?ver=97swOWVD_k6Ef3b62F4Grg%3D%3D",
+    "original_sha256": "35891620084cf5e01390940b0ad4262f519862494f504304d1e670fb78463f80",
+    "notes": "Score tables 4-1 and 4-2 retain altitude and test modality.",
+    "local": "originals/us-navy-prt-5a-2025-12.pdf",
+    "local_sha256": "35891620084cf5e01390940b0ad4262f519862494f504304d1e670fb78463f80"
+  },
+  {
+    "id": "air",
+    "title": "USAF Physical Fitness Readiness Assessment scoring charts",
+    "edition": "2026-03-17",
+    "url": "https://www.afpc.af.mil/Portals/70/documents/FITNESS/Tab%202.%20PFRA%20Scoring%20Charts%2C%20cao%2017%20Mar%2026.pdf",
+    "original_sha256": "24052f9a00b6b6ae944d22d9fc11654f9bb9005fd248ac4f72e3909115a593a1",
+    "notes": "March 2026 PFRA chart, including two-mile run.",
+    "local": "originals/us-air-force-pfra-2026-03.pdf",
+    "local_sha256": "24052f9a00b6b6ae944d22d9fc11654f9bb9005fd248ac4f72e3909115a593a1"
+  },
+  {
+    "id": "school",
+    "title": "National Student Physical Health Standard",
+    "edition": "2014 revision",
+    "url": "https://www.moe.gov.cn/jyb_xxgk/xxgk/neirong/fenlei/sxml_twyjy/twyjy_tyws/tyws_xgzc/201407/W020261126526399781367.doc",
+    "original_sha256": "fa464901b244679c9dbb40789de69797dea236a79e15dfbe970519a7c4637d46",
+    "notes": "The issuing ministry provides a Word original. The additional PDF fixes the pagination used for audits.",
+    "local": "originals/cn-school-2014.doc",
+    "local_sha256": "fa464901b244679c9dbb40789de69797dea236a79e15dfbe970519a7c4637d46",
+    "redistributed": false,
+    "fetch": "python -m tools.fetch_originals"
+  },
+  {
+    "id": "athletics",
+    "title": "Chinese National Athlete Classification Standards for track and field",
+    "edition": "2026-08-19",
+    "url": "https://www.sport.gov.cn/jts/n4999/c29861878/part/29861988.pdf",
+    "original_sha256": "b573185dc9043bc1c704daed27cf86dd16bc51769a08d2f978739cbe09f4a3ec",
+    "notes": "Current athletics thresholds. Weightlifting in this release takes effect 2027-01-01.",
+    "local": "originals/cn-athlete-2026.pdf",
+    "local_sha256": "b573185dc9043bc1c704daed27cf86dd16bc51769a08d2f978739cbe09f4a3ec",
+    "redistributed": false,
+    "fetch": "python -m tools.fetch_originals"
+  },
+  {
+    "id": "weightlifting",
+    "title": "Chinese National Athlete Classification Standards for weightlifting",
+    "edition": "effective 2025-01-01",
+    "url": "https://www.sport.gov.cn/jts/n4999/c28234029/part/28282167.pdf",
+    "original_sha256": "d33f5e0c07aa15d5eab7ee9e32f5c12278bc8f86b334a0748ec86df33bbc134e",
+    "notes": "Current weightlifting total through December 2026.",
+    "local": "originals/cn-athlete-2025.pdf",
+    "local_sha256": "d33f5e0c07aa15d5eab7ee9e32f5c12278bc8f86b334a0748ec86df33bbc134e",
+    "redistributed": false,
+    "fetch": "python -m tools.fetch_originals"
+  },
+  {
+    "id": "evsk",
+    "title": "Russian Ministry of Sport, EVSK powerlifting appendix",
+    "edition": "2026–2029",
+    "url": "https://storage.minsport.gov.ru/cms-uploads/cms/Pauerlifting_14a096680d.xls",
+    "original_sha256": "797fbe923e3e247b5bd5dd11a4cea0531c2da591790f393f11d62e95d75c395d",
+    "notes": "Official spreadsheet controls. The additional PDF provides a stable visual page reference.",
+    "local": "originals/ru-evsk-powerlifting-2026.xls",
+    "local_sha256": "797fbe923e3e247b5bd5dd11a4cea0531c2da591790f393f11d62e95d75c395d",
+    "redistributed": false,
+    "fetch": "python -m tools.fetch_originals"
+  },
+  {
+    "id": "ipf",
+    "title": "IPF Technical Rule Book, version 3",
+    "edition": "effective 2026-03-01",
+    "url": "https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf",
+    "original_sha256": "cf3aac6c4a231918217a3155a9fc34b766e35d6f8ec2bbf6da8af59ec1b37145",
+    "notes": "Federation document linked by digest. Supplies lift judgments and equipment requirements."
+  },
+  {
+    "id": "nfl-cohort",
+    "title": "NFL Scouting Combine results, nflverse / Pro Football Reference",
+    "edition": "2000–2026 excluding 2021, release asset 372509438",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/combine/combine.csv",
+    "original_sha256": "5648886b1bb9de8a0c42b05ee7b1d9cbe58897676caaa2f6a4a3d3c9228235bb",
+    "derived": "tables/nfl_combine.csv",
+    "notes": "Player event values lack a venue field. The six distributions aggregate all positions."
+  },
+  {
+    "id": "nfl-2026-schedule",
+    "title": "NFL Scouting Combine General Player Schedule",
+    "edition": "2026, updated 2025-11-21",
+    "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/documents/2026/2/25/2026_gen_sched.pdf",
+    "original_sha256": "313c63e275db1ed22c0a21dc846812f68b8b74cdd4699143ef168f20c6715964",
+    "notes": "Page 1, dated workout and next-day bench press by position. Copyright status not specified."
+  },
+  {
+    "id": "realsense-d400",
+    "title": "RealSense Camera 400 Series Product Family Datasheet",
+    "edition": "March 2026",
+    "url": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+    "original_sha256": "96cb5706bd879479bab36648bd3ec67f6338b4616d696dda55007f898182454f",
+    "notes": "Table 4-12, D43x at 848 × 480 Min-Z 195 mm. Manufacturer datasheet."
+  },
+  {
+    "id": "nba-cohort",
+    "title": "NBA Draft Combine Strength and Agility, NBA Stats and public hoopR release",
+    "edition": "Draft calendar years 2000–2026, stored as season end years 2001–2027",
+    "url": "https://www.nba.com/stats/draft/combine-strength-agility",
+    "release": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_draft_combine",
+    "original_digests": "nba-cohort-files.json",
+    "derived": "tables/nba_combine.csv",
+    "audit": "audits/nba-combine.json",
+    "notes": "Two NBA Stats endpoint exports, joined by player ID in each season. Five drills, separate year cohorts. The present-day comparator is the 2026 field."
+  }
+]

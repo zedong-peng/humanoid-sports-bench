@@ -1,0 +1,31 @@
+{
+  "official_url": "https://www.army.mil/e2/downloads/rv7/aft/AFT_Scoring_Scales_250601.pdf",
+  "pdf_sha256": "572ee5afe149add73e951c404ee2f120cd98a2746b2888746a6012009a7c366d",
+  "table_sha256": "828b25d7fc0647b1b076213a892bd43186eda5db2cdd6779dcf7bc078577ca18",
+  "pages_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "score_cells": 7940,
+  "numeric_cells": 6614,
+  "numeric_cells_by_event": {
+    "mdl": 409,
+    "hrp": 771,
+    "sdc": 2014,
+    "plk": 1420,
+    "run": 2000
+  },
+  "printed_dashes": 1326,
+  "identical_cells_repeated_across_page_breaks": 60,
+  "mismatches": 0,
+  "numeric_spotcheck_strata": "event, sex/scale and minimum age",
+  "sample_seed": 20261202,
+  "spotchecked_numeric_cells": 722,
+  "spotcheck_sha256": "ef76255da451ebff9cc6d33486ae76ba6dc5260093ead2336298d5415d79fcf0"
+}

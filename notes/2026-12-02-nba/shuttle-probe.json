@@ -1,0 +1,51 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "modified_lane_agility_time",
+  "limit_s": 220.0,
+  "elapsed_s": 16.07999999999667,
+  "end": "fell",
+  "state": "running",
+  "raw_s": null,
+  "gates_s": [
+    10.541999999999597,
+    15.907999999996623
+  ],
+  "max_forward_m": 0.0,
+  "best_one_second_forward_mps": 0.4007459160188098,
+  "two_mile_passing_pace_mps": null,
+  "airborne_samples_500hz": 384,
+  "peak_motor_force_fraction": 1.0,
+  "max_external_applied_input": 0.0,
+  "scene_sha256": "e253a62f7bcc385d382b0e7d2144a26d96ac964d8c835e54e1c585da6d66e56c",
+  "script_sha256": "50d2c8baf9bd7bcad72551e7df0e716f363a5ef9add1c5a65c83adf478d7106c",
+  "released_homie": {
+    "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+    "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+  },
+  "trace_txyz_m": [
+    [
+      0.02000000000000001,
+      -0.004581032063104118,
+      1.6129859306753562e-05,
+      0.8253834317871116
+    ],
+    [
+      5.020000000000011,
+      -0.3188501535257764,
+      1.3996229925756174,
+      0.8176476157426829
+    ],
+    [
+      10.019999999999886,
+      -0.2176402390148624,
+      2.417258146736383,
+      0.8233910376998032
+    ],
+    [
+      15.019999999997115,
+      -0.4891022737541171,
+      -0.8678507473682783,
+      0.8684909181997514
+    ]
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "evaluation": "instruction",
+  "sessions": {
+    "nfl": {
+      "groot17": {
+        "record": "nfl-groot30.json",
+        "record_sha256": "87be382685762e9cba865739ad5eefd6e1ba5c9cf2a0850177f8a958230119ae",
+        "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+        "rules": "nfl-2026.9-dex3-1",
+        "controller": "groot17",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "observation_window",
+        "termination": null,
+        "observation_limit_s": 30.0,
+        "arrivals_s": {
+          "vertical": 9.624000000000105
+        },
+        "suite_normalized": null,
+        "raw_total": null
+      },
+      "pi05": {
+        "record": "nfl-pi05.json",
+        "record_sha256": "36f51c9ea4d253db071004524df517cac12056a2477adde0a77586ca71b35bc1",
+        "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+        "rules": "nfl-2026.9-dex3-1",
+        "controller": "pi05",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": null,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null
+      },
+      "pd": {
+        "record": "nfl-pd.json",
+        "record_sha256": "7452f273a0b4f8dff2ca1f7499406fedffb80c39be12b1faa073cbf77b60fbcf",
+        "scene_sha256": "2cdcfb3f79dac22b4b5bf0e4840f0e691e490966474105c4b8d1b4751c5225f0",
+        "rules": "nfl-2026.9-dex3-1",
+        "controller": "pd",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "joint_pos at reset"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": null,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null
+      }
+    },
+    "aft": {
+      "groot17": {
+        "record": "aft-groot.json",
+        "record_sha256": "b0aed63f53f76cc5ae61d064261c9990e4ec8653a93c448d75a831b59610b1ea",
+        "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+        "rules": "aft-2026.7-dex3-1",
+        "controller": "groot17",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": null,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null
+      },
+      "pi05": {
+        "record": "aft-pi05.json",
+        "record_sha256": "94ed4c19945fd793049276ac85a3d9a9115f1b356d413ecabd06844aee0079cf",
+        "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+        "rules": "aft-2026.7-dex3-1",
+        "controller": "pi05",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "instruction",
+          "head RGB",
+          "joint positions and speeds",
+          "pelvis gyroscope",
+          "pelvis accelerometer via gravity filter"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": null,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null
+      },
+      "pd": {
+        "record": "aft-pd.json",
+        "record_sha256": "7ce7eff5fb2ed01b0ed6aca1b17e3d78d5a9f3195d90c37b4f0b301af4bdcc88",
+        "scene_sha256": "b6af3806bcf554573c541a5ac79f10ad5ae8ce2325dae2ce322dc68dab121f24",
+        "rules": "aft-2026.6-dex3-1",
+        "controller": "pd",
+        "robot": "unitree-g1-edu-29-dex3-1-v1",
+        "sensor_profile": "g1-29dof-d435i-usb3-mid360-v1",
+        "sensor_streams": [
+          "joint_pos at reset"
+        ],
+        "elapsed_s": 30.00000000001368,
+        "outcome": "finished_evaluation",
+        "termination": "adapter_withdrew_before_first_station",
+        "observation_limit_s": null,
+        "arrivals_s": {},
+        "suite_normalized": null,
+        "raw_total": null
+      }
+    }
+  },
+  "events": [
+    {
+      "suite": "nfl",
+      "event": "forty",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": true,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nfl",
+      "event": "bench",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "reps",
+          "score": null,
+          "observation_cutoff": true,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "reps",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "reps",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nfl",
+      "event": "vertical",
+      "controllers": {
+        "groot17": {
+          "status": "setup_incomplete",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": true,
+          "arrival_s": 9.624000000000105
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nfl",
+      "event": "broad_jump",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": true,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "in",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nfl",
+      "event": "cone",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": true,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "nfl",
+      "event": "shuttle",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": true,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "aft",
+      "event": "mdl",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "lb",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "lb",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "lb",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "aft",
+      "event": "hrp",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "reps",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "reps",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "reps",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "aft",
+      "event": "sdc",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "aft",
+      "event": "plk",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    },
+    {
+      "suite": "aft",
+      "event": "run",
+      "controllers": {
+        "groot17": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pi05": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        },
+        "pd": {
+          "status": "unreached",
+          "raw": null,
+          "unit": "s",
+          "score": null,
+          "observation_cutoff": false,
+          "arrival_s": null
+        }
+      }
+    }
+  ],
+  "not_applicable": {
+    "viral": "The released ball-task policy accepts images and robot state, with no task-instruction input.",
+    "lucky": "The released walker accepts a velocity command. Its gym adapter supplies a waypoint."
+  }
+}

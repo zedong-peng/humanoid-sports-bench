@@ -1,0 +1,214 @@
+{
+  "source_manifest_sha256": "8dd0dd1dbc4e4ce53f83110fe59b2a26f9cdfa0f354e4a2d03d1945561c708f5",
+  "table_sha256": "7e4dd1cf694f22c76e182ca5e0194425090469a2811ce549097e179c1fda670e",
+  "calendar_years": [
+    2000,
+    2026
+  ],
+  "player_years": 1873,
+  "counts_by_draft_year": {
+    "2000": {
+      "standing_vertical_leap": 59,
+      "max_vertical_leap": 60,
+      "lane_agility_time": 61,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 58
+    },
+    "2001": {
+      "standing_vertical_leap": 77,
+      "max_vertical_leap": 77,
+      "lane_agility_time": 76,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 77
+    },
+    "2002": {
+      "standing_vertical_leap": 73,
+      "max_vertical_leap": 73,
+      "lane_agility_time": 73,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 72
+    },
+    "2003": {
+      "standing_vertical_leap": 72,
+      "max_vertical_leap": 71,
+      "lane_agility_time": 70,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 71
+    },
+    "2004": {
+      "standing_vertical_leap": 71,
+      "max_vertical_leap": 71,
+      "lane_agility_time": 71,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 71
+    },
+    "2005": {
+      "standing_vertical_leap": 72,
+      "max_vertical_leap": 72,
+      "lane_agility_time": 71,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 72
+    },
+    "2006": {
+      "standing_vertical_leap": 76,
+      "max_vertical_leap": 76,
+      "lane_agility_time": 76,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 76
+    },
+    "2007": {
+      "standing_vertical_leap": 75,
+      "max_vertical_leap": 75,
+      "lane_agility_time": 75,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 74
+    },
+    "2008": {
+      "standing_vertical_leap": 69,
+      "max_vertical_leap": 68,
+      "lane_agility_time": 68,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 68
+    },
+    "2009": {
+      "standing_vertical_leap": 44,
+      "max_vertical_leap": 44,
+      "lane_agility_time": 44,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 44
+    },
+    "2010": {
+      "standing_vertical_leap": 44,
+      "max_vertical_leap": 45,
+      "lane_agility_time": 45,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 45
+    },
+    "2011": {
+      "standing_vertical_leap": 53,
+      "max_vertical_leap": 53,
+      "lane_agility_time": 50,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 53
+    },
+    "2012": {
+      "standing_vertical_leap": 56,
+      "max_vertical_leap": 56,
+      "lane_agility_time": 54,
+      "modified_lane_agility_time": 0,
+      "three_quarter_sprint": 55
+    },
+    "2013": {
+      "standing_vertical_leap": 52,
+      "max_vertical_leap": 52,
+      "lane_agility_time": 52,
+      "modified_lane_agility_time": 52,
+      "three_quarter_sprint": 52
+    },
+    "2014": {
+      "standing_vertical_leap": 50,
+      "max_vertical_leap": 50,
+      "lane_agility_time": 49,
+      "modified_lane_agility_time": 48,
+      "three_quarter_sprint": 48
+    },
+    "2015": {
+      "standing_vertical_leap": 44,
+      "max_vertical_leap": 44,
+      "lane_agility_time": 43,
+      "modified_lane_agility_time": 40,
+      "three_quarter_sprint": 44
+    },
+    "2016": {
+      "standing_vertical_leap": 44,
+      "max_vertical_leap": 44,
+      "lane_agility_time": 44,
+      "modified_lane_agility_time": 43,
+      "three_quarter_sprint": 43
+    },
+    "2017": {
+      "standing_vertical_leap": 52,
+      "max_vertical_leap": 52,
+      "lane_agility_time": 52,
+      "modified_lane_agility_time": 52,
+      "three_quarter_sprint": 52
+    },
+    "2018": {
+      "standing_vertical_leap": 56,
+      "max_vertical_leap": 56,
+      "lane_agility_time": 56,
+      "modified_lane_agility_time": 56,
+      "three_quarter_sprint": 56
+    },
+    "2019": {
+      "standing_vertical_leap": 58,
+      "max_vertical_leap": 58,
+      "lane_agility_time": 58,
+      "modified_lane_agility_time": 58,
+      "three_quarter_sprint": 58
+    },
+    "2020": {
+      "standing_vertical_leap": 36,
+      "max_vertical_leap": 36,
+      "lane_agility_time": 36,
+      "modified_lane_agility_time": 36,
+      "three_quarter_sprint": 36
+    },
+    "2021": {
+      "standing_vertical_leap": 55,
+      "max_vertical_leap": 55,
+      "lane_agility_time": 55,
+      "modified_lane_agility_time": 55,
+      "three_quarter_sprint": 55
+    },
+    "2022": {
+      "standing_vertical_leap": 51,
+      "max_vertical_leap": 51,
+      "lane_agility_time": 51,
+      "modified_lane_agility_time": 50,
+      "three_quarter_sprint": 50
+    },
+    "2023": {
+      "standing_vertical_leap": 57,
+      "max_vertical_leap": 57,
+      "lane_agility_time": 57,
+      "modified_lane_agility_time": 19,
+      "three_quarter_sprint": 57
+    },
+    "2024": {
+      "standing_vertical_leap": 77,
+      "max_vertical_leap": 77,
+      "lane_agility_time": 77,
+      "modified_lane_agility_time": 76,
+      "three_quarter_sprint": 77
+    },
+    "2025": {
+      "standing_vertical_leap": 73,
+      "max_vertical_leap": 73,
+      "lane_agility_time": 76,
+      "modified_lane_agility_time": 73,
+      "three_quarter_sprint": 76
+    },
+    "2026": {
+      "standing_vertical_leap": 71,
+      "max_vertical_leap": 71,
+      "lane_agility_time": 71,
+      "modified_lane_agility_time": 71,
+      "three_quarter_sprint": 71
+    }
+  },
+  "nonmissing": {
+    "standing_vertical_leap": 1617,
+    "max_vertical_leap": 1617,
+    "lane_agility_time": 1611,
+    "modified_lane_agility_time": 729,
+    "three_quarter_sprint": 1611
+  },
+  "checked_numeric_cells": 7185,
+  "stratified_10pct_sample": 781,
+  "sample_seed": 20261202,
+  "sample_sha256": "c2baf53fdccc09b1524785934f80ad5aa6af922f6f9aaca67959d1ba460ed9c3",
+  "mismatches": 0,
+  "population": "Official NBA Combine participants by draft calendar year, as archived by hoopR. Keep years separate; 2020 used local NBA team facilities.",
+  "comparison": "DraftCombineDrillResults and DraftCombineStats from the same NBA reporting system."
+}

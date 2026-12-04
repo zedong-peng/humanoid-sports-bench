@@ -1,0 +1,43 @@
+{
+  "policy": "lucky",
+  "probe_limit_s": 20.0,
+  "target_distance_m": 50.0,
+  "sim_s": 1.3799999999999588,
+  "wall_s": 1.894624076783657,
+  "input_file_sha256": {
+    "g1.xml": "f2fed7e512b12f9817b37e95885b14ee182788bcf1eb4491e12aef382dcc5eab",
+    "model_config.json": "32f6ab3da720f5d906a556c2317d442ef0df4de54d1424400fbcc1d2374ce9bf",
+    "walker.onnx": "bdcbe1a754502d1a31f3d4cdcddfc95f9fe7ab3586f3ad08f154f3a2ce502fa8",
+    "walker.onnx.data": "490486facd6b5429ba57b98e7ef586749019080fa94840303884046bd51b8271",
+    "right_reacher.onnx": "f7f5db4de51ee26336ad33fa05578e1ca78a65c2301a273290ccba311a62e83e",
+    "right_reacher.onnx.data": "e6205079f8526f0b56d6582ba44877686f9a765133267132717da8670313872b"
+  },
+  "start_signal_s": 0.0,
+  "crossed_start_s": 1.006501004810305,
+  "fall_s": 1.3799999999999588,
+  "final_forward_displacement_m": 0.3646829589310625,
+  "best_course_progress_m": 0.1846829589310625,
+  "max_forward_mps_1s": 0.3007278658544103,
+  "max_forward_mps_5s": null,
+  "qualified_short_finish_s": null,
+  "mean_mps_from_signal": null,
+  "passing_speed_mps": 2.8738285714285716,
+  "three_mile_status": "incomplete",
+  "measured_full_course_s": null,
+  "pelvis_xyz_every_second": [
+    [
+      0.0,
+      -0.18,
+      -7.0,
+      0.78371785
+    ],
+    [
+      1.0000000000000007,
+      -0.003652445178992723,
+      -7.120597210652927,
+      0.7940269868827571
+    ]
+  ],
+  "mujoco": "3.10.0",
+  "numpy": "2.4.6"
+}

@@ -1,0 +1,100 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "hrp",
+  "rules_revision": "aft-2026.2",
+  "state": "complete",
+  "reason": "lost_foot_or_external_support",
+  "raw": 0,
+  "elapsed_s": 0.3740000000000003,
+  "transitions": [
+    [
+      0.05400000000000004,
+      "push"
+    ],
+    [
+      0.3740000000000003,
+      "complete"
+    ]
+  ],
+  "max_external_applied_input": 0.0,
+  "peak_motor_force_fraction": 0.23697380269193957,
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "script_sha256": "45a082aad286006941d56096ed1432a3437575e61dc2bb12391c4d3f189bcc6d",
+  "trace": [
+    {
+      "t": 0.0,
+      "phase": "setup",
+      "ground": [
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false
+    },
+    {
+      "t": 0.05400000000000004,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "hips",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": true,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false
+    },
+    {
+      "t": 0.20000000000000015,
+      "phase": "push",
+      "ground": [
+        "chest",
+        "left_foot",
+        "left_hand",
+        "left_thigh",
+        "right_foot",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": true,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false
+    },
+    {
+      "t": 0.3740000000000003,
+      "phase": "complete",
+      "ground": [
+        "chest",
+        "left_hand",
+        "left_thigh",
+        "right_hand",
+        "right_thigh"
+      ],
+      "prone": false,
+      "feet": false,
+      "tucked": true,
+      "aligned": true,
+      "bilateral_t": false,
+      "extended": false
+    }
+  ]
+}

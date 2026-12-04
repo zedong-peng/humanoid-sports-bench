@@ -1,0 +1,47 @@
+{
+  "evaluation": "frozen_adapter_tokenizer_audit",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "source": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/tokenizer.py",
+  "published_context_limit_tokens": 200,
+  "suites": {
+    "nfl": {
+      "source_record": "nfl-pi05.json",
+      "instruction_sha256": "ce98b0107ffafebf456e9a145c83eb4eaa991ebc70cd54278ca654fb438ea4ee",
+      "tokens_through_state_label": 90,
+      "decoded_prefix_when_over_cap": null,
+      "all_task_text_visible": true,
+      "state_values_reachable_in_prompt": true,
+      "record_sha256": "36f51c9ea4d253db071004524df517cac12056a2477adde0a77586ca71b35bc1"
+    },
+    "aft": {
+      "source_record": "aft-pi05.json",
+      "instruction_sha256": "c69293eaac20918b81820441fa22504f9165b95f2da9ba48f7e858fb993dc4ab",
+      "tokens_through_state_label": 205,
+      "decoded_prefix_when_over_cap": "Task: Complete the individual Army Fitness Test. Walk from the entrance to the yellow preparation area. Do the Army preparation drill in order: Bend and Reach, Rear Lunge, High Jumper, Rower, Squat Bender, Windmill, Forward Lunge, Prone Row, Bent-Leg Body Twist, Push-Up. Do five four-count repetitions each. Warm up at the marked hex bars for ten minutes. Choose your weight in pounds and deadlift three continuous repetitions. You may make a second attempt. On the blue area do as many hand-release T push-ups as you can in two minutes. On the white 25-meter lines complete the sprint, backward sled drag, lateral, two-kettlebell carry and sprint. Plank in the orange area. Rest five minutes after each of the first three events and ten minutes after the plank. At the road start, run out to the one-mile turn and back. Leave the equipment in place and return to",
+      "all_task_text_visible": false,
+      "state_values_reachable_in_prompt": false,
+      "observed_lengths_before_truncation": {
+        "258": 5,
+        "259": 15,
+        "260": 9,
+        "261": 1
+      },
+      "record_sha256": "94ed4c19945fd793049276ac85a3d9a9115f1b356d413ecabd06844aee0079cf"
+    },
+    "nba": {
+      "source_record": "nba-pi05.json",
+      "instruction_sha256": "da703d39f692e89fb934704c078e19cc5e7508e1110e1d2011e3c772a9bdb151",
+      "tokens_through_state_label": 171,
+      "decoded_prefix_when_over_cap": null,
+      "all_task_text_visible": true,
+      "state_values_reachable_in_prompt": true,
+      "record_sha256": "e225a620a2919f058cfcff61333cba128b18f96860c401ca7b3699b8b1b5ee28",
+      "observed_lengths_before_truncation": {
+        "224": 18,
+        "225": 7,
+        "226": 4,
+        "227": 1
+      }
+    }
+  }
+}

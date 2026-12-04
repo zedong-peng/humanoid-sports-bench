@@ -1,0 +1,2592 @@
+{
+  "worker": {
+    "model": "nvidia/G1-Factory-GR00T-1.7",
+    "checkpoint_revision": "e0f5a056257fc89b386b7584cd5978285c6a02de",
+    "isaac_groot_revision": "9c7e746b2cd37a810070a98ef41d290a07e806c2",
+    "qwen_config_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "verified_state_tensors": 1031,
+    "checkpoint_sha256": {
+      "config.json": "66980ca9049fc0823a724c0d1e01175c05d1cdb2eed995b3019db7023d329560",
+      "embodiment_id.json": "5e8611697dc90b7b7a92cf2a8da926275c16f5966c5eb109e0216c3c51af15a1",
+      "model-00001-of-00002.safetensors": "752feb9296920b47fe4dc30fa268679683382c359fadc41a19b7c142309e2d77",
+      "model-00002-of-00002.safetensors": "5637ad4c6dc408d592570d76283a4090c441754f8d735a306cc154186ab8372a",
+      "model.safetensors.index.json": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59",
+      "processor_config.json": "802f5fc6c2bf752c2217fea5fc59eeab80f13f40c65b1650291021e83bbf1699",
+      "statistics.json": "13d61d80e58be464378c9cd41c2ba5f3ebb174f8f3b24e660048e5fd9b66210e"
+    },
+    "qwen_config_git_blobs": {
+      "config.json": "0cd8c646eb55794594b14fefcd1d3acea5cc000f",
+      "chat_template.json": "e49e75bdda104c8de941eb20e0b3765184fb27bc",
+      "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "preprocessor_config.json": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "tokenizer.json": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "tokenizer_config.json": "d3d3763207692c78780f4bf42d4dadf49a5c8012",
+      "video_preprocessor_config.json": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    },
+    "device": "cpu",
+    "dtype": "torch.bfloat16",
+    "torch_threads": 2,
+    "worker_python": "3.12.16",
+    "accelerator": "CPU",
+    "cuda_runtime": null,
+    "backbone_attention": "sdpa",
+    "language_key": "annotation.human.task_description",
+    "versions": {
+      "torch": "2.9.0+cpu",
+      "torchvision": "0.24.0+cpu",
+      "transformers": "4.57.3",
+      "diffusers": "0.35.1",
+      "numpy": "1.26.4",
+      "pillow": "13.0.0",
+      "albumentations": "1.4.18",
+      "safetensors": "0.8.0"
+    },
+    "worker_sha256": "2faf46e846f4cfb1237e20c6a023849ce41793ebe60017e448ffa7ec544de5be"
+  },
+  "entry_point": "sports_bench:EmbodiedGym-StrengthStation-v0",
+  "control_hz": 50,
+  "simulation_versions": {
+    "gymnasium": "1.2.2",
+    "mujoco": "3.10.0",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "onnxruntime": "1.19.2"
+  },
+  "scene_sha256": "0b8ffa2c6e6df94170299c03066f41e87d4885475dc28b34fd9be302465d39f0",
+  "station_sha256": "f1a82d53dcde7a2ef58a0c21f1c8dd7c762e624a1e914ca026d82ab795a83281",
+  "adapter_sha256": "b6228ae1b1eeffd440ae75e282007a25afde0b0f4a1e8601626ed08051355890",
+  "runner_sha256": "7331971a843dbf444f1b6fbe0e7c117df36b766de444c18e881686f3212a90bc",
+  "homie_sha256": {
+    "walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+    "stand": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+  },
+  "start": "standing at each station, implement at rest",
+  "episodes": [
+    {
+      "exercise": "bench_press",
+      "instruction": "Lie back on the flat bench, unrack the 20 kg bar with both hands, bench press one full repetition, and rack it.",
+      "seed": 0,
+      "implement": "bench_bar",
+      "opening_mass_kg": 20.0,
+      "setup": {
+        "plates_per_side": []
+      },
+      "body_mass_kg": 34.3942352,
+      "contact_mu": {
+        "dumbbell_floor": 0.8,
+        "finger_pad": 0.8,
+        "bar_sleeve": 0.2,
+        "collar_cam": 0.75
+      },
+      "start_pelvis_xyz_m": [
+        -3.54,
+        2.923,
+        0.78371785
+      ],
+      "start_implement_xyz_m": [
+        -3.9,
+        3.223,
+        1.015
+      ],
+      "start_grip_site_to_centre_m": 0.40175917752291257,
+      "closest_grip_site_to_centre_m": 0.24086323362129627,
+      "target_contact_steps": 1,
+      "correct_grip_steps": 0,
+      "peak_upward_robot_support_N": 0.0,
+      "peak_implement_rise_m": 0.0,
+      "peak_implement_rise_while_gripped_m": 0.0,
+      "max_consecutive_supported_steps": 0,
+      "first_contact_s": 4.7,
+      "replay": {
+        "file": "groot17-replays/bench_press-00f2e2f4fb4b.npz",
+        "sha256": "00f2e2f4fb4bcb2f88b0b64a6f6627762492c2893b5d36b29decb5f5ab3f11d0",
+        "end_qpos_sha256": "e0b570c67a2febbb73cd5e3571e5aa9bd37f45a0c35ace84ad937dc274001301"
+      },
+      "status": "no_qualifying_grip",
+      "best_validated_kg": null,
+      "simulation_s": 30.0,
+      "steps": 1500,
+      "upright_at_end": true,
+      "homie_walk_steps": 1403,
+      "chunks": [
+        {
+          "step": 0,
+          "image_sha256": "8539bf107813586ff9efc068df3359c5c6828e59fd2844cbbbc48d103bb0f474",
+          "action_sha256": "eddab45b233a8d525dee5445d7bd44ed98c6d38391ee9517892e0177ee9cdc56",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.02087363600730896,
+            0.007376518100500107,
+            -0.013524048030376434
+          ],
+          "first_height_m": 0.712152361869812,
+          "inference_wall_s": 95.63939648866653
+        },
+        {
+          "step": 40,
+          "image_sha256": "1e12e620cb1aea75e26d0a52c6a6a1d267a092844741cb06d4b82ae7d7edf165",
+          "action_sha256": "974a04b4f20b1eb46edcc7aeb45d885b25d426bdd7c5477451fe2279b021f719",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2306743860244751,
+            0.005556941498070955,
+            0.014686946757137775
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 94.40819796174765
+        },
+        {
+          "step": 80,
+          "image_sha256": "90d24639e793ec243b88f59bfbeb66c143587acca49a284c95b79c30a11ba4ae",
+          "action_sha256": "120830f61d20ea3c92c8faa7e02a80fbc1f3f0165f3fa706809e10899128167e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.17505279183387756,
+            0.014654825441539288,
+            -0.004120382945984602
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 93.6015697978437
+        },
+        {
+          "step": 120,
+          "image_sha256": "b3a2adfffc482fec144619a987b4d925ec37344ec1ce3b19ed611746799c7810",
+          "action_sha256": "36d28fb4587b69c182046c360a3720f3dd68a70f8896c9db4e581091c6eab327",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.05161188542842865,
+            0.027391862124204636,
+            0.2892739474773407
+          ],
+          "first_height_m": 0.7230762243270874,
+          "inference_wall_s": 94.22229413688183
+        },
+        {
+          "step": 160,
+          "image_sha256": "b56bea636415578bbecdc407977bffb57f3ce0b66d1411fd0bf7fa5e171f6f09",
+          "action_sha256": "24ecb52ed843f7fcd3b7917eac750a947bcc8476ef59b60c4a19e549cf962c7c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3302077651023865,
+            0.0910770520567894,
+            -0.025043537840247154
+          ],
+          "first_height_m": 0.7205058932304382,
+          "inference_wall_s": 96.26698018237948
+        },
+        {
+          "step": 200,
+          "image_sha256": "740c506ceeb9dd20d42791c5f7d2e8b1059498909106f89f3bc0e89d894bbcff",
+          "action_sha256": "5aba8374eafc1f9e78f52d1d04bc7cdc374a808b64539654f2f24fc6abdee9c6",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.32630449533462524,
+            0.08015958964824677,
+            -0.005766024347394705
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 91.04413549602032
+        },
+        {
+          "step": 240,
+          "image_sha256": "813345c62b37d5592142eb37d2d9d0a4accdb45bb6e2e4e48175be9e1d68c442",
+          "action_sha256": "39762d62da5ea70ee08ad62ce3950f11e1ba763eaa933e8c4b7870d54f52db06",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4199829697608948,
+            0.02784675732254982,
+            0.5224848389625549
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 95.96345122903585
+        },
+        {
+          "step": 280,
+          "image_sha256": "2719e6e5dc29349c530329ee8b3e1dd91e84dae66548285e34cb82fd5111bdb0",
+          "action_sha256": "c7f057b94e4dd7187efa0e3f8c2ec1544202b0e0127a0ad084b810a27a66655d",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3711920976638794,
+            -0.039022691547870636,
+            0.024795886129140854
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 93.04860150068998
+        },
+        {
+          "step": 320,
+          "image_sha256": "876ece4897ff4ec0355a3fad92c2574b470d2b70dc61c9b985d3e875830c4544",
+          "action_sha256": "53ca862e5f1a72a5b3cea3d94b10453971094f1c34f9441c304b4ce4cb95101d",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3946117162704468,
+            0.07470086216926575,
+            -0.03327174484729767
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 89.09616943821311
+        },
+        {
+          "step": 360,
+          "image_sha256": "e3d382609f636f3552f0e85ab045397a309d11f005812d188713803292c5197f",
+          "action_sha256": "3bc71d4a00a7f33bbae7bcbfa9466271d0fe4e939fc046705a5dda5245c9e23a",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3711920976638794,
+            0.0583246685564518,
+            0.02503097802400589
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 91.54202442243695
+        },
+        {
+          "step": 400,
+          "image_sha256": "44ab748152317f39a7005041c4605a7be68db1ce61fd78dff3b7ae4a8632d933",
+          "action_sha256": "ff25fd27e4ae248c6f9c4fc986b8fd81a671d47919dcd16e11c1619370055802",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.48048365116119385,
+            0.044677842408418655,
+            -0.03374192863702774
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 94.44246802479029
+        },
+        {
+          "step": 440,
+          "image_sha256": "35c1e849efe64ec4efc5f73ea6730af325958bce271db81cd881a14c17a22b35",
+          "action_sha256": "d4debe79cf98df6901dbb64b448d4b5360b7990765bc9db0c4d6ebab354b08d7",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4648705720901489,
+            -0.019007345661520958,
+            -0.030450643971562386
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 94.1044264510274
+        },
+        {
+          "step": 480,
+          "image_sha256": "5215bb603903e007de73d7702c40c7766702d2393f6599830fde2dd71f1a2ff0",
+          "action_sha256": "862600b669fbd35df2c6c4173f47c79e426552bc0d2845306fb6e828d9fa5983",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.0964994877576828,
+            -0.06358697265386581,
+            0.027852077037096024
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 92.95356221869588
+        },
+        {
+          "step": 520,
+          "image_sha256": "6ee96737cede905609ec6e730fb1d520bf523f1c252c661de13f37ab817fd521",
+          "action_sha256": "7ccdfe01924e8b1935190344510bdc3a1118bca12dbfbd2dff306a9adeae5ae0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.449257493019104,
+            0.07561064511537552,
+            0.0993199273943901
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 90.19679005071521
+        },
+        {
+          "step": 560,
+          "image_sha256": "80a5c7d71e9bf30d5c2e5aa394c8e755d70d207f987f3274cdd06a0e85443800",
+          "action_sha256": "b69adee351d6894fc20b442e600153a82432e8674322a0707f8d5e5ff971aa71",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.19749659299850464,
+            -0.003540942445397377,
+            0.17266851663589478
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 94.24463589861989
+        },
+        {
+          "step": 600,
+          "image_sha256": "5171aaf7956c9270157ac59d250207c243017aea37614da9935ba2708dc240e8",
+          "action_sha256": "5302c8652c9528cd8380c348166c6ea7247a083b61a5413bec90adb5d4afb6eb",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.13602009415626526,
+            0.013745036907494068,
+            0.06499655544757843
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 93.0173774138093
+        },
+        {
+          "step": 640,
+          "image_sha256": "9dde98be46db0fb0563d4f61c338ba1c0a9e537c36b1ea38bdbe2341bbf1c676",
+          "action_sha256": "d7d99771fefdea468a75648a467775be6d15c769428f92830b7ec1e7b5d482d7",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3614339232444763,
+            -0.11726449429988861,
+            -0.011643314734101295
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 91.87624993547797
+        },
+        {
+          "step": 680,
+          "image_sha256": "bae788732e70303ac6f5a889ec9dffb319b0ca476494ebccbf435e403583abae",
+          "action_sha256": "632e931000202b5ce490a7f015ee8e8a2753bd7d30cecfd3ce29fc3fd79b0772",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.5,
+            -0.06631634384393692,
+            -0.011643314734101295
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 89.623559191823
+        },
+        {
+          "step": 720,
+          "image_sha256": "5b8b05281cca3d22a8edf0a4512afe49e780f5f8886232eb5b169dca5fcf2414",
+          "action_sha256": "72ce61c5b2785a876a012d16a8e993a66907394ae131ecd1f3b080f0924a1ab5",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.49219346046447754,
+            0.00373736466281116,
+            0.03819610923528671
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 84.28654754534364
+        },
+        {
+          "step": 760,
+          "image_sha256": "3574c91148c99a3ec66a5318361df2cefb60c7871d06ad543e7d524b9201e468",
+          "action_sha256": "4eebdf5b49ffd273a73cc9403cf0e543a9038c4fda3d044ebef889cf4f8add6e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.30093324184417725,
+            0.015564613975584507,
+            0.0367855578660965
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 84.36269143596292
+        },
+        {
+          "step": 800,
+          "image_sha256": "d6563978a81032fff687b3bf698f241d2f5291af3bfd633c788632098f950ec1",
+          "action_sha256": "91799dcaf8b441a7c50463a02b79a2350012d3122cee7d10b28685423870635b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45706403255462646,
+            0.11382175981998444,
+            0.10543230921030045
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 86.24315816164017
+        },
+        {
+          "step": 840,
+          "image_sha256": "7c3789a8c2faab9e6f1f5e8b5c767513e75a445bcf9f072f0ab11c4d6ea7b3d6",
+          "action_sha256": "09c821da05e95e55c93e812d8d7906b43145f605a9f5abd72d16931a264193d8",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4219346046447754,
+            0.027221277356147766,
+            -0.1715056151151657
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 84.88948942348361
+        },
+        {
+          "step": 880,
+          "image_sha256": "d905cfe534979c219e01cc660b6ca020acba8eded5e9516c082bfd007e2dd49c",
+          "action_sha256": "b464f53df1e57a40ea3bb098e01037ed0e53ac6a7a7522037908fbdb3b487fc6",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4648705720901489,
+            -0.04630099609494209,
+            0.17454925179481506
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 84.01077174767852
+        },
+        {
+          "step": 920,
+          "image_sha256": "75e96aef2cefc52b5c27973f0cd744bfaf78e2d8f0e31bbc130d5f70317b5c34",
+          "action_sha256": "46e4c747c8642cbdfa5769d1bfafc07ca13f9c3edde94d233035595c9db608aa",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.18676260113716125,
+            -0.111805759370327,
+            0.03725574165582657
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 82.31149063259363
+        },
+        {
+          "step": 960,
+          "image_sha256": "21fe83962f5c0f330d17471c7ae52d549df516cb3dc6a63f50e69e7a5b1b574d",
+          "action_sha256": "da84bf0d16f224819e1223312712263fc1e4a6e1816c6498871e3a6b4edff8b6",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45706403255462646,
+            -0.040842264890670776,
+            0.0485401377081871
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 85.5372254550457
+        },
+        {
+          "step": 1000,
+          "image_sha256": "ee8b25e989830aba538ae20e8f4840d5a10e3bbea91a90b34788248394533cf7",
+          "action_sha256": "c0748d21dbe87df624698ea731ed2827a5f59a84e6c82093cef629f7937bfc07",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.39070844650268555,
+            0.12291964143514633,
+            0.10496212542057037
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 85.85952655598521
+        },
+        {
+          "step": 1040,
+          "image_sha256": "ecdf2f4d6ff83aa193e3f2ec9ea852871c0c6d71089b3228e681129a8fac2805",
+          "action_sha256": "3411d60f61ad965d31fe3761831a3746c14e6ec5a866c711b7802fa8c4563371",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4453542232513428,
+            -0.061767399311065674,
+            0.0654667392373085
+          ],
+          "first_height_m": 0.7262890934944153,
+          "inference_wall_s": 85.19216721132398
+        },
+        {
+          "step": 1080,
+          "image_sha256": "9782f192d3b1655cff4ac2e63e973e07588e21784cd5ef1084525d0abbfb29e8",
+          "action_sha256": "1711c21369d94faba9075f844087e72b3748807fcc3335b9be5da13a9bb4fa23",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.5,
+            9.821102139540017e-05,
+            0.07722131907939911
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 85.59806744009256
+        },
+        {
+          "step": 1120,
+          "image_sha256": "407c307e17aa7e6f8c1e8843d6ebcbbbec7b110cc65c11b1518783de17a8a1c6",
+          "action_sha256": "5c89632cb4ba9dc1676bc1b268047ddefdc301de3d57495c75104e10d0bf2936",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.271658718585968,
+            0.027391862124204636,
+            0.7970718741416931
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 84.67859848588705
+        },
+        {
+          "step": 1160,
+          "image_sha256": "f2ff521c8830bfddd1e8911b2bd4d0d9a2bd472e25efafaf601e8ce75cb1565a",
+          "action_sha256": "14dbc85a7079cdd00adbe7362e1bec0e5d1f175d39dd59f29d350cf4a452e753",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.48048365116119385,
+            0.0269369687885046,
+            -0.004590566270053387
+          ],
+          "first_height_m": 0.7153652310371399,
+          "inference_wall_s": 85.58992134407163
+        },
+        {
+          "step": 1200,
+          "image_sha256": "13e7237daa70813d23ec0a03f89885a8c6d7aa7df47ab205b529c7ec0d50e919",
+          "action_sha256": "197821ae429abc73bf137d8d3808aa483677490f6573ccf5dcd989777423253c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2853201627731323,
+            -0.04721078649163246,
+            0.7180810570716858
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 81.767452634871
+        },
+        {
+          "step": 1240,
+          "image_sha256": "0808dc4a07e07389312d2f2fc152f2afda1b7309eb438c12b716ccce08b8f0b5",
+          "action_sha256": "02b5b6fcec4c4818227cfac6ab2ee9258db34be13399c7c346ef5c3755ad1e72",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45511239767074585,
+            -0.014003508724272251,
+            0.061705268919467926
+          ],
+          "first_height_m": 0.7153652310371399,
+          "inference_wall_s": 85.14817066118121
+        },
+        {
+          "step": 1280,
+          "image_sha256": "2059e7ba88f509e2503fa7e5aedb1d72c8206cba6a0460bdcfab002aa3f08212",
+          "action_sha256": "0a6725574a03919392d2b248d78f8d19b122447950b8aa237be15be0e39c91cf",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4512091279029846,
+            0.05013657361268997,
+            0.011865846812725067
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 84.58682856336236
+        },
+        {
+          "step": 1320,
+          "image_sha256": "50ff9a90497d0856e852fb5e35cb14d97cb4055edc40c9e4a9f6fa9235c402bd",
+          "action_sha256": "434d1f77d673aa08964ef1c07a24013d85c6050bdf7f142865ff3f582e16591b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4453542232513428,
+            -0.08633168786764145,
+            0.1500997245311737
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 83.7529806792736
+        },
+        {
+          "step": 1360,
+          "image_sha256": "ade0052f47b7c291ccd85cee61d6161b8a58f2a2bda5266c83c3810bef1bd455",
+          "action_sha256": "74b6d262345388d3b6b4970a993d3fdec7da36b2451162158e3a37fdd97e2425",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.44145095348358154,
+            -0.005360519513487816,
+            0.08333370089530945
+          ],
+          "first_height_m": 0.7205058932304382,
+          "inference_wall_s": 85.05106357112527
+        },
+        {
+          "step": 1400,
+          "image_sha256": "ca9f21224929b68e1c459eec094bdc039e5e3b23c932591dc1de66909edbbf3e",
+          "action_sha256": "55d10215e9f34666297652e71639e2a3f417eec408673ae068b1142620d95908",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4765803813934326,
+            0.056277643889188766,
+            0.32876935601234436
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 86.66239576041698
+        },
+        {
+          "step": 1440,
+          "image_sha256": "eefa023e95779d0003e92962ea41cf145e459e7d0292696f90b035eddef921e1",
+          "action_sha256": "5b7d532d65ece9ad9f67a43d01b70cb8813947c9d7f995cb000f465809424ce0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.19749659299850464,
+            -0.08269253373146057,
+            0.03913647308945656
+          ],
+          "first_height_m": 0.7140800952911377,
+          "inference_wall_s": 87.12438919395208
+        },
+        {
+          "step": 1480,
+          "image_sha256": "a4ec6e7d42f209ebe501ceed1c4c872176913b8a644726cfd1188dd8036e8be5",
+          "action_sha256": "1aba0b00b07e97a44dcaaca374ea5cf3180dbcfbd12c0dd1550b2ba3d43286fd",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4355960488319397,
+            -0.1745811551809311,
+            0.02738189324736595
+          ],
+          "first_height_m": 0.7243613600730896,
+          "inference_wall_s": 86.07524740323424
+        }
+      ]
+    },
+    {
+      "exercise": "back_squat",
+      "instruction": "Get under the 20 kg bar in the squat rack, support it on your upper back, squat below parallel, stand back up, and rack it.",
+      "seed": 0,
+      "implement": "squat_bar",
+      "opening_mass_kg": 20.0,
+      "setup": {
+        "plates_per_side": []
+      },
+      "body_mass_kg": 34.3942352,
+      "contact_mu": {
+        "dumbbell_floor": 0.8,
+        "finger_pad": 0.8,
+        "bar_sleeve": 0.2,
+        "collar_cam": 0.75
+      },
+      "start_pelvis_xyz_m": [
+        4.817,
+        -2.3,
+        0.78371785
+      ],
+      "start_implement_xyz_m": [
+        5.297,
+        -2.3,
+        1.425
+      ],
+      "start_grip_site_to_centre_m": 0.8132803848814719,
+      "closest_grip_site_to_centre_m": 0.5038268230285361,
+      "target_contact_steps": 0,
+      "correct_grip_steps": 0,
+      "peak_upward_robot_support_N": 0.0,
+      "peak_implement_rise_m": 0.0,
+      "peak_implement_rise_while_gripped_m": 0.0,
+      "max_consecutive_supported_steps": 0,
+      "first_contact_s": null,
+      "replay": {
+        "file": "groot17-replays/back_squat-8f7b41905913.npz",
+        "sha256": "8f7b41905913a2d2fcd0371d5983b7c3fccab73fdad71eff42fa8ee04e020b79",
+        "end_qpos_sha256": "7c8bec9f124660e0ce8d196f07543f679cbfcc02101eed0fab150f6e041cd019"
+      },
+      "status": "no_qualifying_grip",
+      "best_validated_kg": null,
+      "simulation_s": 30.0,
+      "steps": 1500,
+      "upright_at_end": true,
+      "homie_walk_steps": 1415,
+      "chunks": [
+        {
+          "step": 0,
+          "image_sha256": "fd9a521c967fe597951f89b68f87fd19dd54ad2d5fc645f7e9bdb9d594a83632",
+          "action_sha256": "66d241529715124a7454f3e3c92ea92e156fe1ca94c76236920d82f4f3489fbe",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.03892625868320465,
+            0.009196095168590546,
+            -0.013524048030376434
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 81.11992678418756
+        },
+        {
+          "step": 40,
+          "image_sha256": "13da31b00f01ffdf597584711490f7d94cb8445970338c979df70c81a178a78c",
+          "action_sha256": "ea4b8fc5dec1c9736554e71288ef5b3fe19e848eed5ded1ee4db9df28cd0743d",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.32630449533462524,
+            0.03285059332847595,
+            -0.004120382945984602
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 99.06043675169349
+        },
+        {
+          "step": 80,
+          "image_sha256": "81a7b6b3368f872136efe67161fd1c72dcf0edf705c9de360ab446ad1b2a4b6a",
+          "action_sha256": "9ec1866a4e141e62072ee8a0c614737c7e864be52c8a580068ca10c8c83aec50",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.36338555812835693,
+            -0.024466075003147125,
+            -0.06806530058383942
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 84.82068789750338
+        },
+        {
+          "step": 120,
+          "image_sha256": "58dced937326702a3f676fda83946a8ae2bd9711553f06463bcfaff6577d845b",
+          "action_sha256": "7d475b4933d75f7928ae9d05f2a1b205568ca18240972d99e8cfa6de63f5888a",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.36533719301223755,
+            0.11109239608049393,
+            0.0595894455909729
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 87.7826332822442
+        },
+        {
+          "step": 160,
+          "image_sha256": "41666e1b3c44f88ac3fdc942a83ea2ea3ee5c84ad499eec98173d84317713e4c",
+          "action_sha256": "3e122bdb092f77ac46cbda839914503ea18b9fa1e93e9fdea19cba7ebe8aebb1",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.41607969999313354,
+            0.12155496329069138,
+            -0.0699460357427597
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 84.58118007704616
+        },
+        {
+          "step": 200,
+          "image_sha256": "a198203f1bdc4d1e9880e8facecda3c2f0b2b77354268ad21ba13032abce5d48",
+          "action_sha256": "9a6966027691e56861ac2160cb2ff42cb90810d6f72b23418a0222277ee7c280",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4863385558128357,
+            0.08698300272226334,
+            -0.12072582542896271
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 86.73904771730304
+        },
+        {
+          "step": 240,
+          "image_sha256": "084433b58f8b86576207735a2abf49a67a013e4e61008555960bb3e77bb132b9",
+          "action_sha256": "16a7f623a267e961979a4979ee5c55b8d3ae211d1006b9891eb28143f1cf7fae",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4394993185997009,
+            -0.06540655344724655,
+            -0.05678090453147888
+          ],
+          "first_height_m": 0.712152361869812,
+          "inference_wall_s": 87.00045530498028
+        },
+        {
+          "step": 280,
+          "image_sha256": "3c1265dd9813e758fad2ed8193dfde9478dd4ee7eeb78645fb40b12841eda04f",
+          "action_sha256": "5e7142cb503e6c207fb860cfab9c117206ac58e5fdc8e96bede015ff18889244",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.46877384185791016,
+            -0.041752055287361145,
+            -0.008469577878713608
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 87.60194409638643
+        },
+        {
+          "step": 320,
+          "image_sha256": "6a152d2817256b7dce25d8ca8f6522f08ec8b77ccdda27616530dcfabf5551e8",
+          "action_sha256": "305751c72854a0fc77979383a979983971b8007d9a9d3fccbd85ffd92be279e3",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4590156674385071,
+            0.11928048729896545,
+            0.017508046701550484
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 88.5065075494349
+        },
+        {
+          "step": 360,
+          "image_sha256": "97f8259f24b20ae4533339c01c8fb979435fb000611fd29cf248cd1c2f706b04",
+          "action_sha256": "b6514deed2fa768331e9df50401b65430b2d278361194f4952e444fcf9cfd114",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.014042913913726807,
+            -0.03447374701499939,
+            0.06076490506529808
+          ],
+          "first_height_m": 0.7269316911697388,
+          "inference_wall_s": 86.28373435512185
+        },
+        {
+          "step": 400,
+          "image_sha256": "d085a5e1ae6d8e359534b1a60488a963d6509d6f30066e61145f71adcf32f7de",
+          "action_sha256": "39b85809db26047478ac054165f3ad8c61888c8b572456444b0e8d5cb92cb835",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.5,
+            0.05786977335810661,
+            0.05535779520869255
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 89.9767345637083
+        },
+        {
+          "step": 440,
+          "image_sha256": "952b0e95ff70ed1270e9a81e29df778b507e82aa979e8ccfa27ff0d0447f884e",
+          "action_sha256": "4ea1f56345910f7455b03c6abba68057b5200b37634f71b0efd114cdf45e16b5",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45316076278686523,
+            -0.07996316999197006,
+            -0.07558823376893997
+          ],
+          "first_height_m": 0.7153652310371399,
+          "inference_wall_s": 90.52440430596471
+        },
+        {
+          "step": 480,
+          "image_sha256": "569c5001440669f28487c0a40db7512c2ba9437e801c759e74c6b37cf1e67786",
+          "action_sha256": "ef0c21f1a5fe2b81d18bb68b25f690c4fc7317f90a0f9127c6838153a3eea922",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.13797172904014587,
+            -0.040842264890670776,
+            0.03725574165582657
+          ],
+          "first_height_m": 0.7140800952911377,
+          "inference_wall_s": 89.3898286446929
+        },
+        {
+          "step": 520,
+          "image_sha256": "1bd17901b835788951af04fdd4155273d41d624aa5c608c2b7c27868bd148c0f",
+          "action_sha256": "4f69cc2f29ad944ab3afc6dbedabf25208766c84bc75d51a21089c1eff62c1d9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.44145095348358154,
+            -0.03083459474146366,
+            -0.010702948085963726
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 89.74512311443686
+        },
+        {
+          "step": 560,
+          "image_sha256": "52e97f016de00a5e4b8670df6daf030f6c958b1a3f857b8747e7276b7d49a5c4",
+          "action_sha256": "f49a3fc1f918a0deee946311ef60d94b655a7f5965a8a5584380815237fe3e50",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.36338555812835693,
+            -0.059038035571575165,
+            0.013276397250592709
+          ],
+          "first_height_m": 0.7166504263877869,
+          "inference_wall_s": 87.02595806866884
+        },
+        {
+          "step": 600,
+          "image_sha256": "9753574a7af3e5fecc5c863d998c3f1ebb827c23d0923f9d868d38244232e75c",
+          "action_sha256": "dd8271eb0a681be5056d9645c875aaa4c7434a72954048441ecb96cf993b256e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24628746509552002,
+            -0.019007345661520958,
+            -0.015404780395328999
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 87.05570154264569
+        },
+        {
+          "step": 640,
+          "image_sha256": "264923bec5183d33a6637d709716d03e6a144df808337aa1b01e0c785ed209a0",
+          "action_sha256": "5d599412ebb42451035bff30939fafc08ba2d4955971ce61320f3df93fa30042",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2579972743988037,
+            -0.10634703189134598,
+            -0.006471299100667238
+          ],
+          "first_height_m": 0.7095820307731628,
+          "inference_wall_s": 86.63263081759214
+        },
+        {
+          "step": 680,
+          "image_sha256": "bc21e384094190a7521467766dee2c8df45c515ef0d8799a6ef093f5df9e03ce",
+          "action_sha256": "96687292e555ce75e96f72aad0e889bb38e2afeab46b38a8428aed7dc739d4d8",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.48048365116119385,
+            -0.09997851401567459,
+            -0.051138706505298615
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 90.035001154989
+        },
+        {
+          "step": 720,
+          "image_sha256": "ef9e23b27545e1f9caf42242a39a6a4bf29c4f4e2db0f77c202bc793c1f0f61e",
+          "action_sha256": "2f555ab939b7e79d92279ac668e1ee1c506df7ae201adb101d31dd42e2836370",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.46682220697402954,
+            -0.0044507309794425964,
+            -0.05866163969039917
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 89.91231723874807
+        },
+        {
+          "step": 760,
+          "image_sha256": "0ad623e79226a2b02beadc407a833d49a87fd45b80702a6488c98948c9c6aae0",
+          "action_sha256": "9bd10bc6119c42af841073238a6281598f95f05b9b5897e7e57905a504c55fe2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3204495906829834,
+            -0.058128245174884796,
+            -0.011643314734101295
+          ],
+          "first_height_m": 0.7166504263877869,
+          "inference_wall_s": 88.37300333380699
+        },
+        {
+          "step": 800,
+          "image_sha256": "bab6b7f66bc31d43f09bf5bbe6e737dae49f88e71db74d3bbd56c2f115a02123",
+          "action_sha256": "a43fb9643591173d30cd75f15ce9062d0d4d33a25e4c44d0f6843c6caca6bdd1",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.03917021304368973,
+            0.03421527519822121,
+            0.0024621824268251657
+          ],
+          "first_height_m": 0.712152361869812,
+          "inference_wall_s": 88.2756799980998
+        },
+        {
+          "step": 840,
+          "image_sha256": "b8ba677527da8bd680fe198d59ef58efb936df29e486bba1e768d167cb8433ed",
+          "action_sha256": "e6cbbaf16a8d41093be71b02326b3989e72cff2c8d0ef48968a7979b534e504e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.37899863719940186,
+            -0.023783734068274498,
+            -0.3576981723308563
+          ],
+          "first_height_m": 0.712152361869812,
+          "inference_wall_s": 90.82212044298649
+        },
+        {
+          "step": 880,
+          "image_sha256": "594417e6cd47de506e9b47a59f003606a8fb7963722711a60ae4cfced6f5379e",
+          "action_sha256": "b579ef18f4e73d6627768c9ad8862f44a0c2a04f3f24a3d9f98b382ee7b4bf21",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3868051767349243,
+            -0.02674054726958275,
+            -0.030450643971562386
+          ],
+          "first_height_m": 0.7057265639305115,
+          "inference_wall_s": 87.08455747365952
+        },
+        {
+          "step": 920,
+          "image_sha256": "841b0ed01687f0b93160c192de21a39c42815cadbd0e6a3dc03b3a6cc4f77554",
+          "action_sha256": "d34ce3f093aa489b8c863ac93b14969e8063e30d4874f0b19716b13034720cbc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.27751362323760986,
+            -0.12090364098548889,
+            0.03490482643246651
+          ],
+          "first_height_m": 0.7115097641944885,
+          "inference_wall_s": 86.57567420974374
+        },
+        {
+          "step": 960,
+          "image_sha256": "39c2ed242037e74498e1bcdb12119abd0cca71c2d8622eba5fb590c69e63ca37",
+          "action_sha256": "996c96e4741785d78a8d346d5a26676aac8d3b093726c9cb6b68f13c63f37c55",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4121764302253723,
+            -0.13182111084461212,
+            -0.017285512760281563
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 85.78464499861002
+        },
+        {
+          "step": 1000,
+          "image_sha256": "c21da979737d3e72996bccd5510340d9deb5e3479d23837eacde28f2494d1c09",
+          "action_sha256": "9e028784ae2f2bf8017e05d929a8e7eefa15c2ee3801d08803248d29b394a02b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4102247953414917,
+            0.11837070435285568,
+            -0.012583681382238865
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 86.31815595179796
+        },
+        {
+          "step": 1040,
+          "image_sha256": "d529215af66fe89e57f90d15f13678af75b78840c158ae82fce1106cc74c8590",
+          "action_sha256": "952b721d38b7a1908eaf574d99761386b79044b110d35e7f23be5a6377129146",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.449257493019104,
+            -0.08633168786764145,
+            0.01656767912209034
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 86.98152615129948
+        },
+        {
+          "step": 1080,
+          "image_sha256": "051746efe459a0c3743f53ca5e963b5fd83b85b7ad537ef86b1525b239317bc4",
+          "action_sha256": "bf271fd60b0af28078d4eaba540d200213c09a8cf563d1b3d84405b977ab699b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.38095027208328247,
+            -0.06904570758342743,
+            0.0062236483208835125
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 88.8880154080689
+        },
+        {
+          "step": 1120,
+          "image_sha256": "871a8e70b15c38dc18a2334e1734a5b5defddd6368c5a158a463fe89ed55bfae",
+          "action_sha256": "b2cecadb7f1d36ecb43e56ecc852ec379cd23f7e72fe5d410312e1a079e3acae",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.027460403740406036,
+            0.0373995341360569,
+            0.14257678389549255
+          ],
+          "first_height_m": 0.7012285590171814,
+          "inference_wall_s": 91.72521620988846
+        },
+        {
+          "step": 1160,
+          "image_sha256": "d4954f1645ac39dfbfd0a6a5b0e63512cf3fe67edf741d413457fb2ac56993d4",
+          "action_sha256": "83e63303257354f781e567c655c574d4586b003460ca96ecec9b77ee69bfea8e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4863385558128357,
+            0.026482073590159416,
+            -0.013524048030376434
+          ],
+          "first_height_m": 0.7102246284484863,
+          "inference_wall_s": 86.94433097541332
+        },
+        {
+          "step": 1200,
+          "image_sha256": "24de9cf8a839ec027444fce0550cc2a5234ec0b45b3e6bb38b07387de7667f31",
+          "action_sha256": "bab4204aa2d359c1a3e47b12b42adf1201bb94fd37f97e83f9f90a23a8df066e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.347772479057312,
+            -0.13637004792690277,
+            0.11107450723648071
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 85.15104787424207
+        },
+        {
+          "step": 1240,
+          "image_sha256": "0de1f575e5c67f80a18f75fd99e4a38a1ff6c9c02b12d494068b60f35972b125",
+          "action_sha256": "d16ff0ec06587de6f15a45ee06149b11dcea186754c9a4779459d386f39027f8",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4219346046447754,
+            -0.0003566831583157182,
+            -0.013524048030376434
+          ],
+          "first_height_m": 0.7070117592811584,
+          "inference_wall_s": 86.95017102360725
+        },
+        {
+          "step": 1280,
+          "image_sha256": "5342f3121ddcc12ea3d6051985c036e1309a1798f410ce1b31de4df87857d0a4",
+          "action_sha256": "9a89adf89c41dc9d5087b45e5b49dee937e58dd13077a52d9aceffe9d3329492",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.40632152557373047,
+            0.04012890160083771,
+            0.004342915490269661
+          ],
+          "first_height_m": 0.7082968950271606,
+          "inference_wall_s": 89.14824442192912
+        },
+        {
+          "step": 1320,
+          "image_sha256": "d42ed4352ac824f23caef905dd697a4e4d589e29efb4dce9c602eaa66bea3efc",
+          "action_sha256": "29c09274d1532f3418223a21554fd8c670ac32e1148b5e7e64138fd941057002",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3711920976638794,
+            -0.09724915027618408,
+            0.13411349058151245
+          ],
+          "first_height_m": 0.7140800952911377,
+          "inference_wall_s": 88.23858496174216
+        },
+        {
+          "step": 1360,
+          "image_sha256": "2bef82f07f3906ee4850e8a2c59eb9680d651f4dddf735249628ee5276c0037e",
+          "action_sha256": "ced935f456f35d92181465a14409883fa161ae982d05802f968473a1615d8be2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2814168930053711,
+            -0.02674054726958275,
+            -0.003180016530677676
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 86.37896839156747
+        },
+        {
+          "step": 1400,
+          "image_sha256": "59f3422583435dad6d6a1366d44f04ffd77478c028f782eaca690e232620a73f",
+          "action_sha256": "e882a31bec583ef65739e737e6969a90079f6e9cd256757aa7297db2d239b934",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4609673023223877,
+            0.053320832550525665,
+            0.11154469102621078
+          ],
+          "first_height_m": 0.712152361869812,
+          "inference_wall_s": 88.4832482226193
+        },
+        {
+          "step": 1440,
+          "image_sha256": "43653ac00731708e0a6acec67f9a8921f43516606f95efafb4b0bb4c35c951df",
+          "action_sha256": "036306d8f765156e5b5e6bd45982fb4593ce4528214585e002bbac32b7bcaba6",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.0320955365896225,
+            0.04285826534032822,
+            0.10308139771223068
+          ],
+          "first_height_m": 0.7037988305091858,
+          "inference_wall_s": 86.95211181044579
+        },
+        {
+          "step": 1480,
+          "image_sha256": "e78957e77aae6d782246efda56c9ade935d2712a49bb63328858dbaf29777c71",
+          "action_sha256": "9e6863b1985cd6e253f570d6029989229b9757d8c60be2e2b99434972bfd8be0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3750953674316406,
+            -0.1745811551809311,
+            0.008104381151497364
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 87.71709039062262
+        }
+      ]
+    },
+    {
+      "exercise": "deadlift",
+      "instruction": "Grip the 20 kg bar on the platform with both hands, deadlift it to a standing lockout, and lower it under control.",
+      "seed": 0,
+      "implement": "deadlift_bar",
+      "opening_mass_kg": 20.0,
+      "setup": {
+        "plates_per_side": []
+      },
+      "body_mass_kg": 34.3942352,
+      "contact_mu": {
+        "dumbbell_floor": 0.8,
+        "finger_pad": 0.8,
+        "bar_sleeve": 0.2,
+        "collar_cam": 0.75
+      },
+      "start_pelvis_xyz_m": [
+        -3.95,
+        -3.46,
+        0.84971785
+      ],
+      "start_implement_xyz_m": [
+        -3.95,
+        -3.14,
+        0.164
+      ],
+      "start_grip_site_to_centre_m": 0.6265857343200348,
+      "closest_grip_site_to_centre_m": 0.6265857343200348,
+      "target_contact_steps": 15,
+      "correct_grip_steps": 0,
+      "peak_upward_robot_support_N": 0.0,
+      "peak_implement_rise_m": 0.0,
+      "peak_implement_rise_while_gripped_m": 0.0,
+      "max_consecutive_supported_steps": 0,
+      "first_contact_s": 5.32,
+      "replay": {
+        "file": "groot17-replays/deadlift-d57d8b4bd1a2.npz",
+        "sha256": "d57d8b4bd1a2568646de9c1f45c9da06f4e763fcfac03cb852b66a05fc7ff6c4",
+        "end_qpos_sha256": "c69d317e1ed7f9bd3f9863f5759dbb27c2eaae2b8f38b67377bcd16f6f1fc6e4"
+      },
+      "status": "no_qualifying_grip",
+      "best_validated_kg": null,
+      "simulation_s": 30.0,
+      "steps": 1500,
+      "upright_at_end": false,
+      "homie_walk_steps": 983,
+      "chunks": [
+        {
+          "step": 0,
+          "image_sha256": "7e802c8f816d782923523fc9122099e544f5a4368c45a116c286b99656d43613",
+          "action_sha256": "915c2e0d1dc335356d7b0a82c14a89c53dbb20a9f0c317e2358b5d3059affc09",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.08478967845439911,
+            0.01101567130535841,
+            -0.0022396501153707504
+          ],
+          "first_height_m": 0.7044414281845093,
+          "inference_wall_s": 80.4320072941482
+        },
+        {
+          "step": 40,
+          "image_sha256": "b4b71819d8b9fbb7069ef97ebd0d47aa846e0a6a8482c6078074113e548b244a",
+          "action_sha256": "ea543541a92da5049f23984fc6cdf05efc86d255746e270f063db396cf49d5e7",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.20139986276626587,
+            -0.05266951397061348,
+            -0.013524048030376434
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 39.484043907374144
+        },
+        {
+          "step": 80,
+          "image_sha256": "87ff6c8efae2ae098df1bf4101cb7a872c1c72d7bd699cc6a22284f9a4d477c7",
+          "action_sha256": "5cae14995dedc11e2a67dc40dc5135ef42a5b5b21fd8806565bc8cdf6b747168",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.42778950929641724,
+            -0.16457349061965942,
+            0.007164014503359795
+          ],
+          "first_height_m": 0.7050840258598328,
+          "inference_wall_s": 39.157988760620356
+        },
+        {
+          "step": 120,
+          "image_sha256": "58d36845d0b8044df21080b5c7cef8c5295098f0589d7154a8217fecdbb425b3",
+          "action_sha256": "9c47a83710cd27d87222baf0ccd7575490135b4f74518b7f8cf8c498d665cd97",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.37704700231552124,
+            0.10972771048545837,
+            0.1877143830060959
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 38.50300908088684
+        },
+        {
+          "step": 160,
+          "image_sha256": "9d0797ec37d2750694eee4a0cc2c0033914c1f2579c811eae96ad2e55d157a45",
+          "action_sha256": "a4d5aeef7600257d62615c87be39f047794f0da369f9b833ee4b51d4e7bf4b1e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.42778950929641724,
+            0.05695998668670654,
+            -0.02104697935283184
+          ],
+          "first_height_m": 0.706369161605835,
+          "inference_wall_s": 38.28662298619747
+        },
+        {
+          "step": 200,
+          "image_sha256": "3b769a3a279d1e51a385af8e86e1a4467e2cc23908069339b4f0287bce2ed4b6",
+          "action_sha256": "dfca37dd127b9ea0916e65529019f555078f979ce40f80fd051b2a1b749b187e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4648705720901489,
+            0.03671719506382942,
+            -0.6849457025527954
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 38.92328980192542
+        },
+        {
+          "step": 240,
+          "image_sha256": "53a491a9d0c23616977c2924a521be77d6861900122bbc2cde25f835b0859342",
+          "action_sha256": "e50238ad4fc1f0123acbd6d34f32c48b6f6c7ebc5887a82ff566049dea19a9f9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4336444139480591,
+            -0.09270020574331284,
+            0.03913647308945656
+          ],
+          "first_height_m": 0.7037988305091858,
+          "inference_wall_s": 39.50338497385383
+        },
+        {
+          "step": 280,
+          "image_sha256": "092008d032b163234b6bebea3fc6a2979cf38d976d6b9ad0d1133264bed21c25",
+          "action_sha256": "3669593e328697e3ed34d6bfc1058c6373057aec67e68018e5483568cc0ea951",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.10820929706096649,
+            -0.05266951397061348,
+            0.007634197827428579
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.51432080194354
+        },
+        {
+          "step": 320,
+          "image_sha256": "839fcd777019dfe3d06fb88ea37d24a50adbed615a575eeda59c9403ab520111",
+          "action_sha256": "c9b79e4218b604b8da9f1116b34a6159635cda0bcd0e403f9b43c28d08f9fd37",
+          "first_navigation_m_s_m_s_rad_s": [
+            -0.013279974460601807,
+            0.015564613975584507,
+            0.03725574165582657
+          ],
+          "first_height_m": 0.6851640939712524,
+          "inference_wall_s": 38.69993171095848
+        },
+        {
+          "step": 360,
+          "image_sha256": "0c482fbe16af8cadae31994bd25bd2c472785197d27c306107292f0f831b457c",
+          "action_sha256": "33cf5c343d18ca75919c16ae41526e5bc76a559ced4fe71914f2fc989a7611f0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.00745614618062973,
+            -0.012183932587504387,
+            0.013746580109000206
+          ],
+          "first_height_m": 0.6800234317779541,
+          "inference_wall_s": 39.544330682605505
+        },
+        {
+          "step": 400,
+          "image_sha256": "4d5c87af99fdbfe3c092cd85b6ed358db00c29973ae5694bcc12797c491b3c02",
+          "action_sha256": "9ad62ecb8957f628349838d1ed0877ffa1a2ddc834417505966c8f632947b27e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.005260556936264038,
+            0.0014628935605287552,
+            -0.006941482424736023
+          ],
+          "first_height_m": 0.6491796970367432,
+          "inference_wall_s": 39.24239346012473
+        },
+        {
+          "step": 440,
+          "image_sha256": "cdabf9ac56be854bdff4925e0a10f066a71787d0a983809b764b6a4684668819",
+          "action_sha256": "12e1603ff3f4be5963743b0b7d22e6e3b2d6e584a55c6eb57ca902c630fe1ac2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.040146030485630035,
+            -0.008999672718346119,
+            -0.017285512760281563
+          ],
+          "first_height_m": 0.6588183641433716,
+          "inference_wall_s": 39.8027633279562
+        },
+        {
+          "step": 480,
+          "image_sha256": "6fe450e345d3e43d0104e84e0b43d3bd68df2dc4db8352676016915732b6d619",
+          "action_sha256": "29ff3b19406b517a9f65b6e29fd18fdbd6de55b92ac5676c2a3d2fae423967a3",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.04697675257921219,
+            0.015564613975584507,
+            -0.4780650734901428
+          ],
+          "first_height_m": 0.669742226600647,
+          "inference_wall_s": 39.39834313094616
+        },
+        {
+          "step": 520,
+          "image_sha256": "3073eb5001e306dcc14befbaa217741c64c01cf30b8b68c12d9e329f2e11efaa",
+          "action_sha256": "28de4cc8b5b8fe94f661a85a8035224c50eeaf030f287b4eb2526a1f43388700",
+          "first_navigation_m_s_m_s_rad_s": [
+            -0.028405144810676575,
+            -0.03083459474146366,
+            -0.024808445945382118
+          ],
+          "first_height_m": 0.7089394927024841,
+          "inference_wall_s": 38.88150506466627
+        },
+        {
+          "step": 560,
+          "image_sha256": "6abf25db540fe061fcf23357bcdd3db483088b8b3008bb90a644dd314fa98b72",
+          "action_sha256": "0185da846b2e9894aba1689f6c749072e7d9004cb1fd8c0cc8ac8b452ac0e4ce",
+          "first_navigation_m_s_m_s_rad_s": [
+            -0.06597411632537842,
+            0.05013657361268997,
+            0.13552403450012207
+          ],
+          "first_height_m": 0.7025136947631836,
+          "inference_wall_s": 39.03462662920356
+        },
+        {
+          "step": 600,
+          "image_sha256": "8fff453385dcf1f4dcc635f9c4faeddb0e1fd5ee90dacac7a088b0a77e1c0a78",
+          "action_sha256": "41c6cfe1707e2d65427511b0e0eed2339778758eb72142ef93be8c75f6499da7",
+          "first_navigation_m_s_m_s_rad_s": [
+            -0.024501875042915344,
+            0.02102334424853325,
+            0.010925481095910072
+          ],
+          "first_height_m": 0.6665292978286743,
+          "inference_wall_s": 50.98024120926857
+        },
+        {
+          "step": 640,
+          "image_sha256": "f3eb7424788c9e0535ed2f961c23e2ee170c41dcf1ac15e70923cb7c9e007575",
+          "action_sha256": "81eeadcd49e1601dab01d91f7adf0de5009b9a3591e1954c6845b70ab7514ff1",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.023557133972644806,
+            0.0028275761287659407,
+            0.004107823595404625
+          ],
+          "first_height_m": 0.6761679649353027,
+          "inference_wall_s": 54.20076097920537
+        },
+        {
+          "step": 680,
+          "image_sha256": "2ebcac3f271831811e117a85f28f2ce65298f38e3a6d5e9377bc64fa3fb09c4c",
+          "action_sha256": "a2986ee06b43d43b2eb6fa01887e768e8375c43a90fe031791c410cf422eb6dc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24628746509552002,
+            -0.06313208490610123,
+            0.010925481095910072
+          ],
+          "first_height_m": 0.7102246284484863,
+          "inference_wall_s": 48.617657501250505
+        },
+        {
+          "step": 720,
+          "image_sha256": "eafd4602d807c9e81af4040d1c119950135231b7a590b7f5fe38f175614710b1",
+          "action_sha256": "21497b280cbbf6644ae37e8d4e6ea4ddb8f3269c2686b95b79727faef3927c4b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.20920640230178833,
+            -0.010819249786436558,
+            0.23943454027175903
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 58.449382830411196
+        },
+        {
+          "step": 760,
+          "image_sha256": "40df3551b2978f84799392bf17ec50f2790a8f037e3569b9eff37b8347b6c18a",
+          "action_sha256": "e4738c504201836cc07a9025bb872c0bd479ec128692dc1158369a7dffd67319",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.14772990345954895,
+            -0.0021762598771601915,
+            0.06499655544757843
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 50.84220127761364
+        },
+        {
+          "step": 800,
+          "image_sha256": "43e7ab7cb76ea62eb8ad48faa62441d47c27789631404547e293d6a6af87adaa",
+          "action_sha256": "5ae1725fa240284cdcb4c8e84a3dd5f09a05de85c449c5a7c360776f9d617015",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.23848092555999756,
+            -0.053124409168958664,
+            0.021034419536590576
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 57.35059439763427
+        },
+        {
+          "step": 840,
+          "image_sha256": "4a1bd2de577a32cca2770ec70809df9629e18c09237f319efcaa6ed682db9541",
+          "action_sha256": "5cc572c988f944ee805ad2a06c863af6aa1087820a6ce44433531b6baa6971ba",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2833685278892517,
+            -0.15183645486831665,
+            -0.08405153453350067
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 48.84454959630966
+        },
+        {
+          "step": 880,
+          "image_sha256": "0364780127c7384bc4daa1861d2ea46eeb3bc0afc993a1d7ba2f9176af3ee9ef",
+          "action_sha256": "5bf493d31c0103979982f1499f0a966c0af0dc7f53cd04bcd9e3a95ea5cfb648",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2814168930053711,
+            -0.09042573720216751,
+            0.31560420989990234
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 54.805555518716574
+        },
+        {
+          "step": 920,
+          "image_sha256": "cb980111a55657241aef5fa12f11ce841dbe8f7dc66c69fac75fb6dda836f82f",
+          "action_sha256": "83977146e4dc322f151dcfce206c2b8785d697cde52bc3316c832fa753649ac7",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.02489888295531273,
+            -0.006725201848894358,
+            0.08944608271121979
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 48.780538849532604
+        },
+        {
+          "step": 960,
+          "image_sha256": "56851855003927d2150480d8ffb7316a3dc19bfe81be4ac2b8bea175389d98d3",
+          "action_sha256": "b9c1924e80f53cb3d58c663ae0c79c55a9db51d3281678645e2970a59a3f99e0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.40241825580596924,
+            -0.2792068123817444,
+            -0.07746896892786026
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 49.73182910680771
+        },
+        {
+          "step": 1000,
+          "image_sha256": "9bf7c97007ffd14ae2eaf53da7cebfca82269d65b2cdbe829a811753ad2fdaab",
+          "action_sha256": "4565ad35bbc7e4cd2ca718f45e2821654a35c7ac4b9db7873528599d91278c40",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.42974114418029785,
+            0.041948478668928146,
+            0.029732810333371162
+          ],
+          "first_height_m": 0.7153652310371399,
+          "inference_wall_s": 52.337895043194294
+        },
+        {
+          "step": 1040,
+          "image_sha256": "682908a1bf8ce1ba6c0d78e5f84744f98ceb845404f2f05ceaded42ed9917bef",
+          "action_sha256": "ea13082b64430b36186e4aae35ed3d8042c5a1211bb1a636a092340b6b35c364",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.05063606798648834,
+            0.0010079994099214673,
+            0.01656767912209034
+          ],
+          "first_height_m": 0.7018710970878601,
+          "inference_wall_s": 48.956534434109926
+        },
+        {
+          "step": 1080,
+          "image_sha256": "c969b1a0272092d56f40e955ad8becffa050134ce52ff9ec1b3dbd4b6982c2b8",
+          "action_sha256": "edc570c9e8cabde88c30195c686dd533b40f3bcd8eb04ba82b53065ead057461",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.015506640076637268,
+            -0.027195440605282784,
+            -0.09251482784748077
+          ],
+          "first_height_m": 0.7095820307731628,
+          "inference_wall_s": 39.13839224353433
+        },
+        {
+          "step": 1120,
+          "image_sha256": "4d6a0c4b4f44a1f6868cd73f796bec09656cace0542a7d0902359b44cac34d87",
+          "action_sha256": "66949baa65ac0551bf94714f0746902f464571f3843809b34646f28fd9b8729e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.056003063917160034,
+            0.013745036907494068,
+            0.7970718741416931
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 39.721146665513515
+        },
+        {
+          "step": 1160,
+          "image_sha256": "4c8bf0731d1ab49d564c707d913f62e669f994d7cd7ceae7ecd9465e38f58d87",
+          "action_sha256": "9e6c27be8b3f9e51f9cb8f7bcaa8654407e543c3e22715987f16025e0da4d5e0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.14968153834342957,
+            0.0051020472310483456,
+            0.06264563649892807
+          ],
+          "first_height_m": 0.7044414281845093,
+          "inference_wall_s": 39.0005804002285
+        },
+        {
+          "step": 1200,
+          "image_sha256": "9ea098d7270ed042e7db6f9f96e3c87020ed0609146c238166fceb879c7bfade",
+          "action_sha256": "6f685ab92b260d4f794118bbd3daa7ee7b462281ade91b13d663a0f4f1400e35",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.1545606255531311,
+            0.004647152964025736,
+            0.022444969043135643
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 38.62556283921003
+        },
+        {
+          "step": 1240,
+          "image_sha256": "9b2c91882055695955649a8caf1926fd36cd88e4b327fd5bc2d3c7d9a263be0a",
+          "action_sha256": "3ee403b0e37a7466521a9af9f31ed368d22ea231ac5426d1439d2ba9caa978d3",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.13797172904014587,
+            0.0314859114587307,
+            -0.5006338953971863
+          ],
+          "first_height_m": 0.7076542973518372,
+          "inference_wall_s": 38.37929581105709
+        },
+        {
+          "step": 1280,
+          "image_sha256": "a81d70bb0f08b469cb65e50a98f9668ae07998abb01534eaa2bac22a64f913d9",
+          "action_sha256": "27a74b37c218933e6e29941cd802016e74473c53b0da1878706d58a196554517",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.03258344531059265,
+            -0.000811577367130667,
+            0.015157129615545273
+          ],
+          "first_height_m": 0.6433964967727661,
+          "inference_wall_s": 38.87519408389926
+        },
+        {
+          "step": 1320,
+          "image_sha256": "d3c4d164e01f32461cf379fa3bcd2e6d128b483349de7b73ac1fa8cce52519d0",
+          "action_sha256": "5d7b039f68bd941285037c307018f70fe740c65728b64b82c04c3d2995f4266a",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.23945674300193787,
+            0.001917787827551365,
+            0.011983392760157585
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 39.47232999652624
+        },
+        {
+          "step": 1360,
+          "image_sha256": "69d4e3148ed493f8f08d6e1cfb1ca08b58a456d02685e15b34d00ae973d658bc",
+          "action_sha256": "34c28b41f48922f8072816911b33b135c6def9ef7fe959ba78a7917ef5d943b6",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.0042847394943237305,
+            0.0032824703957885504,
+            0.013746580109000206
+          ],
+          "first_height_m": 0.6475732922554016,
+          "inference_wall_s": 39.71761582046747
+        },
+        {
+          "step": 1400,
+          "image_sha256": "3f3950fc82bba7c706cc9b3288b5aa5c3e5c91bb0180d08bb4206a3a1c9ab203",
+          "action_sha256": "d223f0f253f8b0e24af1c9c9284630fa0db99a0b384fcd36d5f53a5451c657dc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.13504427671432495,
+            0.0035099175292998552,
+            0.29679688811302185
+          ],
+          "first_height_m": 0.7102246284484863,
+          "inference_wall_s": 39.53047088906169
+        },
+        {
+          "step": 1440,
+          "image_sha256": "3eac70aeb6f07397037be5572b7405d14d57f8efa6caec210f38ec24a6bd5cda",
+          "action_sha256": "8db5ede566910dc0440b76b09cb509eedd50241dfd1ce350b20f5aa6a762761c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.06771287322044373,
+            -0.1027078777551651,
+            -0.5721017122268677
+          ],
+          "first_height_m": 0.7134374976158142,
+          "inference_wall_s": 38.49071655422449
+        },
+        {
+          "step": 1480,
+          "image_sha256": "474fc303a8dbdc70bd021f71c02c1b07604a2b199d74a6107a20b242672a8032",
+          "action_sha256": "48d87ca5bcc319b3d300eda77890354f47d5573611abb8a16b485441c49cdfda",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3438692092895508,
+            -0.2646501958370209,
+            -0.010702948085963726
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 38.379748448729515
+        }
+      ]
+    },
+    {
+      "exercise": "curl_left",
+      "instruction": "Pick up the 2.5 kg dumbbell in the left slot with your left hand. Do one standing strict dumbbell curl, lower it, and return it to its slot.",
+      "seed": 0,
+      "implement": "dumbbell_2p5kg_left",
+      "opening_mass_kg": 2.5,
+      "setup": {
+        "mass_kg": 2.5
+      },
+      "body_mass_kg": 34.3942352,
+      "contact_mu": {
+        "dumbbell_floor": 0.8,
+        "finger_pad": 0.8,
+        "bar_sleeve": 0.2,
+        "collar_cam": 0.75
+      },
+      "start_pelvis_xyz_m": [
+        -5.42,
+        -1.566,
+        0.78371785
+      ],
+      "start_implement_xyz_m": [
+        -6.32,
+        -1.766,
+        0.8953
+      ],
+      "start_grip_site_to_centre_m": 0.7540898492509726,
+      "closest_grip_site_to_centre_m": 0.48195595655743356,
+      "target_contact_steps": 0,
+      "correct_grip_steps": 0,
+      "peak_upward_robot_support_N": 0.0,
+      "peak_implement_rise_m": 0.0,
+      "peak_implement_rise_while_gripped_m": 0.0,
+      "max_consecutive_supported_steps": 0,
+      "first_contact_s": null,
+      "replay": {
+        "file": "groot17-replays/curl_left-541d56752d86.npz",
+        "sha256": "541d56752d86b2f0b21f581befa449724f9e643e9020f233ab72220dc847f6c3",
+        "end_qpos_sha256": "59c5f889ba793923c321236165e0e9614a57e77e7d2d4eac4847cbe2122a3690"
+      },
+      "status": "no_qualifying_grip",
+      "best_validated_kg": null,
+      "simulation_s": 30.0,
+      "steps": 1500,
+      "upright_at_end": true,
+      "homie_walk_steps": 1385,
+      "chunks": [
+        {
+          "step": 0,
+          "image_sha256": "b1c427387322ace8e89ae7d39e58f3f96ef39938607a74e63e685d266697161a",
+          "action_sha256": "126c70bac8e40036a9238a8867fd86ac253861407046c0c4b7f860ec8368b165",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.026728540658950806,
+            0.005556941498070955,
+            -0.034212108701467514
+          ],
+          "first_height_m": 0.7057265639305115,
+          "inference_wall_s": 66.13629744574428
+        },
+        {
+          "step": 40,
+          "image_sha256": "464c0f498dc3d45e59427d54d35cd894c9f06edd4cce44ff7b964e18606c414f",
+          "action_sha256": "b1f15f3d0046a15d20f8c6b74e876de9f064900d9c96e78a6819def73503cc29",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.26580381393432617,
+            0.009196095168590546,
+            -0.02104697935283184
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 39.46988430991769
+        },
+        {
+          "step": 80,
+          "image_sha256": "ef31a0caf733a3ef87395ae10b54d74f5962cae6998aaab893c620e25f67ec27",
+          "action_sha256": "d8fc2d3be00b9795bdea4f6213b62787f2e7845218440a6d548acab51f6baa4c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.16431879997253418,
+            0.0010079994099214673,
+            0.005283281672745943
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.37805099412799
+        },
+        {
+          "step": 120,
+          "image_sha256": "dd0b7837bbc8cd74ec44168bf3ae9e4c3be3c1582b4096b0ce0f617fad57fd8b",
+          "action_sha256": "106db580064b168a4dd00a42d25ae4a466d46f26c744b08546df72a120d23b7b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24043256044387817,
+            0.10790813714265823,
+            0.24413636326789856
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.73002125322819
+        },
+        {
+          "step": 160,
+          "image_sha256": "dce68489957a1ce0adf6f29fdd7ed20966b856f4b89619661fa59b223d134191",
+          "action_sha256": "0fb6280e6613de693101f61cac466ef9e8ce0f0dcd82a516b85366ea1221d98a",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.271658718585968,
+            0.1001749336719513,
+            -0.03703320771455765
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 39.661345697939396
+        },
+        {
+          "step": 200,
+          "image_sha256": "479744535f7b4d64ac6f7d235d350c30def85165dd9f6b72f3b46aa73200fa4d",
+          "action_sha256": "d7148836a4e4c2204e568235ef9b8a0dab0ff2ffb5dc5c92fdb7a213d86590f8",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2579972743988037,
+            0.044336672872304916,
+            -0.017755696550011635
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 39.760552290827036
+        },
+        {
+          "step": 240,
+          "image_sha256": "4f1190851a2bd0a4cf2ba6584e4ea1c6830c17c79301c30f3a07cfe509930dc2",
+          "action_sha256": "326018c4591316bbe92e6f83692b1c6110f80642c3049d879bbf533f3d88885e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4473058581352234,
+            0.01681557297706604,
+            -0.0360928438603878
+          ],
+          "first_height_m": 0.7127949595451355,
+          "inference_wall_s": 39.580755572766066
+        },
+        {
+          "step": 280,
+          "image_sha256": "9da8cc9948fba995e1c99e3864c9b4fc33ef11494311e8835872183474a9d999",
+          "action_sha256": "fbbd4ec321263c426306fa949e856c4fea5e1f1e620a9d3bde60ed7737eb26c0",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4336444139480591,
+            0.01192545983940363,
+            -0.028569910675287247
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 39.173307087272406
+        },
+        {
+          "step": 320,
+          "image_sha256": "bbbd2822ac19764d2521b7ff846dd899c0022956348f6b707d201ffc4083f806",
+          "action_sha256": "2a43fb3ae21115124ee4e85e9d4e9cbe9149b95085137961c29671e61d2d565a",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24823909997940063,
+            0.030121227726340294,
+            -0.015404780395328999
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 38.80898531526327
+        },
+        {
+          "step": 360,
+          "image_sha256": "8807bdba2d34d2bc70ebd367531c929e2b703ecbd811ab5a2e0e971f9383a058",
+          "action_sha256": "07ce58f118b0eb837ba3f72d70c874b03fc7e6c629a298026f735f5df30ee03d",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.13309264183044434,
+            -0.059947822242975235,
+            -0.013524048030376434
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 38.563617426902056
+        },
+        {
+          "step": 400,
+          "image_sha256": "8cbb96c9db7f4d1196a8f1a77d2e5dca58d35179b12b684592bfcafb115f8f23",
+          "action_sha256": "08a991b71e7f5dece2ed31b0045a9573bc003bf83dd11e1de45e9022487c38c8",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.474628746509552,
+            0.02784675732254982,
+            -0.01446441374719143
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 39.31567323207855
+        },
+        {
+          "step": 440,
+          "image_sha256": "680aecd1210c41dd1d18cfc811d006465f45e9d91a475add19f7607d2b8cbfa0",
+          "action_sha256": "1b1eedfaf704c3697edd719b5e7a10fe9135bcc0926d9cb26547068e34a1dfb5",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4512091279029846,
+            -0.026285652071237564,
+            -0.0699460357427597
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 39.87921639159322
+        },
+        {
+          "step": 480,
+          "image_sha256": "5ac248fc43c190d17ec2f34531d5a6e640b0927c00e9435482a484b320d281bf",
+          "action_sha256": "ee5dee9c25fec36ff90df713be61323dca39c79be46ab43d04cd4aa9f3c66d4c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.1291893720626831,
+            -0.01809755712747574,
+            0.01656767912209034
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 39.547870464622974
+        },
+        {
+          "step": 520,
+          "image_sha256": "b7c190e361ee0eb9111ab46dc478cfc3ae44bcd166e69e13d9b8588333ccf736",
+          "action_sha256": "6c636e859a9d24a68f65c38ee7fafa3fc2f541ed3de826dff3a8065e888bbdd9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.28727179765701294,
+            0.03557995706796646,
+            -0.012583681382238865
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 39.92717898264527
+        },
+        {
+          "step": 560,
+          "image_sha256": "66c6aa044829cf181ad60d892f52f1218003b5d06eee5b06090fe1fd8b4f80bc",
+          "action_sha256": "2395b8a3f9b7f9a556108a810e64effd4e8bd01ae5288206b4e8d88dec930736",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24628746509552002,
+            0.0492267832159996,
+            -0.008116940036416054
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.87649962678552
+        },
+        {
+          "step": 600,
+          "image_sha256": "4c479cf477bf8b36631432e49caa2f58fcc6f29d44b1a658ce6e726ec95eed68",
+          "action_sha256": "139bdc8c9a398e2cb1aebb2feb1083b50175738005092f6fdde4a094b6947fbb",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.022093407809734344,
+            0.0373995341360569,
+            0.02315024472773075
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 39.63409111276269
+        },
+        {
+          "step": 640,
+          "image_sha256": "0cce268f96109520da3589e922c21267a7343a659f4284cf620a3ebae3a7700b",
+          "action_sha256": "42ff67447ad632f8903b12aa1407d0b579d632e38a6f604b40fb2f5650572348",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3048365116119385,
+            -0.10816660523414612,
+            -0.006471299100667238
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 39.77732654288411
+        },
+        {
+          "step": 680,
+          "image_sha256": "aada00bf5ed8395104e5a5f436977540f663c29f1533c4145229ff609ecdd4fe",
+          "action_sha256": "faf0ee2567085658bdbf801915b734b7eaf7fb1f70c490afac2a28373ef356a4",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4765803813934326,
+            -0.09179041534662247,
+            -0.04549650847911835
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 39.90033131092787
+        },
+        {
+          "step": 720,
+          "image_sha256": "d09d55dbcc6376181c0da5587d486d7b427053122388ffdc56d15710ab521b4f",
+          "action_sha256": "810c0aff11ef3460d992b5106f2a7d90009b1177ad7e3dc1b47d09e44c060538",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45706403255462646,
+            -0.014003508724272251,
+            0.09555846452713013
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 40.14642319083214
+        },
+        {
+          "step": 760,
+          "image_sha256": "c35907c4a2266ff28d9548da1dca948f0ed28f2007f0b165891b15de82577538",
+          "action_sha256": "5aa1b487de02d1c319af9d03926d3e7be43037233f9db14d69565e3fde16be74",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.35167574882507324,
+            -0.028105229139328003,
+            0.03725574165582657
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 39.651758939027786
+        },
+        {
+          "step": 800,
+          "image_sha256": "49c23a1ac765c582a95582c2b11ea0c772838aa723838d3816f512fd6204fd92",
+          "action_sha256": "0d6b7f7aa8e1ea204b8480bfab315f915545aef8d7315c067ec75c889e01dabc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4336444139480591,
+            0.07401851564645767,
+            -0.030450643971562386
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 40.561523385345936
+        },
+        {
+          "step": 840,
+          "image_sha256": "12d83e80169a3904c96660e12b00058b135fdfa5f8f52b8a4f2da71bf10d5842",
+          "action_sha256": "f958d0e2b110564fda20dda5448368629ba2393b9edde3018bd5b45d9e0d70b9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.398514986038208,
+            -0.019462238997220993,
+            -0.12448728829622269
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 39.05779234319925
+        },
+        {
+          "step": 880,
+          "image_sha256": "da72ce6743e07bbfbf21d495ef139523f1fdd3c2ee65f9d8d6c989f0546e7074",
+          "action_sha256": "0e6fa705f29be95dc9d36637a10fb86a54c54d7eb2799b96307b3b625687fb52",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45316076278686523,
+            -0.029242465272545815,
+            -0.032331377267837524
+          ],
+          "first_height_m": 0.719220757484436,
+          "inference_wall_s": 39.58604219183326
+        },
+        {
+          "step": 920,
+          "image_sha256": "a25c9efb34cbf0d3c0c5b9755393c6ce23b53051fdd059e3b79bc78ad86bac68",
+          "action_sha256": "4ff10c2f6a706dc85d3d924c62aba983b0ca5ea399101ec9bc3fc8a3608655fc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.35167574882507324,
+            -0.08724147081375122,
+            0.001991999102756381
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 39.13662238419056
+        },
+        {
+          "step": 960,
+          "image_sha256": "69abed4889f435d675008335de034839760a6bbc8c34e70937bc95cf8d0f14b8",
+          "action_sha256": "635f55fa1442e7228ab0b9e68a6885cd34fdb2a60529d014ec52c116e6f7f3d2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.44145095348358154,
+            -0.039022691547870636,
+            -0.026689179241657257
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 39.837158501148224
+        },
+        {
+          "step": 1000,
+          "image_sha256": "2edfc1d9bc5a44013729039e5fba78e0078600d786f7e7244165c0c65a9f6a99",
+          "action_sha256": "485cb3f133cb3ae2c99f47198e4b276624eb3256e8ef20551456f0f7f4e94540",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.42974114418029785,
+            0.17204821109771729,
+            0.04195757582783699
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.547730162739754
+        },
+        {
+          "step": 1040,
+          "image_sha256": "724df25d3e0301805d7e4b1bd29ece6f7c22a84cd3f154bf23c18fd1862f088e",
+          "action_sha256": "a3a059beb067a3515e9a974661c67e9c072c750f5b35f6c007a77a6e82852c9a",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.31264305114746094,
+            -0.11362534016370773,
+            -0.017285512760281563
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 38.92033626884222
+        },
+        {
+          "step": 1080,
+          "image_sha256": "0a2192977f0ea2ea7cbe21bb1f02d65ffa2341022071214bee15b1a7c3288b9b",
+          "action_sha256": "0f6eb71205c276a5507caf61746dbe148e3848d7135201f1f45a46d8ffab4795",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.398514986038208,
+            -0.007293819449841976,
+            0.04995068907737732
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 38.80267317965627
+        },
+        {
+          "step": 1120,
+          "image_sha256": "521e78f1bc456932ec93395529f26b502dde53723ee540802c63243465707cb1",
+          "action_sha256": "70168a8de8f3d07553a3eafb679c170d74cfa7cfe95032aded9e7e76338caabb",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.22579529881477356,
+            0.06560297310352325,
+            0.7368884086608887
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 39.078824043273926
+        },
+        {
+          "step": 1160,
+          "image_sha256": "a2e899e0d83c5b088324230ee5235d990d048fe717f61f2a17f40e43018d1c3f",
+          "action_sha256": "a2204b173a4621804daf64bc3214dbac7cf4b69024cbd323454d10fc7ba350e9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45316076278686523,
+            0.06969702243804932,
+            -0.003180016530677676
+          ],
+          "first_height_m": 0.7166504263877869,
+          "inference_wall_s": 38.88794671371579
+        },
+        {
+          "step": 1200,
+          "image_sha256": "7a69df059e438059e790b20b7867d3a0e0745620514b100de7f2f5568de0097a",
+          "action_sha256": "e045cc969547c8777817942069e9c733edecedd09cb1b188aa4b624f2ae7c27c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.09991484880447388,
+            -0.024693522602319717,
+            0.0993199273943901
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 39.43476101383567
+        },
+        {
+          "step": 1240,
+          "image_sha256": "99359673ac31c19af621e4918eb4e936d94c54e72da0464c6b682790dece0879",
+          "action_sha256": "5203c8ab48cc29d2977044c705737e175ac064bac198b6bf97746ed4fada3ce2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45706403255462646,
+            0.0524110421538353,
+            0.0015218158951029181
+          ],
+          "first_height_m": 0.7127949595451355,
+          "inference_wall_s": 39.77517798170447
+        },
+        {
+          "step": 1280,
+          "image_sha256": "8578ebbaa7b514f3e7fbc6c6443624302e4199076a73b15a48e8ddd0581cbbca",
+          "action_sha256": "1a08f416c30f6e1456cb8002afa191df51e79d54d2a800b9e0a89683dd770a8b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.41803133487701416,
+            0.1120021864771843,
+            -0.026689179241657257
+          ],
+          "first_height_m": 0.7127949595451355,
+          "inference_wall_s": 39.77373715117574
+        },
+        {
+          "step": 1320,
+          "image_sha256": "818200023e47b42afe76790458e422ce54f1e28ee1e9300d743718a0f1ffed83",
+          "action_sha256": "268255df430fbb5360fcf6c302b8af41c4822e9f045158acbb0122eabe7620fc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3575306534767151,
+            -0.07086528092622757,
+            0.08521442860364914
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 38.96548365429044
+        },
+        {
+          "step": 1360,
+          "image_sha256": "4bb3a11330bffc43a83e25a7b28e85dbdfe05ead0534c1231ead948123d5cfc1",
+          "action_sha256": "342eff352cf2573d00e48969e95fd71ad1faac2aecb2350fd0a65c37376682c2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.27361035346984863,
+            0.04604252427816391,
+            -0.0003589170519262552
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 38.97224559634924
+        },
+        {
+          "step": 1400,
+          "image_sha256": "c2edb4c4f438b7e34d72ede4fc39a61c4ade81d6a17174c727649b7c104e9e9d",
+          "action_sha256": "48bd796e2758d7fa159e61de85bf63dd2c953c2b6bc8d51a33cd741832910138",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4102247953414917,
+            0.14657413959503174,
+            0.06875801831483841
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 39.25685788318515
+        },
+        {
+          "step": 1440,
+          "image_sha256": "47b8492cbc049434a338ec80dee5dc02042766e5fd7f22415815349d9a7a0958",
+          "action_sha256": "267f2f36193d6ab618e9616d5e769bee9fd9a617a4a0e560f89f589b8a1e272c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.26190054416656494,
+            -0.08815126121044159,
+            -0.25425785779953003
+          ],
+          "first_height_m": 0.712152361869812,
+          "inference_wall_s": 38.94820428267121
+        },
+        {
+          "step": 1480,
+          "image_sha256": "14d7fd93da129bb5ca42f90c1c112e57916381a05b8dd8fdc708b369498f3ea0",
+          "action_sha256": "a29ea6de452c3874a139e8813f3dd3c213b92843dd83c7e6fbd98694e72d1557",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.36728882789611816,
+            -0.16639307141304016,
+            -0.05066852271556854
+          ],
+          "first_height_m": 0.7205058932304382,
+          "inference_wall_s": 39.83195212855935
+        }
+      ]
+    },
+    {
+      "exercise": "curl_right",
+      "instruction": "Pick up the 2.5 kg dumbbell in the right slot with your right hand. Do one standing strict dumbbell curl, lower it, and return it to its slot.",
+      "seed": 0,
+      "implement": "dumbbell_2p5kg_right",
+      "opening_mass_kg": 2.5,
+      "setup": {
+        "mass_kg": 2.5
+      },
+      "body_mass_kg": 34.3942352,
+      "contact_mu": {
+        "dumbbell_floor": 0.8,
+        "finger_pad": 0.8,
+        "bar_sleeve": 0.2,
+        "collar_cam": 0.75
+      },
+      "start_pelvis_xyz_m": [
+        -5.42,
+        -1.658,
+        0.78371785
+      ],
+      "start_implement_xyz_m": [
+        -6.32,
+        -1.458,
+        0.8953
+      ],
+      "start_grip_site_to_centre_m": 0.75409040973991,
+      "closest_grip_site_to_centre_m": 0.46877828042598224,
+      "target_contact_steps": 0,
+      "correct_grip_steps": 0,
+      "peak_upward_robot_support_N": 0.0,
+      "peak_implement_rise_m": 0.0,
+      "peak_implement_rise_while_gripped_m": 0.0,
+      "max_consecutive_supported_steps": 0,
+      "first_contact_s": null,
+      "replay": {
+        "file": "groot17-replays/curl_right-c4f66dee0935.npz",
+        "sha256": "c4f66dee09358bb6ae017c4dbe95199c9bbccbff48d736cb2c6c4f919a711887",
+        "end_qpos_sha256": "ec46a20214e801ceab28fca9c58e4a4a40288baef65fa7c3fc6a06b57458b83a"
+      },
+      "status": "no_qualifying_grip",
+      "best_validated_kg": null,
+      "simulation_s": 30.0,
+      "steps": 1500,
+      "upright_at_end": true,
+      "homie_walk_steps": 1312,
+      "chunks": [
+        {
+          "step": 0,
+          "image_sha256": "fa9c6f1b60a94d9580330fd27847a96e6085e946c0262c610e90266358b3ed8a",
+          "action_sha256": "b5e6af408666d2587ead432a59d41ecafe608bf5b5f75a25e3185903300881d9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.018922001123428345,
+            0.00373736466281116,
+            -0.028569910675287247
+          ],
+          "first_height_m": 0.7070117592811584,
+          "inference_wall_s": 70.42421370372176
+        },
+        {
+          "step": 40,
+          "image_sha256": "f5ffecce451959afb9db6775fbe36c270b1a8beed5de3a04259f20812bc07418",
+          "action_sha256": "77bff2909dfd533f8cbd0f1855d63f11c0d66f6af4f4705e4cf9d11034fc74d8",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24628746509552002,
+            0.021478237584233284,
+            -0.004120382945984602
+          ],
+          "first_height_m": 0.7250039577484131,
+          "inference_wall_s": 39.41531626880169
+        },
+        {
+          "step": 80,
+          "image_sha256": "f153226f859f495c270f0198671730581445247359ced99c4c62c43ba6ba9bf7",
+          "action_sha256": "4b870975c9f08fc05c39912585750a02313ca2a8dcc77f09a8ad803f20057253",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.19066587090492249,
+            0.02011355571448803,
+            -0.03797357529401779
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 39.65247417241335
+        },
+        {
+          "step": 120,
+          "image_sha256": "2d4d67bc3db6cc638a46abe1407447d52f71b8b604daa87b9eb9105aeaf7dacb",
+          "action_sha256": "d20b87d6c2cafe22d45883b7cccb7238b668bea2c7c80543dcaf4746b59e6ab2",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.22286784648895264,
+            0.12291964143514633,
+            0.4585399329662323
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 39.47921099886298
+        },
+        {
+          "step": 160,
+          "image_sha256": "dd26654cde681afc3193c074059ccece709c8261eff8f63f46b6854f93433c97",
+          "action_sha256": "9ef1e7e8ee6a2bb26c50675cbebf10ade1846bc6e9855c51529651dd7b790a79",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3184979557991028,
+            0.15203286707401276,
+            0.005753464996814728
+          ],
+          "first_height_m": 0.7115097641944885,
+          "inference_wall_s": 38.781636506319046
+        },
+        {
+          "step": 200,
+          "image_sha256": "367961869061b20d2dfa04ef9356d947f2de374597f487113b9d546e0d0b3133",
+          "action_sha256": "1a8bb0538313344959c2cda7a8c7ff59335610836c75cbab21d856555d4329c1",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.1799318790435791,
+            0.04877188801765442,
+            -0.025748811662197113
+          ],
+          "first_height_m": 0.7250039577484131,
+          "inference_wall_s": 38.767437256872654
+        },
+        {
+          "step": 240,
+          "image_sha256": "e520ba6c267d4afbefaefaee11a7628683f431909a17efa92f2131a53fc6cfb2",
+          "action_sha256": "f17097b8e266255cb1060e03610ae1cda8c45d41fda360fa28e44ce958267df5",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.0891808569431305,
+            -0.003995836712419987,
+            0.022209879010915756
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 39.02866817265749
+        },
+        {
+          "step": 280,
+          "image_sha256": "87cfb68d3bdad9694148168d5249c87fa3c9fbaff817c9851b7551f0e7056b32",
+          "action_sha256": "d9774e42444e2ee300a1668ebc5878e84ec4bcc60a4c7edfe52af750bd2f81e9",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.14480245113372803,
+            0.03467017039656639,
+            -0.02104697935283184
+          ],
+          "first_height_m": 0.7166504263877869,
+          "inference_wall_s": 38.48967992514372
+        },
+        {
+          "step": 320,
+          "image_sha256": "297071e41f60b8d18c2c9beb182fae103d8a514149710d407a707a04a0c345ae",
+          "action_sha256": "c8ea30782c1a6d42cecf79b185c4d1015a717e91076e25f34e78ab3af009bacb",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.18871423602104187,
+            0.07197149097919464,
+            -0.01446441374719143
+          ],
+          "first_height_m": 0.7160078287124634,
+          "inference_wall_s": 38.79667750746012
+        },
+        {
+          "step": 360,
+          "image_sha256": "0aca45c147b49f20dc33626ac24293a66a90f04820e7f216f06c217ecbc4ffcc",
+          "action_sha256": "68353165eafce7bbac875a70562a6fb0e8e0cf1c3600622e0d5cc122b0aaf764",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.017336297780275345,
+            -0.003995836712419987,
+            0.019388778135180473
+          ],
+          "first_height_m": 0.7140800952911377,
+          "inference_wall_s": 38.9964603073895
+        },
+        {
+          "step": 400,
+          "image_sha256": "3b6fec0471ce8f71a01959a5f85e6505c3d70ad0d041a7898abe983565992ede",
+          "action_sha256": "80c0e74bdeca55776ca47ffa3f3451c844cbfe18e80142d62a7401cf99fe4200",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4726771116256714,
+            0.10745324194431305,
+            0.0062236483208835125
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.658344343304634
+        },
+        {
+          "step": 440,
+          "image_sha256": "8be19f3a7ddd4e068968de630a581b77d17c7ecfe8e1c1b8070a1d22c0a5cb9f",
+          "action_sha256": "500f6d0e7aa3ef3df296caad71e382a65a48708bd1f6b00c4f681733d8a1ccdd",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.398514986038208,
+            -0.09542956948280334,
+            -0.07370749861001968
+          ],
+          "first_height_m": 0.7108672261238098,
+          "inference_wall_s": 40.11859477311373
+        },
+        {
+          "step": 480,
+          "image_sha256": "6698fc6d281308738a190d43e7e96c99c25af0f5de362c7453d2b95553f584d5",
+          "action_sha256": "82c25038b5033e6be0a4032c8398a6555cf04a5f717c8df438500f3214b4103d",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.061370059847831726,
+            -0.0162779800593853,
+            0.05042087286710739
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 39.56842675432563
+        },
+        {
+          "step": 520,
+          "image_sha256": "6437b072d560e0525863eca5d7d3cfb7696e9b585097fece5ebb864e040b2328",
+          "action_sha256": "2564f6623b088e5066b3bf7f9a52b190fe82ffb8b204a8a53d750dfa345a9c6b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.39070844650268555,
+            -0.026285652071237564,
+            -0.057721272110939026
+          ],
+          "first_height_m": 0.7147226929664612,
+          "inference_wall_s": 38.553900841623545
+        },
+        {
+          "step": 560,
+          "image_sha256": "b554677413b5e8a7a8f75312571fc03f8381b47945afe785b436d68bf93f0d10",
+          "action_sha256": "ffd7161c318ad3fbc68b99f0e78387c5e10761bde16cd0f7be49ff0af25e9984",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.04234161972999573,
+            -0.01536819152534008,
+            0.02315024472773075
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 38.57808407023549
+        },
+        {
+          "step": 600,
+          "image_sha256": "737e169adcfa45693cc6b78002918565b8fc71e4bf589fe5b3901e804724c2e5",
+          "action_sha256": "0142cf185d85751d106b5084b98035ba2695e89fc5edc8db569b2d079cde68c4",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.06283378601074219,
+            0.0028275761287659407,
+            0.008104381151497364
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 39.46077674627304
+        },
+        {
+          "step": 640,
+          "image_sha256": "ba4a86659fda3085e813b1b97fa9eb56bb9898698347c355244b1e0ed0ef30ee",
+          "action_sha256": "af2ad0d5cc4b122dab78724df7ea099adc876abf0a0f4ffd60da19ac1a4120bb",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.25214236974716187,
+            -0.08269253373146057,
+            -0.005530932452529669
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 39.59807716682553
+        },
+        {
+          "step": 680,
+          "image_sha256": "d5c164ad9e69abbfed31e4c37a74149a5d92eb656b2813389251e9be827f57b3",
+          "action_sha256": "a351f1aaa533a9e3582b6c4d1e5d1bd91252f67d5124d4708059b9a9e4576a16",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4765803813934326,
+            -0.06904570758342743,
+            -0.049257975071668625
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 40.020122941583395
+        },
+        {
+          "step": 720,
+          "image_sha256": "882d65fe48cfc8d146d49f8baee72d3d683c29921cdbc877238ff022de3e1284",
+          "action_sha256": "c934bd99d8f4cd36676a9089de780d3e2b0d59be4083910043232a4c7cff9424",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.45706403255462646,
+            0.03535250946879387,
+            -0.038913942873477936
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 39.11652458831668
+        },
+        {
+          "step": 760,
+          "image_sha256": "7358b7f24a08fddaa7a88406d20f8491f3ee781f282ccdf79d788e98e667fe4c",
+          "action_sha256": "40ce0f8756cbc2d56a5c3766608a2d50de088622742028b5c8f0e9d31a06d549",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.26190054416656494,
+            -0.019917134195566177,
+            0.02691171132028103
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 39.43045511469245
+        },
+        {
+          "step": 800,
+          "image_sha256": "a5933691a54026435be1edf20de955d020ec5b88dd22f9e1bb48d505e9de7227",
+          "action_sha256": "272dee4c0ae260c52089aa05ae3a0b9d282f278ee866cc6be75f52421c2a1080",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3555790185928345,
+            0.08698300272226334,
+            0.03361182287335396
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 39.726791583001614
+        },
+        {
+          "step": 840,
+          "image_sha256": "13f992a7dc054f98c297b8aaf7c4ea925dce508351d6627fbf149526da5db31a",
+          "action_sha256": "a85dedb9541198c51a03463dac72ffe3156a16a1778e6c791a325688ed98ad1b",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3204495906829834,
+            0.046156249940395355,
+            -0.02951027825474739
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 39.36981884390116
+        },
+        {
+          "step": 880,
+          "image_sha256": "8f5d567f95a77c1d7614f9364bd855ed827b92a9729a41c36c356a682e3e6837",
+          "action_sha256": "f4f88f6a7629a7eb19d0cc8f6621f7bbf138c8278e6e1816e56b3194b7214743",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.47072547674179077,
+            0.013119556941092014,
+            0.03725574165582657
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 39.29964338615537
+        },
+        {
+          "step": 920,
+          "image_sha256": "acd01fa7f322f948a693e73fb8640b211271b452136d10bf630d7d0e3c3bde37",
+          "action_sha256": "977e1999a0cdb2b77e40eaa8d59c4f681626299998d241d81929346663c10791",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.19749659299850464,
+            -0.006725201848894358,
+            0.14069604873657227
+          ],
+          "first_height_m": 0.7185781598091125,
+          "inference_wall_s": 38.810114946216345
+        },
+        {
+          "step": 960,
+          "image_sha256": "9e84a59745422e3c391fd6cf603329ec7c3acdcbf92fd08c396eb264d433763f",
+          "action_sha256": "f323b3b9040fd99fb65d89fb4b871d7101958386060295196dd641379dad161c",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4336444139480591,
+            0.0028275761287659407,
+            0.0015218158951029181
+          ],
+          "first_height_m": 0.7224336266517639,
+          "inference_wall_s": 38.51405993103981
+        },
+        {
+          "step": 1000,
+          "image_sha256": "a8877ba7da6252e81721dc92a304ff5dd8ded5e27a8d5c89ced830fe33922a2f",
+          "action_sha256": "911c6230093a768a3b0cd3a44fba35a57b3b60421eb467e143b8eadf8019d81f",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.4258378744125366,
+            0.1265587955713272,
+            -0.015404780395328999
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 39.42193842306733
+        },
+        {
+          "step": 1040,
+          "image_sha256": "9dd4f0fbf3262a5c465937669ea4c4981984a3a9ee60e304e0f3c7cae2f94a96",
+          "action_sha256": "f5ee861ed54f7fa0a4400f5e12b52997fdcfad987934794b30504140a0b4828e",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.09308412671089172,
+            -0.0012664715759456158,
+            0.0400768406689167
+          ],
+          "first_height_m": 0.7237187623977661,
+          "inference_wall_s": 39.76847095042467
+        },
+        {
+          "step": 1080,
+          "image_sha256": "0b9955c9698b17f93be77b46a1537d9f34fc543735866d647b0c3c352f3e2b90",
+          "action_sha256": "b9aa46093d17dba2948c58528565de3ed1eb38501085cbda38c204f9bb64262f",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.35167574882507324,
+            0.05309338495135307,
+            0.01844841241836548
+          ],
+          "first_height_m": 0.7217910289764404,
+          "inference_wall_s": 39.37443272024393
+        },
+        {
+          "step": 1120,
+          "image_sha256": "da97dd87515be15f0969ce5168e0a155e2f69401c84afd1a24e44d5c449b242d",
+          "action_sha256": "1cb1f23b5c04146b094d279f608386c5131fd90724bf0121b0f172fa7fddad5f",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24823909997940063,
+            0.07834000885486603,
+            0.4547784626483917
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.18016605824232
+        },
+        {
+          "step": 1160,
+          "image_sha256": "814cca0a7d04253921613f69a060daea5cfad608ddc8f3d9a1ea694b2906c030",
+          "action_sha256": "10ee5125b9004e2a570b8ab9779a2940ded1fe04e3fd325fa320fb11590f9c6d",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3868051767349243,
+            0.13747625052928925,
+            0.02691171132028103
+          ],
+          "first_height_m": 0.7172930240631104,
+          "inference_wall_s": 38.417173847556114
+        },
+        {
+          "step": 1200,
+          "image_sha256": "ec903ebab2ad3200ab813a4924b7804f70e5c7524ddbd2ad0f62f81b44c510ad",
+          "action_sha256": "bd24a6019b27816ba0bf13763c421f1b285ac781fbf3aa2fe1ac64e9e027af4f",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.24043256044387817,
+            0.0269369687885046,
+            0.10872359573841095
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 38.550184439867735
+        },
+        {
+          "step": 1240,
+          "image_sha256": "1d4fec360ba0e0ff1c8a6af1728c4b68da1e789a61c1f6d047e7bee5c6929b44",
+          "action_sha256": "50abdb7177585080d16de2a6d97c5d71383ca40bd27da07467bacab34d34fef5",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.26580381393432617,
+            0.06310105323791504,
+            0.007164014503359795
+          ],
+          "first_height_m": 0.7179355621337891,
+          "inference_wall_s": 38.53954263776541
+        },
+        {
+          "step": 1280,
+          "image_sha256": "b257de361a82df92acea7cc44afaeb83b4b7a7ff213d8fd6d24a906a17895499",
+          "action_sha256": "75aeefc1007fdb8108347ae46d4faf306cf0caa9ae7b3ffc813886c1ce42a8c5",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.40632152557373047,
+            0.12110006809234619,
+            0.022209879010915756
+          ],
+          "first_height_m": 0.7211484909057617,
+          "inference_wall_s": 38.95468296483159
+        },
+        {
+          "step": 1320,
+          "image_sha256": "3fc70337e5e110e4ccc9d9db76011eeea9733b79985e9ffba496454a1d1970c9",
+          "action_sha256": "5894978d89fd4d58df9de57c98f38acc8397b1582f1b4ab5cb7b55bf57cf25b4",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.2540940046310425,
+            0.014199931174516678,
+            0.0083394730463624
+          ],
+          "first_height_m": 0.7230762243270874,
+          "inference_wall_s": 39.50700606778264
+        },
+        {
+          "step": 1360,
+          "image_sha256": "f51af66910ca2a4e34a057db0888a0e109c8010a00c26f75055911f24cd78875",
+          "action_sha256": "da9833d5b6eaeb41bab35a82bcf4b5f4f65f04a3075e210332d20431be3bb714",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.062345877289772034,
+            0.02193313278257847,
+            -0.032331377267837524
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.29330862313509
+        },
+        {
+          "step": 1400,
+          "image_sha256": "813cb5b544601d00b90ce37103ec0578ef27cf59c7802e23491408078d88f83e",
+          "action_sha256": "ffe3effb0f3bacb6fbda8e58eeb537a14b86825c6f63467d391148c6f5bc35ca",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.3087397813796997,
+            0.07424596697092056,
+            0.04336812347173691
+          ],
+          "first_height_m": 0.7166504263877869,
+          "inference_wall_s": 39.10045866668224
+        },
+        {
+          "step": 1440,
+          "image_sha256": "f678b514adda3a225a8575d28ee5103dec80a6a8021aefe6215821fd0eea7e49",
+          "action_sha256": "8bdddd13c997c2dd550eeb1f4e48c03ca9d9ae42ef9a150fc98f0867032aaa12",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.21506130695343018,
+            0.015564613975584507,
+            0.0034025488421320915
+          ],
+          "first_height_m": 0.7198632955551147,
+          "inference_wall_s": 39.41534389927983
+        },
+        {
+          "step": 1480,
+          "image_sha256": "34c8198c78839e9cf8011b54b3600e8eb6887def5c28588cad0046231f11c3af",
+          "action_sha256": "41af4c77c09e5d4d15cf392622c071ad47be51a7594005b4b4699f6189f991fc",
+          "first_navigation_m_s_m_s_rad_s": [
+            0.002821013331413269,
+            -0.011729038320481777,
+            0.0400768406689167
+          ],
+          "first_height_m": 0.7205058932304382,
+          "inference_wall_s": 39.287256702780724
+        }
+      ]
+    }
+  ]
+}

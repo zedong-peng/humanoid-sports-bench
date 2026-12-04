@@ -1,0 +1,120 @@
+{
+  "evaluation": "unranked_station_witness",
+  "task": "broad_jump",
+  "rules_revision": "nfl-2026.5",
+  "mujoco": "3.10.0",
+  "scene_sha256": "c1e45a2a09721ea9aed1f138a72000b87939241d0f9889a92eb9f45836e71824",
+  "script_sha256": "dec213ca60d4ebb1e434967f234af9fd869d1a59b7cc94b94400e97c9c7d7ce7",
+  "starting_root": [
+    2.992728155112125,
+    1.4,
+    0.6800984154275969,
+    0.9909013312045479,
+    0.0,
+    0.1345903110073483,
+    0.0
+  ],
+  "state": "complete",
+  "reason": null,
+  "raw_in": 7,
+  "duration_s": 0.9720000000000008,
+  "max_external_applied_input": 0.0,
+  "max_actuator_effort_fraction": 1.0,
+  "phases": [
+    {
+      "t": 0.002,
+      "state": "set",
+      "loaded": [
+        true,
+        true
+      ],
+      "torso_xyz_m": [
+        0.0006023527533365325,
+        -7.071886631848656e-09,
+        0.7235748990399338
+      ],
+      "heel_x_m": [
+        -0.20804493341604857,
+        -0.20804493105332078
+      ],
+      "sole_clearance_m": [
+        -0.00025075387114036757,
+        -0.0002507564303910472
+      ]
+    },
+    {
+      "t": 0.23200000000000018,
+      "state": "airborne",
+      "loaded": [
+        false,
+        false
+      ],
+      "torso_xyz_m": [
+        0.07476491992567347,
+        6.30916285682126e-06,
+        0.8190257146118834
+      ],
+      "heel_x_m": [
+        -0.20647904497086866,
+        -0.20630138270556442
+      ],
+      "sole_clearance_m": [
+        0.00607856967749567,
+        0.006019995391467886
+      ]
+    },
+    {
+      "t": 0.47200000000000036,
+      "state": "landed",
+      "loaded": [
+        true,
+        true
+      ],
+      "torso_xyz_m": [
+        0.09084301132496408,
+        -1.2440970256877293e-05,
+        0.6233526447473089
+      ],
+      "heel_x_m": [
+        0.18118228184371565,
+        0.18107929036233017
+      ],
+      "sole_clearance_m": [
+        -0.0041275036624237645,
+        -0.004333949909778062
+      ]
+    },
+    {
+      "t": 0.9720000000000008,
+      "state": "complete",
+      "loaded": [
+        true,
+        true
+      ],
+      "torso_xyz_m": [
+        0.19587724750924584,
+        -0.0009741708303909746,
+        0.7430565291064221
+      ],
+      "heel_x_m": [
+        0.18228264992053322,
+        0.18187769942103227
+      ],
+      "sole_clearance_m": [
+        -1.9371363347291248e-05,
+        -4.725429188050024e-05
+      ]
+    }
+  ],
+  "max_two_foot_flight_clearance_m": 0.13398031920155057,
+  "nearest_loaded_heel_x_m": 0.1810298445315195,
+  "max_landing_foot_displacement_m": 0.003928317128723228,
+  "max_landing_force_dropout_s": 0.0020000000000000018,
+  "max_unloaded_landing_sole_clearance_m": 5.639215004314562e-06,
+  "first_force_dropout_after_landing_grace": {
+    "t": 0.6500000000000005,
+    "side": "right",
+    "sole_clearance_m": 1.3921642298260982e-07,
+    "time_since_last_load_s": 0.0020000000000000018
+  }
+}

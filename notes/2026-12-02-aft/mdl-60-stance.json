@@ -1,0 +1,97 @@
+{
+  "evaluation": "unranked_station_probe",
+  "event": "mdl",
+  "fitted_knee_offset_m": 0.071,
+  "load_lb": 60,
+  "rules_revision": "aft-2026.2",
+  "scene_sha256": "f2f5682ef3ba31acd4ed1c5f00d550cdd1b1d3c4acd88047864717dcc1d414c1",
+  "script_sha256": "7720261e96a2333e625bba9886ae5ac85b15df8a525b68ecf17b3aebdb9ec48f",
+  "initial_center_error_m": 5.30131380609449e-05,
+  "observed_two_handle_grip_s": 0.02800000000000001,
+  "maximum_bar_center_rise_m": 0.0,
+  "raw_lb": 0,
+  "attempts": [
+    {
+      "lb": 60,
+      "reps": 0,
+      "success": false,
+      "reason": "released_or_changed_bar",
+      "end_s": 0.33800000000000024
+    },
+    {
+      "lb": 60,
+      "reps": 0,
+      "success": false,
+      "reason": "released_or_changed_bar",
+      "end_s": 0.36600000000000027
+    }
+  ],
+  "safety_stops": [],
+  "phases": [
+    [
+      0.33400000000000024,
+      "lift"
+    ],
+    [
+      0.33800000000000024,
+      "setup"
+    ],
+    [
+      0.34200000000000025,
+      "lift"
+    ],
+    [
+      0.36600000000000027,
+      "complete"
+    ]
+  ],
+  "peak_motor_force_fraction": 1.0,
+  "max_external_applied_input": 0.0,
+  "trace": [
+    {
+      "time_s": 0.0,
+      "height_m": 0.039,
+      "both_grips": false,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": false,
+      "safety": null
+    },
+    {
+      "time_s": 0.33400000000000024,
+      "height_m": 0.0379635701582924,
+      "both_grips": true,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": null
+    },
+    {
+      "time_s": 0.33800000000000024,
+      "height_m": 0.0379636829979878,
+      "both_grips": false,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": null
+    },
+    {
+      "time_s": 0.34200000000000025,
+      "height_m": 0.03796429285123399,
+      "both_grips": true,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": null
+    },
+    {
+      "time_s": 0.36600000000000027,
+      "height_m": 0.03796377677289265,
+      "both_grips": false,
+      "setup_geometry": true,
+      "locked_out": false,
+      "plates_on_floor": true,
+      "safety": null
+    }
+  ]
+}
