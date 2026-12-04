@@ -10,8 +10,12 @@ The default robot is a Unitree G1 EDU (29 body DoF) with two Dex3-1 hands (14 fi
 
 <table>
 <tr>
+<td width="50%"><img src="docs/media/nfl-groot-entrance.gif" alt="GR00T N1.7 walking from the NFL entrance past the first station to the bench press and standing there until the cutoff"></td>
 <td width="50%"><img src="docs/media/aft-hrp-witness.gif" alt="Scripted station witness completing one Army hand-release push-up"></td>
-<td width="50%" valign="top"><b>Frozen policy from the entrance.</b> In the archived NFL run, GR00T N1.7 + HOMIE reaches the vertical-jump station at 9.62 s. Its pelvis then drops from 0.79 m (9 s) to 0.27 m (11 s), and it stays down until the 30 s window closes. Score: 0 / 6 events. π0.5 and Direct PD never leave the entrance area. <a href="notes/2026-12-02-dex3/baselines/nfl-groot30.json">Record</a><br><br><b>Left: scripted station witness (not a policy).</b> Starting at the station, a scripted motor tape completes one legal Army hand-release push-up. The production referee credits 1 rep, which is worth 0 AFT points. Re-simulated from the archived tape. <a href="docs/media/aft-hrp-witness.mp4">mp4</a></td>
+</tr>
+<tr>
+<td valign="top"><b>Frozen policy from the entrance (real rerun, uncut).</b> The instruction says to start at the vertical-jump vanes. GR00T N1.7 + HOMIE instead walks to the 225 lb bench and stands there until the 30 s cutoff. The referee credits no station: 0 / 6 events. <a href="docs/media/nfl-groot-entrance.mp4">mp4</a> · <a href="notes/2026-12-05-groot17-nfl-rerun-record-sources.json">record</a></td>
+<td valign="top"><b>Scripted station witness (not a policy).</b> Starting at the station, a scripted motor tape completes one legal Army hand-release push-up. The production referee credits 1 rep, which is worth 0 AFT points. Re-simulated from the archived tape. <a href="docs/media/aft-hrp-witness.mp4">mp4</a></td>
 </tr>
 </table>
 
@@ -21,7 +25,7 @@ All rows use G1 EDU + 2× Dex3-1 on MuJoCo 3.10.0, seed 0. **Station witnesses**
 
 | Suite (Gymnasium ID) | Events and human reference | Station witnesses | Entrance baselines: GR00T N1.7, π0.5, Direct PD |
 | --- | --- | --- | --- |
-| **NFL Scouting Combine** `EmbodiedGym-NFLCombine-v0` | 40 yd, 225 lb bench, vertical, broad, 3-cone, shuttle. Compared with 2000–2026 combine players (8,504 player-years, excluding 2021). | 5 / 6 reachable, all at the 0th percentile. **225 lb bench: undetermined.** | **0 / 6.** Only GR00T reached a station, then fell. π0.5 and PD withdrew at 30 s. |
+| **NFL Scouting Combine** `EmbodiedGym-NFLCombine-v0` | 40 yd, 225 lb bench, vertical, broad, 3-cone, shuttle. Compared with 2000–2026 combine players (8,504 player-years, excluding 2021). | 5 / 6 reachable, all at the 0th percentile. **225 lb bench: undetermined.** | **0 / 6.** In the archived run only GR00T reached a station (vertical, 9.62 s), then fell. Two later reruns did not reproduce the arrival (see [Notes](#notes)). π0.5 and PD withdrew at 30 s. |
 | **US Army AFT** `EmbodiedGym-ArmyAFT-v0` | 3RM hex deadlift, hand-release push-up, sprint-drag-carry, plank and 2 mile, in official order, scored on the 2025-06-01 tables (male 27–31, general). | 3 / 5 reachable: HRP 1 rep (0 pts), plank 210.3 s (100 pts), 2 mile 41:53.5 (0 pts). **150 lb deadlift and sprint-drag-carry: undetermined.** | **0 / 5.** All three withdrew at 30 s, before the preparation drill. |
 | **NBA Draft Combine** `EmbodiedGym-NBADraftCombine-v0` | Standing vertical, max vertical, lane agility, ¾ sprint and shuttle, compared with the 2026 draft class (N = 71). | 5 / 5 reachable, all at the 0th percentile. | **0 / 5.** All three withdrew at 30 s, before the warm-up. |
 | **Main index** `(NFL + AFT + NBA) / 3` | Equal-weight 0–100. A controller needs all three suites completed from the entrance, with no renormalization. | 13 / 16 stations verified. 3 heavy-load stations undetermined. | **Coverage 0 / 3, so no index for any controller.** |
@@ -118,7 +122,12 @@ uv run --frozen --group demo python -m tools.render_demo hrp notes/2026-12-02-de
 uv run --frozen --group demo python -m tools.render_demo orbit --software-gl --env EmbodiedGym-v0 --seconds 10 --arc 360 --azimuth 90 --distance 15 --elevation -42 --gif-fps 8 --caption "Appendix: Embodied Gym strength room (14 x 10 m), reset state" --output docs/media/gym-orbit
 ```
 
-`tools/record_entrance_state.py` reruns a frozen entrance evaluation unchanged while logging the full MuJoCo state, and `render_demo states` draws it. Policy reruns are only bit-exact under the recorded sources and renderer. The archived GR00T NFL record used commit `962fe20` plus [this patch](notes/2026-12-02-dex3/early-run-sources.patch), and its head-camera frames were rendered with NVIDIA EGL. Mesa llvmpipe already changes the first camera frame. A rerun under v1.0.1 sources matched the archived first action chunk, then diverged from the second. It also reached no station and scored 0 / 6. [Rerun record](notes/2026-12-05-groot17-nfl-rerun-v1.0.1-sources.json)
+The GR00T clip is a real 30 s rerun of the frozen NFL entrance evaluation, drawn from the full MuJoCo state logged by `tools/record_entrance_state.py`. It uses the same weights, worker, seed, 2 CPU threads, NVIDIA EGL head-camera rendering and the exact recorded sources (commit `962fe20` plus [this patch](notes/2026-12-02-dex3/early-run-sources.patch); all 11 file digests match the archived record). It is **not** the archived run, which this rerun did not reproduce (see [Notes](#notes)).
+
+```sh
+uv run --frozen python -m tools.record_entrance_state groot17 nfl runs/nfl-groot17   # needs the GR00T worker environment, about 80 min on CPU
+uv run --frozen --group demo python -m tools.render_demo states runs/nfl-groot17.npz --env EmbodiedGym-NFLCombine-v0 --record runs/nfl-groot17.json --software-gl --distance 5 --azimuth 330 --elevation -22 --gif-fps 8 --output docs/media/nfl-groot-entrance
+```
 
 ## Upstream sources and licenses
 
@@ -139,4 +148,5 @@ This repository's own code and documentation are under the [MIT License](LICENSE
 ## Notes
 
 - Run records and some docs cite commit hashes from the pre-release development history, which is not published. This public repository starts at v1.0.1. The archived records keep those identifiers, together with scene and file SHA-256 digests, for provenance.
+- **The archived GR00T NFL entrance run is not bit-reproducible.** On 2026-12-05 we reran it twice: once with the exact recorded sources and once with the v1.0.1 sources. Both reruns match the archived run's first camera frame and first action chunk, and they match each other through the second chunk. From the second camera frame on, both differ from the archive. Neither reached a station: [exact-source rerun](notes/2026-12-05-groot17-nfl-rerun-record-sources.json) · [v1.0.1-source rerun](notes/2026-12-05-groot17-nfl-rerun-v1.0.1-sources.json). We have not identified the cause. Event logging does not change the physics, so the remaining candidates are thread-dependent floating point in the in-process HOMIE ONNX lower body and host or render-context differences. Every run scores 0 / 6, so the main index (coverage 0 / 3) is unchanged. Only the archived "reached vertical at 9.62 s" detail is a single unreproduced run.
 - Citation keys and primary sources for every parameter are in [docs/references.md](docs/references.md) and [docs/references.bib](docs/references.bib).
